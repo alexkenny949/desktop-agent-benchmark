@@ -1,0 +1,9 @@
+{
+ "name": "freefall",
+ "needs_atspi": true,
+ "upstream": "https://github.com/walidboulanouar/freefall",
+ "version": "v0.3.0 (Freefall-linux-x86_64.AppImage, sha256 40750bd353c954faa61611cdf4afc6e819dec972d1028a6199eb9b20e6834327)",
+ "source_commit_read": "b0e717715a1a4edb1899feff874deb7fb26cf719",
+ "model": "Qwen/Qwen3.8-27B",
+ "decider": "structured:openai-compatible:Qwen/Qwen3.8-27B"
+}

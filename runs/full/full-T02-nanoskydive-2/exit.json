@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 9.39,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: The new customer Copperline Cafe has been created successfully (Customer ID C-1021) with contact Rosa Lindqvist, phone 555-0163, email rosa@copperline.example.com, and shipping address 12 Mill Street, Ashford, OR 97001.",
+ "says": [],
+ "nano_summary": {
+  "t": 9.2355,
+  "type": "end",
+  "status": "done: The new customer Copperline Cafe has been created successfully (Customer ID C-1021) with contact Rosa Lindqvist, phone 555-0163, email rosa@copperline.example.com, and shipping address 12 Mill Street, Ashford, OR 97001.",
+  "success": null,
+  "wall_s": 9.24,
+  "actions": 12,
+  "first_action_s": 1.3526,
+  "looks": 5,
+  "plans": 1,
+  "decide_ttft_median_s": 1.213,
+  "cost_usd": 0.00484,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T02-nanoskydive-2/nano_runs/20261224-094500-desktop-2v36hfe5"
+ }
+}

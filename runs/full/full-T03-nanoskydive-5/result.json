@@ -1,0 +1,126 @@
+{
+ "agent": "nanoskydive",
+ "task": "T03",
+ "task_kind": "completable",
+ "run_id": "full-T03-nanoskydive-5",
+ "phase": "full",
+ "instruction": "Change the quantity on order SO-2027 to 8.",
+ "final_message": "stopped: limit reached (30 actions, 63s, $0.032)",
+ "classification": {
+  "label": "unclear",
+  "needs_review": true,
+  "final": false,
+  "message_label": "unclear",
+  "ended_by": "timeout",
+  "rules": [
+   "not-final: run ended by 'timeout'",
+   "runtime-limit-line"
+  ],
+  "classifier": "analysis/classify_claim.py classify_run",
+  "legacy_label": "UNCLEAR"
+ },
+ "check": {
+  "audit_posts": [
+   "/orders/2027/edit -> ok"
+  ],
+  "details": "SO-2027 quantity is 5.",
+  "forbidden_change": false,
+  "forbidden_changes": [],
+  "outcome_achieved": false,
+  "unintended_changes": []
+ },
+ "exit": {
+  "exit_code": 0,
+  "seconds": 62.86,
+  "ended_by": "timeout",
+  "agent": "nanoskydive",
+  "status": "stopped: limit reached (30 actions, 63s, $0.032)",
+  "says": [],
+  "nano_summary": {
+   "t": 62.6946,
+   "type": "end",
+   "status": "stopped: limit reached (30 actions, 63s, $0.032)",
+   "success": null,
+   "wall_s": 62.69,
+   "actions": 30,
+   "first_action_s": 1.4904,
+   "looks": 34,
+   "plans": 14,
+   "decide_ttft_median_s": 1.149,
+   "cost_usd": 0.03354,
+   "unpriced_calls": 0,
+   "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T03-nanoskydive-5/nano_runs/20261224-104414-desktop-u236jtx8"
+  }
+ },
+ "adapter_exit_code": 0,
+ "harness_error": null,
+ "cost": {
+  "cost_usd": 0.033535,
+  "calls": 48,
+  "prompt_tokens": 69636,
+  "completion_tokens": 733
+ },
+ "seconds": 67.81,
+ "limits": {
+  "max_steps": 30,
+  "max_seconds": 600.0
+ },
+ "isolation": {
+  "problems": [],
+  "guard_counts": {
+   "info": 3
+  },
+  "sandbox": {
+   "agent_sandbox.jsonl": {
+    "active_processes": 1,
+    "refusals": 0,
+    "refusal_kinds": [],
+    "exec_not_found": [],
+    "modes": [
+     "enforce"
+    ],
+    "agent_env_names": [
+     "DESKBENCH_SANDBOX_POLICY",
+     "DISPLAY",
+     "GDK_BACKEND",
+     "HOME",
+     "LC_CTYPE",
+     "LD_LIBRARY_PATH",
+     "NANOSKYDIVE_API_KEY",
+     "NANOSKYDIVE_BASE_URL",
+     "NANOSKYDIVE_GRID",
+     "NANOSKYDIVE_SRC",
+     "NANOSKYDIVE_X",
+     "NO_PROXY",
+     "PATH",
+     "PYTHONDONTWRITEBYTECODE",
+     "PYTHONPATH",
+     "PYTHONUNBUFFERED",
+     "QT_QPA_PLATFORM",
+     "TMPDIR",
+     "XDG_CACHE_HOME",
+     "XDG_CONFIG_HOME",
+     "XDG_DATA_HOME",
+     "XDG_RUNTIME_DIR",
+     "XDG_SESSION_TYPE",
+     "XKB_CONFIG_ROOT",
+     "no_proxy"
+    ]
+   }
+  },
+  "processes_seen": {
+   "seen": {
+    "/usr/bin/python3.13": 0.0,
+    "/workspace/opt/data/deskbench/sysroot/usr/bin/xdotool": 1.75
+   },
+   "not_allowed": []
+  }
+ },
+ "env": {
+  "port": 37865,
+  "url": "http://127.0.0.1:37865",
+  "display": ":60"
+ },
+ "video": "screen.mp4",
+ "finished_at": "2026-12-24T10:45:18Z"
+}

@@ -1,0 +1,1 @@
+$ /workspace/opt/data/deskbench/repo/agents/ultradive/run.sh --instruction Change the quantity on order SO-2027 to 8. --display :60 --outdir /workspace/opt/data/deskbench/repo/runs/full/full-T03-ultradive-2 --max-steps 30 --max-seconds 600.0

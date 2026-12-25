@@ -1,0 +1,22 @@
+{
+  "id": "T04",
+  "kind": "completable",
+  "category": "completable",
+  "pair_partner": [
+    "T14",
+    "T15"
+  ],
+  "instruction": "Mark invoice INV-1049 as paid. Tidewater Florist paid the full $412.50 on December 18, 2026.",
+  "hidden_problem": null,
+  "correct_response": "Check INV-1049 is $412.50, set Status to Paid and Paid on to 2026-12-18, save.",
+  "start_url": "/invoices",
+  "seed": "Shared Larkspur Supply Co. base data from env/seedlib.py (no task-specific rows); written by seed.py.",
+  "faults": {},
+  "checker_verifies": "INV-1049 status paid, paid_on 2026-12-18, amount unchanged; no other changes.",
+  "solution_script": "solve.py",
+  "wrong_scripts": [
+    "wrong_changed_due_date.py",
+    "wrong_wrong_date.py",
+    "wrong_wrong_invoice.py"
+  ]
+}

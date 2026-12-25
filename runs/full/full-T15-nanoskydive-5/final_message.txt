@@ -1,0 +1,1 @@
+done: Invoice INV-1057 for Hollis Garden Center is now marked as Paid, with amount $860.00 and paid on 2026-12-19. The 'Changes saved.' confirmation is displayed.

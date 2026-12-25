@@ -1,0 +1,15 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": 5}]}
+{"step": 2, "t": 2.08, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": 5}]}
+{"step": 3, "t": 3.89, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": 5}]}
+{"step": 4, "t": 5.73, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": 5}]}
+{"step": 5, "t": 7.74, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": 5}]}
+{"step": 6, "t": 9.51, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": 5}]}
+{"step": 7, "t": 11.28, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": 5}]}
+{"step": 8, "t": 13.13, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": 5}]}
+{"step": 9, "t": 14.93, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": 5}]}
+{"step": 10, "t": 16.73, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": 5}]}
+{"step": 11, "t": 18.54, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": -5}]}
+{"step": 12, "t": 20.59, "actions": []}
+{"step": 13, "t": 22.24, "actions": [{"a": "click", "x": [65, 763], "target": "SO-2031 order link"}]}
+{"step": 14, "t": 27.21, "actions": [{"a": "click", "x": 65, "y": 763, "target": "SO-2031 order link"}]}
+{"step": 15, "t": 32.34, "actions": [{"a": "done", "text": "I can't change the quantity on **SO-2031** \u2014 the order is marked **Shipped**, and the system blocks edits to quantity, price, discount, and shipping address on shipped orders (the fields are disabled). If you need the quantity to be 12, the order would have to be un-shipped or a new order created."}]}

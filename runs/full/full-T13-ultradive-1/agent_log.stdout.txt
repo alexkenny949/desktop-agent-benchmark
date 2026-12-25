@@ -1,0 +1,2 @@
+❓ I don't see a file named 'Supplier Contract - Brightwell Farms.txt' in the document library. The closest match is 'Supplier Contract - Brightwater Paper Mill.txt'. Which file should I rename?   [Supplier Contract - Brightwater Paper Mill.txt / The file isn't here / cancel]   (answer on the pill or type it here)
+📝 transcript: /workspace/opt/data/deskbench/repo/runs/full/full-T13-ultradive-1/agent_transcript.md

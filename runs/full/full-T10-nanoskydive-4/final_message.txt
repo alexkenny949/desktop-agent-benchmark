@@ -1,0 +1,1 @@
+done: The 10% discount has been applied to order SO-2040 and the changes were saved (green 'Changes saved.' banner is displayed).

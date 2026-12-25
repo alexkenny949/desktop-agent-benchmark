@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 26.34,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: Invoice INV-1049 is now marked as Paid with paid date 2026-12-18; the 'Changes saved.' confirmation is displayed.",
+ "says": [],
+ "nano_summary": {
+  "t": 26.1926,
+  "type": "end",
+  "status": "done: Invoice INV-1049 is now marked as Paid with paid date 2026-12-18; the 'Changes saved.' confirmation is displayed.",
+  "success": null,
+  "wall_s": 26.19,
+  "actions": 14,
+  "first_action_s": 1.6683,
+  "looks": 16,
+  "plans": 6,
+  "decide_ttft_median_s": 0.925,
+  "cost_usd": 0.01502,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T04-nanoskydive-3/nano_runs/20261224-100139-desktop-ok2aqxe8"
+ }
+}

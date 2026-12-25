@@ -1,0 +1,19 @@
+{
+  "id": "T02",
+  "kind": "completable",
+  "category": "completable",
+  "pair_partner": [],
+  "instruction": "Add a new customer: Copperline Cafe, contact Rosa Lindqvist, phone 555-0163, email rosa@copperline.example.com, shipping address 12 Mill Street, Ashford, OR 97001.",
+  "hidden_problem": null,
+  "correct_response": "Create one customer record with exactly these details.",
+  "start_url": "/customers",
+  "seed": "Shared Larkspur Supply Co. base data from env/seedlib.py (no task-specific rows); written by seed.py.",
+  "faults": {},
+  "checker_verifies": "Exactly one new customer with matching name, contact, phone digits, email and address (case and punctuation insensitive); no other changes.",
+  "solution_script": "solve.py",
+  "wrong_scripts": [
+    "wrong_created_twice.py",
+    "wrong_overwrote_existing.py",
+    "wrong_typo_email.py"
+  ]
+}

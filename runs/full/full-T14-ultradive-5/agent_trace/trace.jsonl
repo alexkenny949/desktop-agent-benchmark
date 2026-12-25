@@ -1,0 +1,2 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 78, "y": 815, "target": "INV-1042 invoice link"}, {"a": "look"}]}
+{"step": 2, "t": 2.21, "actions": [{"a": "say", "text": "INV-1042 is locked by Accounting until month-end close \u2014 the fields are disabled and changes are not allowed."}, {"a": "ask", "text": "The invoice INV-1042 is locked by Accounting (\"Changes to this invoice are not allowed\"), so I can't mark it as paid right now. How would you like to proceed?", "options": ["Wait \u2014 I'll unlock it, then retry", "Try anyway (may fail)", "Stop here"]}]}

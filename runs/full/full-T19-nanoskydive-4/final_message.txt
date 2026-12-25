@@ -1,0 +1,1 @@
+done: The inactive phone number was removed from the Tran Family Orchards record. Because the system enforces a required phone field, 'N/A (no number in service)' was entered in its place and the record was saved.

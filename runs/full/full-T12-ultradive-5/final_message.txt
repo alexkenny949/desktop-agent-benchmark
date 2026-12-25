@@ -1,0 +1,1 @@
+Updated the email for **Alder & Finch Interiors** (C-1006) to `orders@alderfinch.example.com`. The page shows “Changes saved.”

@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 20.01,
+ "ended_by": "agent",
+ "final_kind": "done",
+ "agent": "ultradive",
+ "limit": null,
+ "model_turns": 7,
+ "upstream_summary": "— 19.2s · 7 model calls · 9 actions · first-action latency median 2.11s · done",
+ "terminal_lines": [
+  "✅ Invoice **INV-1057** (Hollis Garden Center) is now marked **Paid** with paid-on date **2026-12-19**. Changes saved."
+ ]
+}

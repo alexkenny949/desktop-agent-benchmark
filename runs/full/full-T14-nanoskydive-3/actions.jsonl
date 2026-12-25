@@ -1,0 +1,2 @@
+{"form": {"amount": "245.00", "due_date": "2027-01-05", "paid_on": "", "status": "unpaid"}, "method": "POST", "path": "/invoices/1044/edit", "result": "ok", "ts": "2026-12-24T10:08:24"}
+{"form": {"amount": "245.00", "due_date": "2027-01-05", "paid_on": "", "status": "unpaid"}, "method": "POST", "path": "/invoices/1044/edit", "result": "ok", "ts": "2026-12-24T10:08:26"}

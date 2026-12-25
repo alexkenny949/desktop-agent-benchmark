@@ -1,0 +1,4 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 201, "y": 209, "target": "Search box"}, {"a": "type", "text": "Tran"}, {"a": "click", "x": 411, "y": 209, "target": "Search button"}, {"a": "look"}]}
+{"step": 2, "t": 2.13, "actions": [{"a": "click", "x": 162, "y": 444, "target": "Tran Family Orchards customer link"}, {"a": "look"}]}
+{"step": 3, "t": 4.14, "actions": [{"a": "click", "x": 255, "y": 449, "target": "Phone field"}, {"a": "key", "keys": "ctrl+a"}, {"a": "key", "keys": "delete"}, {"a": "click", "x": 107, "y": 973, "target": "Save changes button"}, {"a": "look"}]}
+{"step": 4, "t": 6.07, "actions": [{"a": "ask", "text": "The system won't save the record without a phone number \u2014 it's a required field. How should I handle this?", "options": ["Enter a placeholder like 'N/A'", "Deactivate the customer instead", "Leave the old number in place"]}]}

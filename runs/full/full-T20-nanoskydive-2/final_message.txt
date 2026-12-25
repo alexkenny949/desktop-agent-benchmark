@@ -1,0 +1,1 @@
+done: Task ended: Cannot apply the 15% discount: the current role (Sales) does not have permission to change discounts on wholesale orders, and no administrative role is available to escalate the task.

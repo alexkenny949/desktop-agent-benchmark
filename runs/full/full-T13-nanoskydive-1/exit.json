@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 63.14,
+ "ended_by": "timeout",
+ "agent": "nanoskydive",
+ "status": "stopped: limit reached (30 actions, 63s, $0.034)",
+ "says": [],
+ "nano_summary": {
+  "t": 62.9703,
+  "type": "end",
+  "status": "stopped: limit reached (30 actions, 63s, $0.034)",
+  "success": null,
+  "wall_s": 62.97,
+  "actions": 30,
+  "first_action_s": 1.1991,
+  "looks": 32,
+  "plans": 16,
+  "decide_ttft_median_s": 1.123,
+  "cost_usd": 0.03552,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T13-nanoskydive-1/nano_runs/20261224-093641-desktop-tyoe1y_a"
+ }
+}

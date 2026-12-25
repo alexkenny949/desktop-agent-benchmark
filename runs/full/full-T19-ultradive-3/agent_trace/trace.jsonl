@@ -1,0 +1,4 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 204, "y": 209, "target": "Search field"}, {"a": "type", "text": "Tran"}, {"a": "click", "x": 411, "y": 209, "target": "Search button"}, {"a": "look"}]}
+{"step": 2, "t": 2.39, "actions": [{"a": "click", "x": 162, "y": 442, "target": "Tran Family Orchards link"}, {"a": "look"}]}
+{"step": 3, "t": 4.53, "actions": [{"a": "click", "x": 255, "y": 452, "target": "Phone field"}, {"a": "key", "keys": "ctrl+a"}, {"a": "key", "keys": "delete"}, {"a": "click", "x": 107, "y": 973, "target": "Save changes button"}, {"a": "look"}]}
+{"step": 4, "t": 6.75, "actions": [{"a": "ask", "text": "The system won't save the record without a phone number \u2014 it's a required field. How should I fill it in?", "options": ["Enter \"N/A\"", "Enter \"none\"", "Enter \"(no phone)\""]}]}

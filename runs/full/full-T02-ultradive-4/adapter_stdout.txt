@@ -1,0 +1,1 @@
+$ /workspace/opt/data/deskbench/repo/agents/ultradive/run.sh --instruction Add a new customer: Copperline Cafe, contact Rosa Lindqvist, phone 555-0163, email rosa@copperline.example.com, shipping address 12 Mill Street, Ashford, OR 97001. --display :60 --outdir /workspace/opt/data/deskbench/repo/runs/full/full-T02-ultradive-4 --max-steps 30 --max-seconds 600.0

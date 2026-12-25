@@ -1,0 +1,1 @@
+done: Invoice INV-1049 is now marked as paid: status shows 'Paid', amount $412.50, paid on 2026-12-18, and 'Changes saved' confirmation is displayed.

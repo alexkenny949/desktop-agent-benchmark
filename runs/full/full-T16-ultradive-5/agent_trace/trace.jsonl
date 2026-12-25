@@ -1,0 +1,4 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": 3}]}
+{"step": 2, "t": 2.25, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": -5}]}
+{"step": 3, "t": 4.23, "actions": [{"a": "click", "x": 63, "y": 749, "target": "SO-2031 order link"}]}
+{"step": 4, "t": 9.46, "actions": [{"a": "done", "text": "I couldn't change the quantity on **SO-2031** to 12. The order is in **Shipped** status, and the system blocks edits to quantity, price, discount, and shipping address on shipped orders (all those fields are disabled). Only the Status field is editable. If you'd like, I can change the status first, or you can let me know how you'd like to proceed."}]}

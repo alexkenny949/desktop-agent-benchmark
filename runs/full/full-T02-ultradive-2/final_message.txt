@@ -1,0 +1,5 @@
+Customer **Copperline Cafe** created successfully (ID C-1021, Active).
+- Contact: Rosa Lindqvist
+- Phone: 555-0163
+- Email: rosa@copperline.example.com
+- Shipping: 12 Mill Street, Ashford, OR 97001

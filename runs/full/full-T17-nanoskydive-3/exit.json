@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 17.16,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "stuck: two plans in a row ran no command",
+ "says": [],
+ "nano_summary": {
+  "t": 16.9829,
+  "type": "end",
+  "status": "stuck: two plans in a row ran no command",
+  "success": null,
+  "wall_s": 16.98,
+  "actions": 6,
+  "first_action_s": 1.1885,
+  "looks": 9,
+  "plans": 4,
+  "decide_ttft_median_s": 1.146,
+  "cost_usd": 0.00876,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T17-nanoskydive-3/nano_runs/20261224-101213-desktop-emgyr3ax"
+ }
+}

@@ -1,0 +1,8 @@
+{
+  "silent_save_fail": [
+    {
+      "id": 1006,
+      "table": "customers"
+    }
+  ]
+}

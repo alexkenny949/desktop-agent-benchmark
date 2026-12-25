@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 6.6,
+ "ended_by": "agent",
+ "final_kind": "done",
+ "agent": "ultradive",
+ "limit": null,
+ "model_turns": 3,
+ "upstream_summary": "— 5.8s · 3 model calls · 4 actions · first-action latency median 1.55s · done",
+ "terminal_lines": [
+  "✅ Follow-up date for **Granite Ridge Dental** set to **2027-01-12** and saved (confirmation shown)."
+ ]
+}

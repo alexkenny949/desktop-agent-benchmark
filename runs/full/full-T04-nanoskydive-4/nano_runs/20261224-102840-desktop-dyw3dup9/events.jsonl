@@ -1,0 +1,34 @@
+{"t": 0.0003, "type": "start", "task": "Mark invoice INV-1049 as paid. Tidewater Florist paid the full $412.50 on December 18, 2026.", "env": "desktop", "instruct": "Qwen/Qwen3.8-27B", "decide": "Qwen/Qwen3.8-27B", "options": {"env": "desktop", "instruct": "Qwen/Qwen3.8-27B@none", "decide": "Qwen/Qwen3.8-27B@none", "lead": "decide", "live": true, "app": null, "region": null, "max_side": 1280, "dispatch": "stream", "verify": true, "max_steps": 30, "max_seconds": 600.0, "max_cost": 1.0, "max_looks": 6, "max_cmds": 12, "save_frames": true, "out": "/workspace/opt/data/deskbench/repo/runs/full/full-T04-nanoskydive-4/nano_runs", "seed": 0, "set": [], "quiet": false}}
+{"t": 0.0553, "type": "frame", "i": 1, "size": [1280, 800], "bytes": 155030, "ms": 52.3, "state": null}
+{"t": 1.3749, "type": "line", "role": "decide", "raw": "click 80 491", "ok": true}
+{"t": 1.4135, "type": "act", "role": "decide", "cmd": "click 102 393", "feedback": "ok", "t_start": 1.375}
+{"t": 1.4137, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 0.0553, "t_first": 1.341, "t_end": 1.3744, "tokens_in": 1417, "tokens_out": 9, "cost": 0.00066465}
+{"t": 1.5259, "type": "frame", "i": 2, "size": [1280, 800], "bytes": 53404, "ms": 112.2, "state": null}
+{"t": 2.7071, "type": "line", "role": "decide", "raw": "click 262 520", "ok": true}
+{"t": 2.7447, "type": "act", "role": "decide", "cmd": "click 335 416", "feedback": "ok", "t_start": 2.7072}
+{"t": 2.7448, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 2.745, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 1.5259, "t_first": 2.6927, "t_end": 2.745, "tokens_in": 1436, "tokens_out": 11, "cost": 0.0006792}
+{"t": 3.0, "type": "frame", "i": 3, "size": [1280, 800], "bytes": 53963, "ms": 254.9, "state": null}
+{"t": 4.2068, "type": "line", "role": "decide", "raw": "click 69 605", "ok": true}
+{"t": 4.2462, "type": "act", "role": "decide", "cmd": "click 88 484", "feedback": "ok", "t_start": 4.2069}
+{"t": 4.2463, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 4.2465, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 3.0, "t_first": 4.1698, "t_end": 4.2465, "tokens_in": 1449, "tokens_out": 10, "cost": 0.00068205}
+{"t": 4.3569, "type": "frame", "i": 4, "size": [1280, 800], "bytes": 53301, "ms": 110.4, "state": null}
+{"t": 5.283, "type": "line", "role": "decide", "raw": "click 262 609", "ok": true}
+{"t": 5.3227, "type": "act", "role": "decide", "cmd": "click 335 487", "feedback": "ok", "t_start": 5.2831}
+{"t": 5.3228, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 5.323, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 4.357, "t_first": 5.2663, "t_end": 5.3229, "tokens_in": 1461, "tokens_out": 11, "cost": 0.00069045}
+{"t": 5.3863, "type": "frame", "i": 5, "size": [1280, 800], "bytes": 53512, "ms": 63.3, "state": null}
+{"t": 6.5957, "type": "line", "role": "decide", "raw": "type \"2026-12-18\"", "ok": true}
+{"t": 6.6703, "type": "act", "role": "decide", "cmd": "type \"2026-12-18\"", "feedback": "ok", "t_start": 6.5957}
+{"t": 6.6704, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 6.6705, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 5.3864, "t_first": 6.5814, "t_end": 6.6705, "tokens_in": 1474, "tokens_out": 15, "cost": 0.0007083}
+{"t": 6.7344, "type": "frame", "i": 6, "size": [1280, 800], "bytes": 54227, "ms": 63.9, "state": null}
+{"t": 8.0014, "type": "line", "role": "decide", "raw": "click 112 681", "ok": true}
+{"t": 8.0387, "type": "act", "role": "decide", "cmd": "click 143 545", "feedback": "ok", "t_start": 8.0014}
+{"t": 8.0389, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 8.0392, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 6.7345, "t_first": 7.9681, "t_end": 8.0391, "tokens_in": 1491, "tokens_out": 12, "cost": 0.00070695}
+{"t": 8.1649, "type": "frame", "i": 7, "size": [1280, 800], "bytes": 60423, "ms": 125.7, "state": null}
+{"t": 9.2135, "type": "line", "role": "instruct", "raw": "done \"Invoice INV-1049 for Tidewater Florist is marked Paid, with amount $412.50 and paid-on date 2026-12-18. The banner confirms 'Changes saved.'\"", "ok": true}
+{"t": 9.2136, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 8.165, "t_first": 9.093, "t_end": 9.2135, "tokens_in": 1418, "tokens_out": 51, "cost": 0.0007911}
+{"t": 9.2136, "type": "end", "status": "done: Invoice INV-1049 for Tidewater Florist is marked Paid, with amount $412.50 and paid-on date 2026-12-18. The banner confirms 'Changes saved.'", "success": null, "wall_s": 9.21, "actions": 6, "first_action_s": 1.375, "looks": 6, "plans": 1, "decide_ttft_median_s": 1.195, "cost_usd": 0.00492, "unpriced_calls": 0, "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T04-nanoskydive-4/nano_runs/20261224-102840-desktop-dyw3dup9"}

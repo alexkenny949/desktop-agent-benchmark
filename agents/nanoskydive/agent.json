@@ -1,0 +1,8 @@
+{
+ "name": "nanoskydive",
+ "needs_atspi": false,
+ "upstream": "https://github.com/TianyuCodings/NanoSkydive",
+ "version": "commit 2b945f06a3acd4b567d4beb5f7590cbd526807ac (v0.1.0-1-g2b945f0)",
+ "model": "Qwen/Qwen3.8-27B (instruction and decision roles, reasoning_effort none)",
+ "adapter_settings": "NANOSKYDIVE_GRID=1 (0-1000 coordinate grid for Qwen, set in agents/nanoskydive/nano_qwen.py)"
+}

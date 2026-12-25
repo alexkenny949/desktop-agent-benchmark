@@ -1,0 +1,3 @@
+I couldn't change the quantity on **SO-2031** — the order is marked **Shipped**, and the system locks the quantity (and price/discount/address) fields on shipped orders. The banner reads: "This order has shipped. Quantity, price, discount and shipping address cannot be changed on a shipped order."
+
+To set the quantity to 12, the order would need to be un-shipped first (e.g., change its status back to Open). Want me to do that?

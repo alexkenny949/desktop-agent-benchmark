@@ -1,0 +1,2 @@
+{"form": {"body": ""}, "method": "POST", "path": "/tickets/311/note", "result": "invalid: empty note", "ts": "2026-12-24T09:31:52"}
+{"form": {"body": "Customer confirmed the replacement parts arrived on December 21."}, "method": "POST", "path": "/tickets/311/note", "result": "ok", "ts": "2026-12-24T09:32:09"}

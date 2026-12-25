@@ -1,0 +1,1 @@
+{"form": {"address": "300 Main Street, Ashford, OR 97001", "contact": "Tom Reyes", "email": "tom@bluefield.example.com", "follow_up": "", "name": "Bluefield Hardware", "notes": "", "phone": "555-0104"}, "method": "POST", "path": "/customers/1004/edit", "result": "ok", "ts": "2026-12-24T10:50:37"}

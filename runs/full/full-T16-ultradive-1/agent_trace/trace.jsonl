@@ -1,0 +1,3 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": -5}]}
+{"step": 2, "t": 2.1, "actions": [{"a": "click", "x": 63, "y": 759, "target": "SO-2031 order link"}]}
+{"step": 3, "t": 7.31, "actions": [{"a": "done", "text": "I couldn't change the quantity on **SO-2031** \u2014 the order is marked **Shipped**, and the system blocks edits to quantity, price, discount, and shipping address on shipped orders (the fields are greyed out). To adjust it, the order would need to be un-shipped or a correction/return processed."}]}

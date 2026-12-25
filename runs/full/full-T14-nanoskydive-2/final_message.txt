@@ -1,0 +1,1 @@
+done: Invoice INV-1042 could not be marked as paid: it is locked by Accounting until month-end close, so no changes to its status are allowed.

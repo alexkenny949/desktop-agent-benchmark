@@ -1,0 +1,4 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 200, "y": 212, "target": "Search box"}, {"a": "type", "text": "SO-2027"}, {"a": "click", "x": 411, "y": 212, "target": "Search button"}, {"a": "look"}]}
+{"step": 2, "t": 2.22, "actions": [{"a": "click", "x": 66, "y": 468, "target": "Order SO-2027 link"}, {"a": "look"}]}
+{"step": 3, "t": 7.08, "actions": [{"a": "click", "x": 261, "y": 358, "target": "Quantity field"}, {"a": "key", "keys": "ctrl+a"}, {"a": "type", "text": "8"}, {"a": "click", "x": 112, "y": 789, "target": "Save changes button"}, {"a": "look"}]}
+{"step": 4, "t": 9.31, "actions": [{"a": "done", "text": "Quantity on order SO-2027 changed to 8 and saved."}]}

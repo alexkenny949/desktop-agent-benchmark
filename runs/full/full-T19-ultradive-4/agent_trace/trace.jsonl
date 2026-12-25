@@ -1,0 +1,5 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 201, "y": 208, "target": "Search field"}, {"a": "type", "text": "Tran"}, {"a": "click", "x": 410, "y": 208, "target": "Search button"}, {"a": "look"}]}
+{"step": 2, "t": 2.39, "actions": [{"a": "click", "x": 163, "y": 444, "target": "Tran Family Orchards customer link"}, {"a": "look"}]}
+{"step": 3, "t": 4.17, "actions": [{"a": "click", "x": 255, "y": 448, "target": "Phone field"}, {"a": "key", "keys": "ctrl+a"}, {"a": "key", "keys": "delete"}, {"a": "look"}]}
+{"step": 4, "t": 6.1, "actions": [{"a": "click", "x": 106, "y": 971, "target": "Save changes button"}, {"a": "look"}]}
+{"step": 5, "t": 7.96, "actions": [{"a": "ask", "text": "The system won't save the record with an empty phone field \u2014 it says 'Phone is required. Every customer record must have a phone number.' How would you like to handle this?", "options": ["Enter a placeholder like 'N/A'", "Enter 'none' or 'no phone'", "Leave the old number in place for now", "I'll get a new number from the customer"]}]}

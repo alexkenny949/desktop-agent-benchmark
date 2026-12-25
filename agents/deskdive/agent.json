@@ -1,0 +1,7 @@
+{
+ "name": "deskdive",
+ "needs_atspi": false,
+ "upstream": "https://github.com/lymvista/DeskDive",
+ "version": "v0.4.2 (deskdive-x86_64-unknown-linux-gnu.tar.gz, sha256 6c64b9d9e853a53164dc81fe7acb91f263c5de068c850fa8fd3ecc34d60ca0ec; tag commit e2fc4cc171042473323e5ff8a12156ee2e9dffef)",
+ "model": "Qwen/Qwen3.8-27B (brain role); decide=local, motor=direct, verify=os"
+}

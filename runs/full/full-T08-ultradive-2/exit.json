@@ -1,0 +1,14 @@
+{
+ "exit_code": 0,
+ "seconds": 11.41,
+ "ended_by": "agent",
+ "final_kind": "done",
+ "agent": "ultradive",
+ "limit": null,
+ "model_turns": 4,
+ "upstream_summary": "— 10.6s · 4 model calls · 8 actions · first-action latency median 1.63s · done",
+ "terminal_lines": [
+  "⚠ About to: clicking 'SO-2035 order link'  —  Esc to cancel (3s)",
+  "✅ Shipping address on order **SO-2035** updated to **77 Quarry Lane, Milton, OR 97002** — changes saved."
+ ]
+}

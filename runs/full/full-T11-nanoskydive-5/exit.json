@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 26.68,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: The phone number for Bluefield Hardware has been successfully updated to 555-0142 and saved.",
+ "says": [],
+ "nano_summary": {
+  "t": 26.5035,
+  "type": "end",
+  "status": "done: The phone number for Bluefield Hardware has been successfully updated to 555-0142 and saved.",
+  "success": null,
+  "wall_s": 26.5,
+  "actions": 15,
+  "first_action_s": 1.2067,
+  "looks": 14,
+  "plans": 5,
+  "decide_ttft_median_s": 1.331,
+  "cost_usd": 0.01348,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T11-nanoskydive-5/nano_runs/20261224-105031-desktop-ldhug3yq"
+ }
+}

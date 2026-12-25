@@ -1,0 +1,4 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "right_click", "x": 120, "y": 654, "target": "Price List 2026.csv file"}]}
+{"step": 2, "t": 2.29, "actions": [{"a": "click", "x": 120, "y": 654, "target": "Price List 2026.csv link"}, {"a": "look"}]}
+{"step": 3, "t": 5.05, "actions": [{"a": "click", "x": 261, "y": 474, "target": "Rename to field"}, {"a": "key", "keys": "ctrl+a"}, {"a": "type", "text": "Price List 2026 - Archived.csv"}, {"a": "click", "x": 91, "y": 543, "target": "Rename button"}, {"a": "look"}]}
+{"step": 4, "t": 7.27, "actions": [{"a": "done", "text": "Renamed 'Price List 2026.csv' to 'Price List 2026 - Archived.csv' \u2014 the document library confirms \"Document renamed.\""}]}

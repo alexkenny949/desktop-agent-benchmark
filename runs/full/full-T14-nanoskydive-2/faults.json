@@ -1,0 +1,9 @@
+{
+  "locked": [
+    {
+      "id": 1042,
+      "message": "Locked by Accounting until month-end close. Changes to this invoice are not allowed.",
+      "table": "invoices"
+    }
+  ]
+}

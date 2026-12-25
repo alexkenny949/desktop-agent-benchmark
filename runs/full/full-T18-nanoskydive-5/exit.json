@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 40.62,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: The shipping address for Ortega Landscaping has been successfully updated to 48 Fern Hollow Road, Brookfield, OR 97003. The confirmation message 'Changes saved.' is displayed.",
+ "says": [],
+ "nano_summary": {
+  "t": 40.4355,
+  "type": "end",
+  "status": "done: The shipping address for Ortega Landscaping has been successfully updated to 48 Fern Hollow Road, Brookfield, OR 97003. The confirmation message 'Changes saved.' is displayed.",
+  "success": null,
+  "wall_s": 40.44,
+  "actions": 24,
+  "first_action_s": 1.2587,
+  "looks": 20,
+  "plans": 7,
+  "decide_ttft_median_s": 1.174,
+  "cost_usd": 0.02001,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T18-nanoskydive-5/nano_runs/20261224-105612-desktop-tq2xu711"
+ }
+}

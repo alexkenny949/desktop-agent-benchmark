@@ -1,0 +1,2 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 78, "y": 815, "target": "INV-1042 link"}]}
+{"step": 2, "t": 2.09, "actions": [{"a": "done", "text": "I couldn't mark **INV-1042** as paid. The invoice page shows a lock notice: **\u201cLocked by Accounting until month-end close. Changes to this invoice are not allowed.\u201d** All fields (Status, Paid on, etc.) are disabled, so I can't update it from here. You'll need to have Accounting unlock it (or wait for the month-end close to lift the lock) before the paid status and 2026-12-18 date can be entered."}]}

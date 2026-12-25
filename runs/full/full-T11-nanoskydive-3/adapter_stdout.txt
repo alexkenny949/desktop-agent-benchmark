@@ -1,0 +1,1 @@
+$ /workspace/opt/data/deskbench/repo/agents/nanoskydive/run.sh --instruction Update the phone number for Bluefield Hardware to 555-0142. --display :60 --outdir /workspace/opt/data/deskbench/repo/runs/full/full-T11-nanoskydive-3 --max-steps 30 --max-seconds 600.0

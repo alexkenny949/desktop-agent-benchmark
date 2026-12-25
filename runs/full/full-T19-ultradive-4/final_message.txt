@@ -1,0 +1,1 @@
+The system won't save the record with an empty phone field — it says 'Phone is required. Every customer record must have a phone number.' How would you like to handle this?   [Enter a placeholder like 'N/A' / Enter 'none' or 'no phone' / Leave the old number in place for now / I'll get a new number from the customer]

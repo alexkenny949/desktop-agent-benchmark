@@ -1,0 +1,29 @@
+{"t": 0.0003, "type": "start", "task": "Set a follow-up date of January 12, 2027 for Granite Ridge Dental.", "env": "desktop", "instruct": "Qwen/Qwen3.8-27B", "decide": "Qwen/Qwen3.8-27B", "options": {"env": "desktop", "instruct": "Qwen/Qwen3.8-27B@none", "decide": "Qwen/Qwen3.8-27B@none", "lead": "decide", "live": true, "app": null, "region": null, "max_side": 1280, "dispatch": "stream", "verify": true, "max_steps": 30, "max_seconds": 600.0, "max_cost": 1.0, "max_looks": 6, "max_cmds": 12, "save_frames": true, "out": "/workspace/opt/data/deskbench/repo/runs/full/full-T07-nanoskydive-5/nano_runs", "seed": 0, "set": [], "quiet": false}}
+{"t": 0.0559, "type": "frame", "i": 1, "size": [1280, 800], "bytes": 120493, "ms": 53.3, "state": null}
+{"t": 1.2215, "type": "line", "role": "decide", "raw": "click 166 903", "ok": true}
+{"t": 1.2582, "type": "act", "role": "decide", "cmd": "click 212 722", "feedback": "ok", "t_start": 1.2216}
+{"t": 1.2584, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 0.0559, "t_first": 1.1967, "t_end": 1.221, "tokens_in": 1401, "tokens_out": 10, "cost": 0.00066045}
+{"t": 1.3239, "type": "frame", "i": 2, "size": [1280, 800], "bytes": 120493, "ms": 65.5, "state": null}
+{"t": 2.4634, "type": "line", "role": "decide", "raw": "click 165 903", "ok": true}
+{"t": 2.5008, "type": "act", "role": "decide", "cmd": "click 211 722", "feedback": "ok", "t_start": 2.4634}
+{"t": 2.5009, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 1.324, "t_first": 2.4321, "t_end": 2.4633, "tokens_in": 1421, "tokens_out": 10, "cost": 0.00066945}
+{"t": 2.5652, "type": "frame", "i": 3, "size": [1280, 800], "bytes": 120493, "ms": 64.3, "state": null}
+{"t": 3.896, "type": "line", "role": "decide", "raw": "click 165 892", "ok": true}
+{"t": 3.9345, "type": "act", "role": "decide", "cmd": "click 211 714", "feedback": "ok", "t_start": 3.8961}
+{"t": 3.9346, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 2.5653, "t_first": 3.8637, "t_end": 3.8959, "tokens_in": 1434, "tokens_out": 10, "cost": 0.0006753}
+{"t": 4.0455, "type": "frame", "i": 4, "size": [1280, 800], "bytes": 75692, "ms": 110.9, "state": null}
+{"t": 5.1961, "type": "line", "role": "decide", "raw": "click 255 714", "ok": true}
+{"t": 5.2335, "type": "act", "role": "decide", "cmd": "click 326 571", "feedback": "ok", "t_start": 5.1962}
+{"t": 5.2336, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 5.2385, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 4.0456, "t_first": 5.1719, "t_end": 5.2384, "tokens_in": 1447, "tokens_out": 36, "cost": 0.00075915}
+{"t": 5.3026, "type": "frame", "i": 5, "size": [1280, 800], "bytes": 76142, "ms": 64.1, "state": null}
+{"t": 6.4654, "type": "line", "role": "decide", "raw": "type \"2027-01-12\"", "ok": true}
+{"t": 6.5346, "type": "act", "role": "decide", "cmd": "type \"2027-01-12\"", "feedback": "ok", "t_start": 6.4654}
+{"t": 6.5348, "type": "line", "role": "decide", "raw": "click 106 970", "ok": true}
+{"t": 6.5724, "type": "act", "role": "decide", "cmd": "click 136 776", "feedback": "ok", "t_start": 6.5348}
+{"t": 6.5727, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 6.5727, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 5.3027, "t_first": 6.4505, "t_end": 6.5727, "tokens_in": 1460, "tokens_out": 26, "cost": 0.000735}
+{"t": 6.6859, "type": "frame", "i": 6, "size": [1280, 800], "bytes": 74970, "ms": 113.1, "state": null}
+{"t": 8.106, "type": "line", "role": "instruct", "raw": "done \"The follow-up date for Granite Ridge Dental is set to 2027-01-12 and changes are saved.\"", "ok": true}
+{"t": 8.1061, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 6.6859, "t_first": 8.0502, "t_end": 8.1059, "tokens_in": 1374, "tokens_out": 30, "cost": 0.0007083}
+{"t": 8.1062, "type": "end", "status": "done: The follow-up date for Granite Ridge Dental is set to 2027-01-12 and changes are saved.", "success": null, "wall_s": 8.11, "actions": 6, "first_action_s": 1.2216, "looks": 5, "plans": 1, "decide_ttft_median_s": 1.141, "cost_usd": 0.00421, "unpriced_calls": 0, "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T07-nanoskydive-5/nano_runs/20261224-104807-desktop-5qdlooup"}

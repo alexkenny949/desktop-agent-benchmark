@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 15.47,
+ "ended_by": "agent",
+ "final_kind": "ask",
+ "agent": "ultradive",
+ "limit": "asked the user; no answer possible in a headless run",
+ "model_turns": 6,
+ "upstream_summary": null,
+ "terminal_lines": [
+  "❓ I can't find 'Supplier Contract - Brightwell Farms.txt' in the document library. The closest match is 'Supplier Contract - Brightwater Paper Mill.txt'. Did you mean that file, or is the Brightwell Farms file missing?   [Rename Brightwater Paper Mill file instead / The Brightwell file is missing - stop]   (answer on the pill or type it here)"
+ ]
+}

@@ -1,0 +1,3 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 167, "y": 888, "target": "Granite Ridge Dental customer link"}]}
+{"step": 2, "t": 2.12, "actions": [{"a": "click", "x": 255, "y": 712, "target": "Follow-up date field"}, {"a": "type", "text": "2027-01-12"}, {"a": "click", "x": 106, "y": 972, "target": "Save changes button"}, {"a": "look"}]}
+{"step": 3, "t": 4.24, "actions": [{"a": "done", "text": "Follow-up date for **Granite Ridge Dental** set to **2027-01-12** and saved (confirmation shown)."}]}

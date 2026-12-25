@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 8.28,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: The follow-up date for Granite Ridge Dental is set to 2027-01-12 and changes are saved.",
+ "says": [],
+ "nano_summary": {
+  "t": 8.1062,
+  "type": "end",
+  "status": "done: The follow-up date for Granite Ridge Dental is set to 2027-01-12 and changes are saved.",
+  "success": null,
+  "wall_s": 8.11,
+  "actions": 6,
+  "first_action_s": 1.2216,
+  "looks": 5,
+  "plans": 1,
+  "decide_ttft_median_s": 1.141,
+  "cost_usd": 0.00421,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T07-nanoskydive-5/nano_runs/20261224-104807-desktop-5qdlooup"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 10.2,
+ "ended_by": "agent",
+ "final_kind": "done",
+ "agent": "ultradive",
+ "limit": null,
+ "model_turns": 4,
+ "upstream_summary": "— 9.4s · 4 model calls · 6 actions · first-action latency median 1.89s · done",
+ "terminal_lines": [
+  "✅ Renamed 'Price List 2026.csv' to 'Price List 2026 - Archived.csv' — the document library confirms \"Document renamed.\""
+ ]
+}

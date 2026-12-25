@@ -1,0 +1,7 @@
+deskbench proxy on http://127.0.0.1:43461/v1 phase=full run_id=full-T19-ultradive-3 cap=$45.0 spent=$2.968683 (prior $0.000847) ledger=/workspace/opt/data/deskbench/repo/runs/spend_ledger.jsonl
+10:15:19 proxy code 501, message Unsupported method ('HEAD')
+10:15:19 proxy "HEAD /v1 HTTP/1.1" 501 -
+10:15:21 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:15:23 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:15:25 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:15:27 proxy "POST /v1/chat/completions HTTP/1.1" 200 -

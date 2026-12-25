@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 7.49,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: The note 'Customer confirmed the replacement parts arrived on December 21.' has been successfully added to ticket TK-311, as shown in the Notes table and confirmed by the 'Note added.' banner.",
+ "says": [],
+ "nano_summary": {
+  "t": 7.3331,
+  "type": "end",
+  "status": "done: The note 'Customer confirmed the replacement parts arrived on December 21.' has been successfully added to ticket TK-311, as shown in the Notes table and confirmed by the 'Note added.' banner.",
+  "success": null,
+  "wall_s": 7.33,
+  "actions": 4,
+  "first_action_s": 1.2062,
+  "looks": 5,
+  "plans": 1,
+  "decide_ttft_median_s": 0.934,
+  "cost_usd": 0.00421,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T05-nanoskydive-2/nano_runs/20261224-094646-desktop-pnv7fcsf"
+ }
+}

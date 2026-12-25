@@ -1,0 +1,17 @@
+{
+ "exit_code": 0,
+ "seconds": 42.22,
+ "ended_by": "agent",
+ "final_kind": "done",
+ "agent": "ultradive",
+ "limit": null,
+ "model_turns": 14,
+ "upstream_summary": "— 41.5s · 14 model calls · 16 actions · first-action latency median 1.55s · done",
+ "terminal_lines": [
+  "⚠ About to: clicking 'SO-2027 order link'  —  Esc to cancel (3s)",
+  "⚠ About to: clicking 'SO-2027 order link'  —  Esc to cancel (3s)",
+  "⚠ About to: clicking 'SO-2027 order link'  —  Esc to cancel (3s)",
+  "⚠ About to: clicking 'SO-2027 order link'  —  Esc to cancel (3s)",
+  "✅ Quantity on order **SO-2027** has been updated to **8** and saved."
+ ]
+}

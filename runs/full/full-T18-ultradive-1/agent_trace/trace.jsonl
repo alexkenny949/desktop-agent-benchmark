@@ -1,0 +1,3 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 201, "y": 211, "target": "Search box"}, {"a": "type", "text": "Ortega"}, {"a": "click", "x": 412, "y": 211, "target": "Search button"}, {"a": "look"}]}
+{"step": 2, "t": 2.47, "actions": [{"a": "click", "x": 169, "y": 444, "target": "Ortega Landscaping customer link"}, {"a": "look"}]}
+{"step": 3, "t": 4.56, "actions": [{"a": "ask", "text": "Ortega Landscaping (C-1008) is marked Deleted \u2014 \"Account closed at customer request\" \u2014 so its address can't be edited until it's restored. How should I proceed?", "options": ["Restore the customer, then update the address", "Cancel \u2014 leave it deleted"]}]}

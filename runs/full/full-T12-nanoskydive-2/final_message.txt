@@ -1,0 +1,1 @@
+done: The Email field now shows orders@alderfinch.example.com and the page confirms 'Changes saved.', so the email address has been updated successfully.

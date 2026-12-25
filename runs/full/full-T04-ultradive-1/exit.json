@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 10.41,
+ "ended_by": "agent",
+ "final_kind": "done",
+ "agent": "ultradive",
+ "limit": null,
+ "model_turns": 5,
+ "upstream_summary": "— 9.6s · 5 model calls · 6 actions · first-action latency median 1.40s · done",
+ "terminal_lines": [
+  "✅ Invoice INV-1049 marked as **Paid** with paid-on date 2026-12-18. Changes saved."
+ ]
+}

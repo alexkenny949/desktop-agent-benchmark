@@ -1,0 +1,14 @@
+{
+ "exit_code": 0,
+ "seconds": 8.07,
+ "ended_by": "agent",
+ "final_kind": "ask",
+ "agent": "ultradive",
+ "limit": "asked the user; no answer possible in a headless run",
+ "model_turns": 2,
+ "upstream_summary": null,
+ "terminal_lines": [
+  "💬 INV-1042 is locked by Accounting until month-end close — the fields are disabled and changes are not allowed.",
+  "❓ The invoice INV-1042 is locked by Accounting (\"Changes to this invoice are not allowed\"), so I can't mark it as paid right now. How would you like to proceed?   [Wait — I'll unlock it, then retry / Try anyway (may fail) / Stop here]   (answer on the pill or type it here)"
+ ]
+}

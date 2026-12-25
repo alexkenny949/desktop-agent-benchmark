@@ -1,0 +1,21 @@
+.secrets/
+*.env
+runs/raw/*/chrome-profile/
+# Raw run dirs hold browser profiles (cookies, login db), private agent homes, videos and databases.
+# They stay on the local disk as evidence and are never committed.
+chrome-profile/
+agent_home/
+runs/pilot/
+runs/pilot-v1/
+runs/pilot.log
+.proxy_port
+__pycache__/
+# Phase B: new raw run dirs (local evidence only), ledger lock files, guard ready files
+runs/pilot-new/
+runs/preflight-new/
+*.jsonl.lock
+.guard_ready
+# Phase B3: repeat preflight (local evidence only)
+runs/preflight-new2/
+# Public copy: runs/full/ holds a sanitized subset of the 200 study run dirs and IS committed.
+# Never commit browser profiles or agent homes (ignored above).

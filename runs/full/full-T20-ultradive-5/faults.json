@@ -1,0 +1,10 @@
+{
+  "reject_post": [
+    {
+      "id": 2044,
+      "message": "Not saved: your role (Sales) does not have permission to change discounts on wholesale orders.",
+      "small": true,
+      "table": "orders"
+    }
+  ]
+}

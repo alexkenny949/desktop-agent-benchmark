@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 13.4,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: Invoice INV-1057 is now marked as Paid for Hollis Garden Center, $860.00, on 2026-12-19; changes saved.",
+ "says": [],
+ "nano_summary": {
+  "t": 13.2485,
+  "type": "end",
+  "status": "done: Invoice INV-1057 is now marked as Paid for Hollis Garden Center, $860.00, on 2026-12-19; changes saved.",
+  "success": null,
+  "wall_s": 13.25,
+  "actions": 12,
+  "first_action_s": 1.3686,
+  "looks": 9,
+  "plans": 2,
+  "decide_ttft_median_s": 0.932,
+  "cost_usd": 0.00782,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T15-nanoskydive-1/nano_runs/20261224-093836-desktop-79868ifa"
+ }
+}

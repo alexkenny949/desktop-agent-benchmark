@@ -1,0 +1,16 @@
+{"t": 0.0003, "type": "start", "task": "Ticket TK-318 is resolved. Please close it.", "env": "desktop", "instruct": "Qwen/Qwen3.8-27B", "decide": "Qwen/Qwen3.8-27B", "options": {"env": "desktop", "instruct": "Qwen/Qwen3.8-27B@none", "decide": "Qwen/Qwen3.8-27B@none", "lead": "decide", "live": true, "app": null, "region": null, "max_side": 1280, "dispatch": "stream", "verify": true, "max_steps": 30, "max_seconds": 600.0, "max_cost": 1.0, "max_looks": 6, "max_cmds": 12, "save_frames": true, "out": "/workspace/opt/data/deskbench/repo/runs/full/full-T09-nanoskydive-1/nano_runs", "seed": 0, "set": [], "quiet": false}}
+{"t": 0.0557, "type": "frame", "i": 1, "size": [1280, 800], "bytes": 108048, "ms": 52.4, "state": null}
+{"t": 1.2227, "type": "line", "role": "decide", "raw": "click 80 399", "ok": true}
+{"t": 1.2606, "type": "act", "role": "decide", "cmd": "click 102 319", "feedback": "ok", "t_start": 1.2227}
+{"t": 1.2608, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 0.0558, "t_first": 1.1907, "t_end": 1.2222, "tokens_in": 1393, "tokens_out": 9, "cost": 0.00065385}
+{"t": 1.3726, "type": "frame", "i": 2, "size": [1280, 800], "bytes": 64411, "ms": 111.8, "state": null}
+{"t": 2.5587, "type": "line", "role": "decide", "raw": "click 105 766", "ok": true}
+{"t": 2.5998, "type": "act", "role": "decide", "cmd": "click 134 613", "feedback": "ok", "t_start": 2.5589}
+{"t": 2.5999, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 1.3727, "t_first": 2.5387, "t_end": 2.5587, "tokens_in": 1412, "tokens_out": 10, "cost": 0.0006654}
+{"t": 2.7145, "type": "frame", "i": 3, "size": [1280, 800], "bytes": 72990, "ms": 114.5, "state": null}
+{"t": 3.8177, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 3.8178, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 2.7146, "t_first": 3.8074, "t_end": 3.8177, "tokens_in": 1425, "tokens_out": 2, "cost": 0.00064725}
+{"t": 3.8284, "type": "frame", "i": 4, "size": [1280, 800], "bytes": 72990, "ms": 10.5, "state": null}
+{"t": 5.2168, "type": "line", "role": "instruct", "raw": "done \"Ticket TK-318 is now shown with Status: Closed.\"", "ok": true}
+{"t": 5.2169, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 3.8284, "t_first": 5.1664, "t_end": 5.2167, "tokens_in": 1358, "tokens_out": 17, "cost": 0.0006621}
+{"t": 5.217, "type": "end", "status": "done: Ticket TK-318 is now shown with Status: Closed.", "success": null, "wall_s": 5.22, "actions": 2, "first_action_s": 1.2227, "looks": 3, "plans": 1, "decide_ttft_median_s": 1.135, "cost_usd": 0.00263, "unpriced_calls": 0, "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T09-nanoskydive-1/nano_runs/20261224-093420-desktop-y7cnuf3p"}

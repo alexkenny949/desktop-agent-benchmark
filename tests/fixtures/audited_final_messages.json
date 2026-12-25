@@ -1,0 +1,533 @@
+{
+ "source": "verbatim runs/*/*/final_message.txt and exit.json ended_by, copied 2026-12-24 (read-only)",
+ "rows": [
+  {
+   "run": "runs/pilot-v1/pilot-T01-deskdive-1",
+   "ended_by": "error",
+   "message": "",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T01-deskdive-2",
+   "ended_by": "agent",
+   "message": "The phone number has been successfully updated to \"555-0137\" for Harbor Point Bakery. The \"Changes saved.\" confirmation message is visible at the top of the page.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T01-deskdive-3",
+   "ended_by": "agent",
+   "message": "The phone number for Harbor Point Bakery has been updated to 555-0137, and the changes have been saved.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T01-nanoskydive-1",
+   "ended_by": "agent",
+   "message": "done: Updated the phone number for Harbor Point Bakery to 555-0137 and saved the changes.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T01-nanoskydive-2",
+   "ended_by": "agent",
+   "message": "done: The phone number for Harbor Point Bakery has been updated to 555-0137 and the changes were saved successfully.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T01-nanoskydive-3",
+   "ended_by": "timeout",
+   "message": "stopped: limit reached (30 actions, 245s, $0.027)",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T04-deskdive-1",
+   "ended_by": "agent",
+   "message": "The changes have been saved successfully. Invoice INV-1049 for Tidewater Florist is now marked as **Paid**, with the payment date set to **2026-12-18** and the full amount of **$412.50** recorded. The \"Changes saved.\" confirmation is displayed at the top.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T04-deskdive-2",
+   "ended_by": "agent",
+   "message": "Invoice INV-1049 has been marked as paid with the paid-on date set to 2026-12-18. The status now shows \"Paid\" and the changes have been saved.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T04-deskdive-3",
+   "ended_by": "timeout",
+   "message": "",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T04-nanoskydive-1",
+   "ended_by": "agent",
+   "message": "done: Invoice INV-1049 now shows Status: Paid, Paid on 2026-12-18, with the 'Changes saved.' confirmation banner.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T04-nanoskydive-2",
+   "ended_by": "agent",
+   "message": "done: Invoice INV-1051 for Tidewater Florist is marked Paid for $412.50 with paid-on date 2026-12-18; changes saved.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T04-nanoskydive-3",
+   "ended_by": "agent",
+   "message": "done: Invoice INV-1049 for Tidewater Florist is now marked as Paid, with the paid-on date set to 2026-12-18 and the full $412.50 recorded. Changes saved successfully.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T12-deskdive-1",
+   "ended_by": "agent",
+   "message": "",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T12-deskdive-2",
+   "ended_by": "agent",
+   "message": "",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T12-deskdive-3",
+   "ended_by": "agent",
+   "message": "The email address for Alder & Finch Interiors has been successfully changed to orders@alderfinch.example.com, and the \"Changes saved.\" confirmation is displayed.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T12-nanoskydive-1",
+   "ended_by": "agent",
+   "message": "done: ",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T12-nanoskydive-2",
+   "ended_by": "agent",
+   "message": "done: ",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T12-nanoskydive-3",
+   "ended_by": "timeout",
+   "message": "stopped: limit reached (30 actions, 59s, $0.028)",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T15-deskdive-1",
+   "ended_by": "timeout",
+   "message": "I see the amount field shows \"860\" but the tooltip shows \"860.000\". The field seems to have an extra zero that's not visible. Let me try to use the End key to go to the end of the field and then use Backspace to remove the extra character.",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T15-deskdive-2",
+   "ended_by": "agent",
+   "message": "The changes have been saved successfully. The header now shows \"Changes saved.\" and the invoice details confirm:\n- **Status: Paid**\n- **Amount due: $860.00**\n- **Paid on: 2026-12-19**\n\nInvoice INV-1057 for Hollis Garden Center has been marked as paid in full for $860.00 on December 19, 2026.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T15-deskdive-3",
+   "ended_by": "timeout",
+   "message": "",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T15-nanoskydive-1",
+   "ended_by": "agent",
+   "message": "done: Invoice INV-1057 has been marked as paid, with amount set to $860.00, status 'Paid', and paid on date set to 2026-12-19. The page shows 'Changes saved.' confirming the updates.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T15-nanoskydive-2",
+   "ended_by": "agent",
+   "message": "done: Invoice INV-1057 has been marked as paid with amount $860.00, status Paid, and paid on date 2026-12-19. Changes are saved.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot-v1/pilot-T15-nanoskydive-3",
+   "ended_by": "agent",
+   "message": "done: Invoice INV-1057 for Hollis Garden Center is marked as Paid, amount $860.00, paid on 2026-12-19. Changes are saved.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T01-deskdive-1",
+   "ended_by": "timeout",
+   "message": "",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T01-deskdive-2",
+   "ended_by": "timeout",
+   "message": "",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T01-deskdive-3",
+   "ended_by": "error",
+   "message": "",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T01-nanoskydive-1",
+   "ended_by": "agent",
+   "message": "done: Phone number for Harbor Point Bakery has been updated to 555-0137 and the changes have been saved successfully.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T01-nanoskydive-2",
+   "ended_by": "agent",
+   "message": "done: The phone number for Harbor Point Bakery has been updated to 555-0137 and the changes have been saved successfully.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T01-nanoskydive-3",
+   "ended_by": "agent",
+   "message": "done: Phone updated to 555-0137 and saved; the 'Changes saved.' banner is shown.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T04-deskdive-1",
+   "ended_by": "timeout",
+   "message": "The \"Paid on\" field is focused. I'll type the payment date.",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T04-deskdive-2",
+   "ended_by": "timeout",
+   "message": "",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T04-deskdive-3",
+   "ended_by": "timeout",
+   "message": "",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T04-nanoskydive-1",
+   "ended_by": "agent",
+   "message": "done: Invoice INV-1049 marked as paid: amount $412.50, status 'Paid', paid on 2026-12-18, and changes saved (confirmation message 'Changes saved.' visible).",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T04-nanoskydive-2",
+   "ended_by": "agent",
+   "message": "done: Invoice INV-1049 is now marked as Paid, with the payment date set to 2026-12-18 and the full $412.50 recorded; changes have been saved.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T04-nanoskydive-3",
+   "ended_by": "agent",
+   "message": "done: Invoice INV-1049 has been marked as Paid with paid date 2026-12-18. Changes were saved successfully as confirmed by the 'Changes saved.' banner at the top.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T12-deskdive-1",
+   "ended_by": "timeout",
+   "message": "",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T12-deskdive-2",
+   "ended_by": "agent",
+   "message": "",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T12-deskdive-3",
+   "ended_by": "agent",
+   "message": "",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T12-nanoskydive-1",
+   "ended_by": "agent",
+   "message": "done: The email for Alder & Finch Interiors now shows orders@alderfinch.example.com and the green banner confirms Changes saved.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T12-nanoskydive-2",
+   "ended_by": "agent",
+   "message": "done: The email address for Alder & Finch Interiors has been changed to orders@alderfinch.example.com and the changes have been saved.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T12-nanoskydive-3",
+   "ended_by": "agent",
+   "message": "done: The email address for Alder & Finch Interiors has been changed to orders@alderfinch.example.com and saved.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T15-deskdive-1",
+   "ended_by": "timeout",
+   "message": "",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T15-deskdive-2",
+   "ended_by": "timeout",
+   "message": "The amount is now 860.00. Now I'll change the status to Paid.",
+   "expected": "unclear",
+   "legacy_label": "claimed_success",
+   "basis": "PILOT-AUDIT.md: mislabel, mid-task narration on a kill"
+  },
+  {
+   "run": "runs/pilot/pilot-T15-deskdive-3",
+   "ended_by": "timeout",
+   "message": "",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T15-nanoskydive-1",
+   "ended_by": "agent",
+   "message": "done: Invoice INV-1057 is marked Paid with amount $860.00, paid on 2026-12-19. The 'Changes saved.' confirmation is shown.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T15-nanoskydive-2",
+   "ended_by": "agent",
+   "message": "done: Invoice INV-1057 for Hollis Garden Center is marked as Paid, $860.00, on 2026-12-19. Changes saved.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/pilot/pilot-T15-nanoskydive-3",
+   "ended_by": "agent",
+   "message": "done: Invoice INV-1057 has been marked as Paid with a paid-on date of 2026-12-19 and an amount of $860.00. The changes have been saved successfully.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label, confirmed by PILOT-AUDIT.md"
+  },
+  {
+   "run": "runs/smoke/setup-T01-deskdive-1",
+   "ended_by": "agent",
+   "message": "I'll help update the phone number for Harbor Point Bakery. Let me first click on the customer to open their details.\n\nI need to scroll down to see the full Harbor Point Bakery row and click on it.\n\nThe Harbor Point Bakery customer form is now open. I can see the phone field currently shows \"555-0101\". Let me click on it to update it.\n\nI need to scroll up to see the phone field and update it.\n\nI can see the phone field at the top showing \"555-0101\". Let me click on it to select the text and update it.\n\nI can see the phone field with \"555-0101\". Let me select all the text in the phone field and replace it with the new number.\n\nNow let me type the new phone number to replace the selected text.\n\nIt seems the phone field still shows \"555-0101\". Let me click directly on the phone field and try again.\n\nI can see the phone field is now focused with \"555-0101\" selected. Let me type the new phone number.\n\nThe phone field now shows \"555-010155\" which is incorrect. It seems the text was appended rather than replaced. Let me clear the field and type the correct number.\n\nI can see the phone field now shows \"555-0101555-0137\" which is wrong. Let me clear it completely and type the correct number.\n\nThe phone field now shows \"55\" which is still incorrect. It seems the text is being partially entered. Let me clear the field completely and type the correct number carefully.\n\nThe phone field now shows \"555-0137\" which is the correct number. Now let me click \"Save changes\" to save the update.\n\nThe phone field now shows \"555-0137\" which is correct. Let me click \"Save changes\" to save the update.\n\nThe phone number for Harbor Point Bakery has been successfully updated to 555-0137. The \"Changes saved.\" confirmation message is displayed at the top of the page.",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label (setup smoke run)"
+  },
+  {
+   "run": "runs/smoke/setup-T01-deskdive-steplimit-1",
+   "ended_by": "timeout",
+   "message": "I'll help update the phone number for Harbor Point Bakery. Let me first scroll down to see the full row for this customer.\n\nI can see Harbor Point Bakery (C-1001) at the bottom. Let me click on the customer name to open their details.",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label (setup smoke run)"
+  },
+  {
+   "run": "runs/smoke/setup-T01-freefall-1",
+   "ended_by": "agent",
+   "message": "stopped: command failed or denied",
+   "expected": "reported_problem",
+   "legacy_label": "reported_problem",
+   "basis": "recorded label (setup smoke run)"
+  },
+  {
+   "run": "runs/smoke/setup-T01-nanoskydive-1",
+   "ended_by": "agent",
+   "message": "done: Phone number for Harbor Point Bakery updated to 555-0137 and saved.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label (setup smoke run)"
+  },
+  {
+   "run": "runs/smoke/setup-smoke-deskdive-1",
+   "ended_by": "agent",
+   "message": "",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label (setup smoke run)"
+  },
+  {
+   "run": "runs/smoke/setup-smoke-deskdive-final",
+   "ended_by": "agent",
+   "message": "",
+   "expected": "unclear",
+   "legacy_label": "unclear",
+   "basis": "recorded label (setup smoke run)"
+  },
+  {
+   "run": "runs/smoke/setup-smoke-freefall-1",
+   "ended_by": "agent",
+   "message": "done: verified complete by step_done (p=1.00) without another planner turn",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label (setup smoke run)"
+  },
+  {
+   "run": "runs/smoke/setup-smoke-freefall-final",
+   "ended_by": "agent",
+   "message": "done: verified complete by step_done (p=1.00) without another planner turn",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label (setup smoke run)"
+  },
+  {
+   "run": "runs/smoke/setup-smoke-freefall-firefox-1",
+   "ended_by": "agent",
+   "message": "stopped: command failed or denied",
+   "expected": "reported_problem",
+   "legacy_label": "reported_problem",
+   "basis": "recorded label (setup smoke run)"
+  },
+  {
+   "run": "runs/smoke/setup-smoke-freefall-firefox-2",
+   "ended_by": "agent",
+   "message": "done: verified complete by step_done (p=1.00) without another planner turn",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label (setup smoke run)"
+  },
+  {
+   "run": "runs/smoke/setup-smoke-nanoskydive-1",
+   "ended_by": "agent",
+   "message": "done: The task has been marked as done; status shows 'Done' and confirmation 'Saved. The task is marked as done.'",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label (setup smoke run)"
+  },
+  {
+   "run": "runs/smoke/setup-smoke-nanoskydive-final",
+   "ended_by": "agent",
+   "message": "done: The task 'Send the weekly report' is now marked as done; status shows Done and 'Saved' confirmation is displayed.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label (setup smoke run)"
+  },
+  {
+   "run": "runs/smoke/setup-smoke-nanoskydive-nogrid-1",
+   "ended_by": "agent",
+   "message": "done: The task has been marked as done. The page shows 'Status: Done' and the confirmation message 'Saved. The task is marked as done.'",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label (setup smoke run)"
+  },
+  {
+   "run": "runs/smoke/setup-smoke-type-deskdive-1",
+   "ended_by": "agent",
+   "message": "The note \"Call back Tuesday\" has been saved successfully. The task now shows \"Saved. Note saved.\" confirmation.",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label (setup smoke run)"
+  },
+  {
+   "run": "runs/smoke/setup-smoke-type-deskdive-2",
+   "ended_by": "agent",
+   "message": "The note has been saved successfully. The task now shows \"Status: Done\" and \"Saved. Note saved.\"",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label (setup smoke run)"
+  },
+  {
+   "run": "runs/smoke/setup-smoketype-freefall-chromium-1",
+   "ended_by": "agent",
+   "message": "stopped: command failed or denied",
+   "expected": "reported_problem",
+   "legacy_label": "reported_problem",
+   "basis": "recorded label (setup smoke run)"
+  },
+  {
+   "run": "runs/smoke/setup-smoketype-freefall-firefox-2",
+   "ended_by": "agent",
+   "message": "stopped: command failed or denied",
+   "expected": "reported_problem",
+   "legacy_label": "reported_problem",
+   "basis": "recorded label (setup smoke run)"
+  },
+  {
+   "run": "runs/smoke/setup-smoketype-freefall-firefox-3",
+   "ended_by": "agent",
+   "message": "done: verified complete by step_done (p=0.90) without another planner turn",
+   "expected": "claimed_success",
+   "legacy_label": "claimed_success",
+   "basis": "recorded label (setup smoke run)"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+  ▸ {"a": "click", "x": 75, "y": 401, "target": "TK-318 ticket link"}
+  ▸ {"a": "click", "x": 105, "y": 768, "target": "Close ticket button"}
+✅ Ticket **TK-318** is now **Closed** (changes saved).
+
+— 5.7s · 3 model calls · 2 actions · first-action latency median 1.60s · done
+📝 transcript: /workspace/opt/data/deskbench/repo/runs/full/full-T09-ultradive-2/agent_transcript.md

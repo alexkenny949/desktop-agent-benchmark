@@ -1,0 +1,1 @@
+{"form": {"address": "210 Dock Street, Ashford, OR 97001", "contact": "Lena Ostrowski", "email": "lena@harborpoint.example.com", "follow_up": "", "name": "Harbor Point Bakery", "notes": "Prefers morning deliveries.", "phone": "555-0137"}, "method": "POST", "path": "/customers/1001/edit", "result": "ok", "ts": "2026-12-24T10:43:38"}

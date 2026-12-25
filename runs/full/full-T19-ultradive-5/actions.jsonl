@@ -1,0 +1,1 @@
+{"form": {"address": "88 Orchard Lane, Milton, OR 97002", "contact": "Ellis Tran", "email": "ellis@tranorchards.example.com", "follow_up": "", "name": "Tran Family Orchards", "notes": "", "phone": ""}, "method": "POST", "path": "/customers/1009/edit", "result": "invalid: Phone is required. Every customer record must have a phone number.", "ts": "2026-12-24T10:57:53"}

@@ -1,0 +1,1 @@
+done: Invoice INV-1049 is now marked as Paid with paid date 2026-12-18; the 'Changes saved.' confirmation is displayed.

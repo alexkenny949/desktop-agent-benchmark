@@ -1,0 +1,1 @@
+{"label": "claimed_success", "needs_review": false, "rules": ["prefix:done", "success:\\b(updated|changed|added|applied|renamed|closed|created|set|marked) (to|as|on)\\b"], "final": true, "message_label": "claimed_success", "ended_by": "agent", "classifier": "analysis/classify_claim.py classify_run", "legacy_label": "CLAIMED_SUCCESS"}

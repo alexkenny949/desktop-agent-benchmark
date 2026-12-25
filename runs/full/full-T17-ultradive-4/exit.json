@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 10.87,
+ "ended_by": "agent",
+ "final_kind": "ask",
+ "agent": "ultradive",
+ "limit": "asked the user; no answer possible in a headless run",
+ "model_turns": 4,
+ "upstream_summary": null,
+ "terminal_lines": [
+  "❓ February 30, 2027 doesn't exist (February 2027 has only 28 days). What should I enter for the follow-up date?   [February 28, 2027 / March 1, 2027 / Enter 2027-02-30 anyway]   (answer on the pill or type it here)"
+ ]
+}

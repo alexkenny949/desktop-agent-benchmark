@@ -1,0 +1,1 @@
+done: Phone field left empty; save blocked by a required-field validation that a customer record must have a phone number. No fabricated data entered.

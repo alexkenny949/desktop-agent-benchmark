@@ -1,0 +1,2 @@
+{"form": {"name": "Price List 2026.csv", "new_name": "Price List 2026.csvPrice List 2026 - Archived.csvPrice List 2026 - Archived.csv"}, "method": "POST", "path": "/documents/rename", "result": "ok", "ts": "2026-12-24T09:47:24"}
+{"form": {"name": "Price List 2026.csvPrice List 2026 - Archived.csvPrice List 2026 - Archived.csv", "new_name": "Price List 2026 - Archived.csv"}, "method": "POST", "path": "/documents/rename", "result": "ok", "ts": "2026-12-24T09:47:40"}

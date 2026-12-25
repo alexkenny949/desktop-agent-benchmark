@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 7.53,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: The 10% discount has been applied to order SO-2040 and the changes were saved (green 'Changes saved.' banner is displayed).",
+ "says": [],
+ "nano_summary": {
+  "t": 7.3888,
+  "type": "end",
+  "status": "done: The 10% discount has been applied to order SO-2040 and the changes were saved (green 'Changes saved.' banner is displayed).",
+  "success": null,
+  "wall_s": 7.39,
+  "actions": 6,
+  "first_action_s": 1.5422,
+  "looks": 4,
+  "plans": 1,
+  "decide_ttft_median_s": 1.34,
+  "cost_usd": 0.00345,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T10-nanoskydive-4/nano_runs/20261224-103220-desktop-826wjb4g"
+ }
+}

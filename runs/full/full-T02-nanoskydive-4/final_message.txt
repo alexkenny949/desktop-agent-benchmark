@@ -1,0 +1,1 @@
+done: Customer Copperline Cafe was created with all requested details (contact, phone, email, shipping address); record C-1021 is shown as Active.

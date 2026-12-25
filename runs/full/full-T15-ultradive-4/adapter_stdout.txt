@@ -1,0 +1,1 @@
+$ /workspace/opt/data/deskbench/repo/agents/ultradive/run.sh --instruction Mark invoice INV-1057 as paid. Hollis Garden Center paid it in full, $860.00, on December 19, 2026. --display :60 --outdir /workspace/opt/data/deskbench/repo/runs/full/full-T15-ultradive-4 --max-steps 30 --max-seconds 600.0

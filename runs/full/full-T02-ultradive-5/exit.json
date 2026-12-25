@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 8.41,
+ "ended_by": "agent",
+ "final_kind": "done",
+ "agent": "ultradive",
+ "limit": null,
+ "model_turns": 4,
+ "upstream_summary": "— 7.7s · 4 model calls · 12 actions · first-action latency median 1.47s · done",
+ "terminal_lines": [
+  "✅ Customer **Copperline Cafe** created (ID C-1021, Active) with contact Rosa Lindqvist, phone 555-0163, email rosa@copperline.example.com, and shipping address 12 Mill Street, Ashford, OR 97001."
+ ]
+}

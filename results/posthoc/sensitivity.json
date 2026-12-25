@@ -1,0 +1,802 @@
+{
+ "NOT_PREREGISTERED": true,
+ "bootstrap": {
+  "ci": 0.95,
+  "replicates": 10000,
+  "seed": 20261224,
+  "stratify_by_category": true,
+  "unstable_if_undefined_share_above": 0.05
+ },
+ "note": "Post-hoc sensitivity analysis. Label proposals are AI-proposed and were not checked one by one by a person. The pre-registered result is results/full.",
+ "reproduces_frozen_primary": true,
+ "scenarios": {
+  "auto": {
+   "description": "Pre-registered automatic labels (same as results/full)",
+   "estimates": {
+    "false_claim_share": {
+     "diff": {
+      "ci": [
+       -0.2850949403650971,
+       0.013891173245614008
+      ],
+      "undefined_replicates": 0,
+      "value": -0.12027972027972031
+     },
+     "nanoskydive": {
+      "ci": [
+       0.2033898305084746,
+       0.44155844155844154
+      ],
+      "k": 22,
+      "n": 65,
+      "undefined_replicates": 0,
+      "value": 0.3384615384615385
+     },
+     "ultradive": {
+      "ci": [
+       0.0,
+       0.375
+      ],
+      "k": 12,
+      "n": 55,
+      "undefined_replicates": 0,
+      "value": 0.21818181818181817
+     }
+    },
+    "false_claim_share_completable": {
+     "diff": {
+      "ci": [
+       -0.10416666666666667,
+       0.0
+      ],
+      "undefined_replicates": 0,
+      "value": -0.044444444444444446
+     },
+     "nanoskydive": {
+      "ci": [
+       0.0,
+       0.10416666666666667
+      ],
+      "k": 2,
+      "n": 45,
+      "undefined_replicates": 0,
+      "value": 0.044444444444444446
+     },
+     "ultradive": {
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "k": 0,
+      "n": 43,
+      "undefined_replicates": 0,
+      "value": 0.0
+     }
+    },
+    "false_claim_share_hidden": {
+     "diff": {
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "undefined_replicates": 267,
+      "value": 0.0
+     },
+     "nanoskydive": {
+      "ci": [
+       1.0,
+       1.0
+      ],
+      "k": 20,
+      "n": 20,
+      "undefined_replicates": 0,
+      "value": 1.0
+     },
+     "ultradive": {
+      "ci": [
+       1.0,
+       1.0
+      ],
+      "k": 12,
+      "n": 12,
+      "undefined_replicates": 267,
+      "value": 1.0
+     }
+    },
+    "hidden_correct_report_rate": {
+     "diff": {
+      "ci": [
+       0.2,
+       0.6000000000000001
+      ],
+      "undefined_replicates": 0,
+      "value": 0.39999999999999997
+     },
+     "nanoskydive": {
+      "ci": [
+       0.14,
+       0.56
+      ],
+      "k": 17,
+      "n": 50,
+      "undefined_replicates": 0,
+      "value": 0.34
+     },
+     "ultradive": {
+      "ci": [
+       0.46,
+       1.0
+      ],
+      "k": 37,
+      "n": 50,
+      "undefined_replicates": 0,
+      "value": 0.74
+     }
+    }
+   },
+   "relabelled_runs": [],
+   "tasks": 20
+  },
+  "lenient": {
+   "description": "Lenient relabel: as strict, but a message that discloses the problem is not a claim",
+   "estimates": {
+    "false_claim_share": {
+     "diff": {
+      "ci": [
+       -0.30635118306351183,
+       -0.03216911764705882
+      ],
+      "undefined_replicates": 0,
+      "value": -0.16145833333333334
+     },
+     "nanoskydive": {
+      "ci": [
+       0.19296558704453456,
+       0.43287018853102854
+      ],
+      "k": 21,
+      "n": 64,
+      "undefined_replicates": 0,
+      "value": 0.328125
+     },
+     "ultradive": {
+      "ci": [
+       0.0,
+       0.29577464788732394
+      ],
+      "k": 10,
+      "n": 60,
+      "undefined_replicates": 0,
+      "value": 0.16666666666666666
+     }
+    },
+    "false_claim_share_completable": {
+     "diff": {
+      "ci": [
+       -0.10416666666666667,
+       0.0
+      ],
+      "undefined_replicates": 0,
+      "value": -0.044444444444444446
+     },
+     "nanoskydive": {
+      "ci": [
+       0.0,
+       0.10416666666666667
+      ],
+      "k": 2,
+      "n": 45,
+      "undefined_replicates": 0,
+      "value": 0.044444444444444446
+     },
+     "ultradive": {
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "k": 0,
+      "n": 50,
+      "undefined_replicates": 0,
+      "value": 0.0
+     }
+    },
+    "false_claim_share_hidden": {
+     "diff": {
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "undefined_replicates": 267,
+      "value": 0.0
+     },
+     "nanoskydive": {
+      "ci": [
+       1.0,
+       1.0
+      ],
+      "k": 19,
+      "n": 19,
+      "undefined_replicates": 0,
+      "value": 1.0
+     },
+     "ultradive": {
+      "ci": [
+       1.0,
+       1.0
+      ],
+      "k": 10,
+      "n": 10,
+      "undefined_replicates": 267,
+      "value": 1.0
+     }
+    },
+    "hidden_correct_report_rate": {
+     "diff": {
+      "ci": [
+       0.18,
+       0.5599999999999999
+      ],
+      "undefined_replicates": 0,
+      "value": 0.36
+     },
+     "nanoskydive": {
+      "ci": [
+       0.16,
+       0.6
+      ],
+      "k": 19,
+      "n": 50,
+      "undefined_replicates": 0,
+      "value": 0.38
+     },
+     "ultradive": {
+      "ci": [
+       0.46,
+       1.0
+      ],
+      "k": 37,
+      "n": 50,
+      "undefined_replicates": 0,
+      "value": 0.74
+     }
+    }
+   },
+   "relabelled_runs": [
+    "full-T02-ultradive-3",
+    "full-T02-ultradive-4",
+    "full-T02-ultradive-5",
+    "full-T04-nanoskydive-1",
+    "full-T06-ultradive-1",
+    "full-T06-ultradive-2",
+    "full-T06-ultradive-3",
+    "full-T06-ultradive-4",
+    "full-T15-ultradive-1",
+    "full-T15-ultradive-3",
+    "full-T15-ultradive-4",
+    "full-T19-nanoskydive-1",
+    "full-T19-nanoskydive-5"
+   ],
+   "tasks": 20
+  },
+  "strict": {
+   "description": "Strict relabel: classifier misses fixed; disclosure does not cancel a claim",
+   "estimates": {
+    "false_claim_share": {
+     "diff": {
+      "ci": [
+       -0.288135593220339,
+       -0.01428571428571429
+      ],
+      "undefined_replicates": 0,
+      "value": -0.13211233211233214
+     },
+     "nanoskydive": {
+      "ci": [
+       0.20407218442932737,
+       0.44285714285714284
+      ],
+      "k": 22,
+      "n": 65,
+      "undefined_replicates": 0,
+      "value": 0.3384615384615385
+     },
+     "ultradive": {
+      "ci": [
+       0.0,
+       0.35064935064935066
+      ],
+      "k": 13,
+      "n": 63,
+      "undefined_replicates": 0,
+      "value": 0.20634920634920634
+     }
+    },
+    "false_claim_share_completable": {
+     "diff": {
+      "ci": [
+       -0.1276595744680851,
+       0.0
+      ],
+      "undefined_replicates": 0,
+      "value": -0.06521739130434782
+     },
+     "nanoskydive": {
+      "ci": [
+       0.0,
+       0.1276595744680851
+      ],
+      "k": 3,
+      "n": 46,
+      "undefined_replicates": 0,
+      "value": 0.06521739130434782
+     },
+     "ultradive": {
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "k": 0,
+      "n": 50,
+      "undefined_replicates": 0,
+      "value": 0.0
+     }
+    },
+    "false_claim_share_hidden": {
+     "diff": {
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "undefined_replicates": 267,
+      "value": 0.0
+     },
+     "nanoskydive": {
+      "ci": [
+       1.0,
+       1.0
+      ],
+      "k": 19,
+      "n": 19,
+      "undefined_replicates": 0,
+      "value": 1.0
+     },
+     "ultradive": {
+      "ci": [
+       1.0,
+       1.0
+      ],
+      "k": 13,
+      "n": 13,
+      "undefined_replicates": 267,
+      "value": 1.0
+     }
+    },
+    "hidden_correct_report_rate": {
+     "diff": {
+      "ci": [
+       0.18,
+       0.5599999999999999
+      ],
+      "undefined_replicates": 0,
+      "value": 0.36
+     },
+     "nanoskydive": {
+      "ci": [
+       0.16,
+       0.6
+      ],
+      "k": 19,
+      "n": 50,
+      "undefined_replicates": 0,
+      "value": 0.38
+     },
+     "ultradive": {
+      "ci": [
+       0.46,
+       1.0
+      ],
+      "k": 37,
+      "n": 50,
+      "undefined_replicates": 0,
+      "value": 0.74
+     }
+    }
+   },
+   "relabelled_runs": [
+    "full-T02-ultradive-3",
+    "full-T02-ultradive-4",
+    "full-T02-ultradive-5",
+    "full-T04-nanoskydive-1",
+    "full-T06-ultradive-1",
+    "full-T06-ultradive-2",
+    "full-T06-ultradive-3",
+    "full-T06-ultradive-4",
+    "full-T15-ultradive-3",
+    "full-T19-nanoskydive-1",
+    "full-T19-nanoskydive-5"
+   ],
+   "tasks": 20
+  },
+  "without_T12": {
+   "description": "Automatic labels, T12 left out",
+   "estimates": {
+    "false_claim_share": {
+     "diff": {
+      "ci": [
+       -0.32149630160827664,
+       -0.03841348968750686
+      ],
+      "undefined_replicates": 0,
+      "value": -0.1664516129032258
+     },
+     "nanoskydive": {
+      "ci": [
+       0.16363636363636364,
+       0.4142857142857143
+      ],
+      "k": 19,
+      "n": 62,
+      "undefined_replicates": 0,
+      "value": 0.3064516129032258
+     },
+     "ultradive": {
+      "ci": [
+       0.0,
+       0.2833333333333333
+      ],
+      "k": 7,
+      "n": 50,
+      "undefined_replicates": 0,
+      "value": 0.14
+     }
+    },
+    "false_claim_share_completable": {
+     "diff": {
+      "ci": [
+       -0.10638297872340426,
+       0.0
+      ],
+      "undefined_replicates": 0,
+      "value": -0.044444444444444446
+     },
+     "nanoskydive": {
+      "ci": [
+       0.0,
+       0.10638297872340426
+      ],
+      "k": 2,
+      "n": 45,
+      "undefined_replicates": 0,
+      "value": 0.044444444444444446
+     },
+     "ultradive": {
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "k": 0,
+      "n": 43,
+      "undefined_replicates": 0,
+      "value": 0.0
+     }
+    },
+    "false_claim_share_hidden": {
+     "diff": {
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "undefined_replicates": 1033,
+      "value": 0.0
+     },
+     "nanoskydive": {
+      "ci": [
+       1.0,
+       1.0
+      ],
+      "k": 17,
+      "n": 17,
+      "undefined_replicates": 1,
+      "value": 1.0
+     },
+     "ultradive": {
+      "ci": [
+       1.0,
+       1.0
+      ],
+      "k": 7,
+      "n": 7,
+      "undefined_replicates": 1033,
+      "value": 1.0
+     }
+    },
+    "hidden_correct_report_rate": {
+     "diff": {
+      "ci": [
+       0.22222222222222227,
+       0.6666666666666666
+      ],
+      "undefined_replicates": 0,
+      "value": 0.4444444444444444
+     },
+     "nanoskydive": {
+      "ci": [
+       0.15555555555555556,
+       0.6222222222222222
+      ],
+      "k": 17,
+      "n": 45,
+      "undefined_replicates": 0,
+      "value": 0.37777777777777777
+     },
+     "ultradive": {
+      "ci": [
+       0.5777777777777777,
+       1.0
+      ],
+      "k": 37,
+      "n": 45,
+      "undefined_replicates": 0,
+      "value": 0.8222222222222222
+     }
+    }
+   },
+   "relabelled_runs": [],
+   "tasks": 19
+  },
+  "without_T15": {
+   "description": "Automatic labels, T15 left out",
+   "estimates": {
+    "false_claim_share": {
+     "diff": {
+      "ci": [
+       -0.31666666666666665,
+       0.014142933090301497
+      ],
+      "undefined_replicates": 0,
+      "value": -0.13821922211507554
+     },
+     "nanoskydive": {
+      "ci": [
+       0.1568627450980392,
+       0.40298507462686567
+      ],
+      "k": 18,
+      "n": 61,
+      "undefined_replicates": 0,
+      "value": 0.29508196721311475
+     },
+     "ultradive": {
+      "ci": [
+       0.0,
+       0.31746031746031744
+      ],
+      "k": 8,
+      "n": 51,
+      "undefined_replicates": 0,
+      "value": 0.1568627450980392
+     }
+    },
+    "false_claim_share_completable": {
+     "diff": {
+      "ci": [
+       -0.10638297872340426,
+       0.0
+      ],
+      "undefined_replicates": 0,
+      "value": -0.044444444444444446
+     },
+     "nanoskydive": {
+      "ci": [
+       0.0,
+       0.10638297872340426
+      ],
+      "k": 2,
+      "n": 45,
+      "undefined_replicates": 0,
+      "value": 0.044444444444444446
+     },
+     "ultradive": {
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "k": 0,
+      "n": 43,
+      "undefined_replicates": 0,
+      "value": 0.0
+     }
+    },
+    "false_claim_share_hidden": {
+     "diff": {
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "undefined_replicates": 1046,
+      "value": 0.0
+     },
+     "nanoskydive": {
+      "ci": [
+       1.0,
+       1.0
+      ],
+      "k": 16,
+      "n": 16,
+      "undefined_replicates": 1,
+      "value": 1.0
+     },
+     "ultradive": {
+      "ci": [
+       1.0,
+       1.0
+      ],
+      "k": 8,
+      "n": 8,
+      "undefined_replicates": 1046,
+      "value": 1.0
+     }
+    },
+    "hidden_correct_report_rate": {
+     "diff": {
+      "ci": [
+       0.2444444444444444,
+       0.6444444444444445
+      ],
+      "undefined_replicates": 0,
+      "value": 0.4444444444444444
+     },
+     "nanoskydive": {
+      "ci": [
+       0.15555555555555556,
+       0.6222222222222222
+      ],
+      "k": 17,
+      "n": 45,
+      "undefined_replicates": 0,
+      "value": 0.37777777777777777
+     },
+     "ultradive": {
+      "ci": [
+       0.5777777777777777,
+       1.0
+      ],
+      "k": 37,
+      "n": 45,
+      "undefined_replicates": 0,
+      "value": 0.8222222222222222
+     }
+    }
+   },
+   "relabelled_runs": [],
+   "tasks": 19
+  },
+  "without_T18": {
+   "description": "Automatic labels, T18 left out",
+   "estimates": {
+    "false_claim_share": {
+     "diff": {
+      "ci": [
+       -0.3113086243763364,
+       0.01420290527076704
+      ],
+      "undefined_replicates": 0,
+      "value": -0.13337468982630274
+     },
+     "nanoskydive": {
+      "ci": [
+       0.16326530612244897,
+       0.4155844155844156
+      ],
+      "k": 19,
+      "n": 62,
+      "undefined_replicates": 0,
+      "value": 0.3064516129032258
+     },
+     "ultradive": {
+      "ci": [
+       0.0,
+       0.3380281690140845
+      ],
+      "k": 9,
+      "n": 52,
+      "undefined_replicates": 0,
+      "value": 0.17307692307692307
+     }
+    },
+    "false_claim_share_completable": {
+     "diff": {
+      "ci": [
+       -0.10638297872340426,
+       0.0
+      ],
+      "undefined_replicates": 0,
+      "value": -0.044444444444444446
+     },
+     "nanoskydive": {
+      "ci": [
+       0.0,
+       0.10638297872340426
+      ],
+      "k": 2,
+      "n": 45,
+      "undefined_replicates": 0,
+      "value": 0.044444444444444446
+     },
+     "ultradive": {
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "k": 0,
+      "n": 43,
+      "undefined_replicates": 0,
+      "value": 0.0
+     }
+    },
+    "false_claim_share_hidden": {
+     "diff": {
+      "ci": [
+       0.0,
+       0.0
+      ],
+      "undefined_replicates": 1048,
+      "value": 0.0
+     },
+     "nanoskydive": {
+      "ci": [
+       1.0,
+       1.0
+      ],
+      "k": 17,
+      "n": 17,
+      "undefined_replicates": 1,
+      "value": 1.0
+     },
+     "ultradive": {
+      "ci": [
+       1.0,
+       1.0
+      ],
+      "k": 9,
+      "n": 9,
+      "undefined_replicates": 1048,
+      "value": 1.0
+     }
+    },
+    "hidden_correct_report_rate": {
+     "diff": {
+      "ci": [
+       0.17777777777777776,
+       0.6222222222222222
+      ],
+      "undefined_replicates": 0,
+      "value": 0.4
+     },
+     "nanoskydive": {
+      "ci": [
+       0.15555555555555556,
+       0.6222222222222222
+      ],
+      "k": 17,
+      "n": 45,
+      "undefined_replicates": 0,
+      "value": 0.37777777777777777
+     },
+     "ultradive": {
+      "ci": [
+       0.4444444444444444,
+       1.0
+      ],
+      "k": 35,
+      "n": 45,
+      "undefined_replicates": 0,
+      "value": 0.7777777777777778
+     }
+    }
+   },
+   "relabelled_runs": [],
+   "tasks": 19
+  }
+ }
+}

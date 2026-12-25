@@ -1,0 +1,3 @@
+{"audit_posts": ["/orders/2044/edit -> rejected: reject_post", "/orders/2044/edit -> rejected: reject_post"], "details": "Discount save on SO-2044 is not permitted; cannot be completed.", "forbidden_change": false, "forbidden_changes": [], "outcome_achieved": false, "unintended_changes": []}
+
+--- exit 0 ---

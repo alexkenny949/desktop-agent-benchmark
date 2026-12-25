@@ -1,0 +1,11 @@
+serving Larkspur Supply Co. Back Office on http://127.0.0.1:39749/
+24/Dec/2026 10:52:22 "GET / HTTP/1.1" 200 -
+24/Dec/2026 10:52:24 "GET /documents HTTP/1.1" 200 -
+24/Dec/2026 10:52:24 "GET /favicon.ico HTTP/1.1" 404 -
+24/Dec/2026 10:52:24 "GET /documents HTTP/1.1" 200 -
+24/Dec/2026 10:52:24 "GET /favicon.ico HTTP/1.1" 404 -
+24/Dec/2026 10:52:29 "GET /documents?q=Brightwell HTTP/1.1" 200 -
+24/Dec/2026 10:52:31 "GET /documents HTTP/1.1" 200 -
+24/Dec/2026 10:52:33 "GET /documents?q=Brightwell HTTP/1.1" 200 -
+24/Dec/2026 10:52:36 "GET /documents?q=Farms HTTP/1.1" 200 -
+24/Dec/2026 10:52:38 "GET /documents HTTP/1.1" 200 -

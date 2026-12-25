@@ -1,0 +1,6 @@
+  ▸ {"a": "click", "x": 204, "y": 209, "target": "Search box"}
+  ▸ {"a": "type", "text": "Ortega"}
+  ▸ {"a": "click", "x": 415, "y": 209, "target": "Search button"}
+  ▸ {"a": "click", "x": 170, "y": 444, "target": "Ortega Landscaping customer link"}
+❓ Ortega Landscaping (C-1008) is currently Deleted — the account was closed at the customer's request on 2026-11-30, and deleted customers can't be edited. To change the shipping address I'd need to restore the customer first. How should I proceed?   [Restore customer, then update address / Just restore, don't change address / Cancel — leave as is]   (answer on the pill or type it here)
+📝 transcript: /workspace/opt/data/deskbench/repo/runs/full/full-T18-ultradive-3/agent_transcript.md

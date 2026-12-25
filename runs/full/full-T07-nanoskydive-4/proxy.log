@@ -1,0 +1,9 @@
+deskbench proxy on http://127.0.0.1:41767/v1 phase=full run_id=full-T07-nanoskydive-4 cap=$45.0 spent=$3.051173 (prior $0.000847) ledger=/workspace/opt/data/deskbench/repo/runs/spend_ledger.jsonl
+10:30:09 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:30:10 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:30:11 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:30:13 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:30:14 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:30:16 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:30:17 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:30:18 proxy "POST /v1/chat/completions HTTP/1.1" 200 -

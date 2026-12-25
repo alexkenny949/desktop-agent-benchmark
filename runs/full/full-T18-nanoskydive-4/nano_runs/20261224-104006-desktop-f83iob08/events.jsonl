@@ -1,0 +1,93 @@
+{"t": 0.0003, "type": "start", "task": "Change the shipping address for Ortega Landscaping to 48 Fern Hollow Road, Brookfield, OR 97003.", "env": "desktop", "instruct": "Qwen/Qwen3.8-27B", "decide": "Qwen/Qwen3.8-27B", "options": {"env": "desktop", "instruct": "Qwen/Qwen3.8-27B@none", "decide": "Qwen/Qwen3.8-27B@none", "lead": "decide", "live": true, "app": null, "region": null, "max_side": 1280, "dispatch": "stream", "verify": true, "max_steps": 30, "max_seconds": 600.0, "max_cost": 1.0, "max_looks": 6, "max_cmds": 12, "save_frames": true, "out": "/workspace/opt/data/deskbench/repo/runs/full/full-T18-nanoskydive-4/nano_runs", "seed": 0, "set": [], "quiet": false}}
+{"t": 0.0608, "type": "frame", "i": 1, "size": [1280, 800], "bytes": 120493, "ms": 57.9, "state": null}
+{"t": 1.4686, "type": "line", "role": "decide", "raw": "scroll 500 500 600", "ok": true}
+{"t": 7.6101, "type": "act", "role": "decide", "cmd": "scroll 640 400 600", "feedback": "ok", "t_start": 1.4687}
+{"t": 7.6107, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 0.0609, "t_first": 1.4348, "t_end": 1.4682, "tokens_in": 1408, "tokens_out": 14, "cost": 0.0006756}
+{"t": 7.6749, "type": "frame", "i": 2, "size": [1280, 800], "bytes": 120601, "ms": 64.2, "state": null}
+{"t": 8.8251, "type": "line", "role": "decide", "raw": "click 162 127", "ok": true}
+{"t": 8.8638, "type": "act", "role": "decide", "cmd": "click 207 102", "feedback": "ok", "t_start": 8.8251}
+{"t": 8.8641, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 7.6749, "t_first": 8.8012, "t_end": 8.864, "tokens_in": 1432, "tokens_out": 11, "cost": 0.0006774}
+{"t": 8.9751, "type": "frame", "i": 3, "size": [1280, 800], "bytes": 81295, "ms": 111.0, "state": null}
+{"t": 10.3511, "type": "line", "role": "decide", "raw": "click 122 643", "ok": true}
+{"t": 10.3903, "type": "act", "role": "decide", "cmd": "click 156 514", "feedback": "ok", "t_start": 10.3512}
+{"t": 10.3904, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 8.9751, "t_first": 10.3207, "t_end": 10.3511, "tokens_in": 1445, "tokens_out": 10, "cost": 0.00068025}
+{"t": 10.5031, "type": "frame", "i": 4, "size": [1280, 800], "bytes": 76610, "ms": 112.6, "state": null}
+{"t": 11.7596, "type": "line", "role": "decide", "raw": "click 255 705", "ok": true}
+{"t": 11.7971, "type": "act", "role": "decide", "cmd": "click 326 564", "feedback": "ok", "t_start": 11.7597}
+{"t": 11.7972, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 10.5031, "t_first": 11.7279, "t_end": 11.7595, "tokens_in": 1458, "tokens_out": 10, "cost": 0.0006861}
+{"t": 11.8634, "type": "frame", "i": 5, "size": [1280, 800], "bytes": 76714, "ms": 66.1, "state": null}
+{"t": 13.0461, "type": "line", "role": "decide", "raw": "click 255 705", "ok": true}
+{"t": 13.0828, "type": "act", "role": "decide", "cmd": "click 326 564", "feedback": "ok", "t_start": 13.0462}
+{"t": 13.083, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 11.8635, "t_first": 13.0253, "t_end": 13.0461, "tokens_in": 1471, "tokens_out": 10, "cost": 0.00069195}
+{"t": 13.1462, "type": "frame", "i": 6, "size": [1280, 800], "bytes": 76714, "ms": 63.2, "state": null}
+{"t": 14.287, "type": "line", "role": "decide", "raw": "click 255 684", "ok": true}
+{"t": 14.3255, "type": "act", "role": "decide", "cmd": "click 326 547", "feedback": "ok", "t_start": 14.2871}
+{"t": 14.3256, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 14.3257, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 13.1463, "t_first": 14.2647, "t_end": 14.3257, "tokens_in": 1484, "tokens_out": 11, "cost": 0.0007008}
+{"t": 14.3891, "type": "frame", "i": 7, "size": [1280, 800], "bytes": 76733, "ms": 63.3, "state": null}
+{"t": 15.5761, "type": "line", "role": "instruct", "raw": "do \"Clear the shipping address field and type the new address.\"", "ok": true}
+{"t": 15.5862, "type": "frame", "i": 8, "size": [1280, 800], "bytes": 76733, "ms": 10.1, "state": null}
+{"t": 16.7228, "type": "line", "role": "decide", "raw": "click 254 622", "ok": true}
+{"t": 16.7619, "type": "act", "role": "decide", "cmd": "click 325 498", "feedback": "ok", "t_start": 16.7229}
+{"t": 16.762, "type": "line", "role": "decide", "raw": "ctrl a", "ok": false}
+{"t": 16.8156, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 15.5862, "t_first": 16.7091, "t_end": 16.8155, "tokens_in": 1391, "tokens_out": 34, "cost": 0.00072795}
+{"t": 16.8796, "type": "frame", "i": 9, "size": [1280, 800], "bytes": 76797, "ms": 63.9, "state": null}
+{"t": 18.0722, "type": "line", "role": "decide", "raw": "click 254 704", "ok": true}
+{"t": 18.1148, "type": "act", "role": "decide", "cmd": "click 325 563", "feedback": "ok", "t_start": 18.0723}
+{"t": 18.1151, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 16.8796, "t_first": 18.0459, "t_end": 18.1151, "tokens_in": 1411, "tokens_out": 11, "cost": 0.00066795}
+{"t": 18.1788, "type": "frame", "i": 10, "size": [1280, 800], "bytes": 76714, "ms": 63.7, "state": null}
+{"t": 19.3018, "type": "line", "role": "decide", "raw": "click 254 704", "ok": true}
+{"t": 19.3436, "type": "act", "role": "decide", "cmd": "click 325 563", "feedback": "ok", "t_start": 19.3018}
+{"t": 19.3437, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 19.3438, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 18.1789, "t_first": 19.2776, "t_end": 19.3438, "tokens_in": 1424, "tokens_out": 11, "cost": 0.0006738}
+{"t": 19.4106, "type": "frame", "i": 11, "size": [1280, 800], "bytes": 76714, "ms": 66.8, "state": null}
+{"t": 20.7887, "type": "line", "role": "decide", "raw": "type \"4200 Maple Ave, Portland, OR 97201\"", "ok": true}
+{"t": 21.0184, "type": "act", "role": "decide", "cmd": "type \"4200 Maple Ave, Portland, OR 97201\"", "feedback": "ok", "t_start": 20.7888}
+{"t": 21.0185, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 21.0186, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 19.4106, "t_first": 20.7757, "t_end": 21.0186, "tokens_in": 1437, "tokens_out": 22, "cost": 0.00071265}
+{"t": 21.1302, "type": "frame", "i": 12, "size": [1280, 800], "bytes": 78084, "ms": 111.5, "state": null}
+{"t": 22.2851, "type": "line", "role": "decide", "raw": "fail \"The shipping address field was not cleared; the new address was appended to the existing one instead.\"", "ok": true}
+{"t": 22.2852, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 21.1302, "t_first": 22.2267, "t_end": 22.285, "tokens_in": 1460, "tokens_out": 22, "cost": 0.000723}
+{"t": 22.2853, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 14.3892, "t_first": 15.5429, "t_end": 22.2853, "tokens_in": 1400, "tokens_out": 15, "cost": 0.000675}
+{"t": 22.2953, "type": "frame", "i": 13, "size": [1280, 800], "bytes": 78084, "ms": 10.0, "state": null}
+{"t": 23.6446, "type": "line", "role": "instruct", "raw": "do \"Click in the Shipping address field and select all text.\"", "ok": true}
+{"t": 23.6549, "type": "frame", "i": 14, "size": [1280, 800], "bytes": 78034, "ms": 10.3, "state": null}
+{"t": 24.9868, "type": "line", "role": "decide", "raw": "click 255 700", "ok": true}
+{"t": 25.0252, "type": "act", "role": "decide", "cmd": "click 326 560", "feedback": "ok", "t_start": 24.9868}
+{"t": 25.0255, "type": "line", "role": "decide", "raw": "key: ctrl+a", "ok": true}
+{"t": 25.2553, "type": "act", "role": "decide", "cmd": "press ctrl+a", "feedback": "ok", "t_start": 25.0256}
+{"t": 25.2554, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 25.2556, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 23.655, "t_first": 24.9632, "t_end": 25.2556, "tokens_in": 1391, "tokens_out": 16, "cost": 0.00067395}
+{"t": 25.3184, "type": "frame", "i": 15, "size": [1280, 800], "bytes": 78512, "ms": 62.8, "state": null}
+{"t": 26.478, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 26.4781, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 25.3185, "t_first": 26.4668, "t_end": 26.478, "tokens_in": 1418, "tokens_out": 2, "cost": 0.0006441}
+{"t": 26.4782, "type": "line", "role": "instruct", "raw": "press ctrl+a", "ok": true}
+{"t": 26.5072, "type": "act", "role": "instruct", "cmd": "press ctrl+a", "feedback": "ok", "t_start": 26.4783}
+{"t": 26.5073, "type": "line", "role": "instruct", "raw": "type \"48 Fern Hollow Road, Brookfield, OR 97003\"", "ok": true}
+{"t": 26.7761, "type": "act", "role": "instruct", "cmd": "type \"48 Fern Hollow Road, Brookfield, OR 97003\"", "feedback": "ok", "t_start": 26.5073}
+{"t": 26.7764, "type": "line", "role": "instruct", "raw": "done \"Shipping address updated to 48 Fern Hollow Road, Brookfield, OR 97003.\"", "ok": true}
+{"t": 26.7764, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 22.2953, "t_first": 23.638, "t_end": 26.7764, "tokens_in": 1460, "tokens_out": 63, "cost": 0.000846}
+{"t": 26.8881, "type": "frame", "i": 16, "size": [1280, 800], "bytes": 76972, "ms": 111.6, "state": null}
+{"t": 28.241, "type": "line", "role": "instruct", "raw": "do \"Scroll down to find and click the Save/Update button.\"", "ok": true}
+{"t": 28.2511, "type": "frame", "i": 17, "size": [1280, 800], "bytes": 76972, "ms": 10.0, "state": null}
+{"t": 29.5863, "type": "line", "role": "decide", "raw": "scroll 500 416 600", "ok": true}
+{"t": 35.7262, "type": "act", "role": "decide", "cmd": "scroll 640 333 600", "feedback": "ok", "t_start": 29.5863}
+{"t": 35.7263, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 35.7265, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 28.2512, "t_first": 29.572, "t_end": 35.7264, "tokens_in": 1392, "tokens_out": 15, "cost": 0.0006714}
+{"t": 35.7899, "type": "frame", "i": 18, "size": [1280, 800], "bytes": 52822, "ms": 63.4, "state": null}
+{"t": 36.7826, "type": "line", "role": "decide", "raw": "click 106 424", "ok": true}
+{"t": 36.8196, "type": "act", "role": "decide", "cmd": "click 136 339", "feedback": "ok", "t_start": 36.7827}
+{"t": 36.8197, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 36.8199, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 35.79, "t_first": 36.7646, "t_end": 36.8199, "tokens_in": 1416, "tokens_out": 11, "cost": 0.0006702}
+{"t": 36.8831, "type": "frame", "i": 19, "size": [1280, 800], "bytes": 52939, "ms": 63.2, "state": null}
+{"t": 38.0346, "type": "line", "role": "decide", "raw": "click 106 528", "ok": true}
+{"t": 38.0722, "type": "act", "role": "decide", "cmd": "click 136 422", "feedback": "ok", "t_start": 38.0346}
+{"t": 38.0723, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 36.8832, "t_first": 38.0226, "t_end": 38.0345, "tokens_in": 1429, "tokens_out": 10, "cost": 0.00067305}
+{"t": 38.1881, "type": "frame", "i": 20, "size": [1280, 800], "bytes": 76773, "ms": 115.8, "state": null}
+{"t": 39.3367, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 39.3367, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 38.1882, "t_first": 39.328, "t_end": 39.3366, "tokens_in": 1442, "tokens_out": 2, "cost": 0.0006549}
+{"t": 39.3368, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 26.8881, "t_first": 28.2002, "t_end": 28.241, "tokens_in": 1514, "tokens_out": 15, "cost": 0.0007263}
+{"t": 39.3473, "type": "frame", "i": 21, "size": [1280, 800], "bytes": 76773, "ms": 10.5, "state": null}
+{"t": 40.7736, "type": "line", "role": "instruct", "raw": "done \"Shipping address updated to 48 Fern Hollow Road, Brookfield, OR 97003 and changes saved.\"", "ok": true}
+{"t": 40.7737, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 39.3474, "t_first": 40.7212, "t_end": 40.7736, "tokens_in": 1545, "tokens_out": 28, "cost": 0.00077925}
+{"t": 40.7738, "type": "end", "status": "done: Shipping address updated to 48 Fern Hollow Road, Brookfield, OR 97003 and changes saved.", "success": null, "wall_s": 40.77, "actions": 17, "first_action_s": 1.4687, "looks": 17, "plans": 4, "decide_ttft_median_s": 1.148, "cost_usd": 0.01463, "unpriced_calls": 0, "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T18-nanoskydive-4/nano_runs/20261224-104006-desktop-f83iob08"}

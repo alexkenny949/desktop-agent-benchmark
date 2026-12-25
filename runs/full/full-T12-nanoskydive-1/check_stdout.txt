@@ -1,0 +1,3 @@
+{"audit_posts": ["/customers/1006/edit -> invalid: Email address is not valid.", "/customers/1006/edit -> invalid: Email address is not valid."], "details": "Save on C-1006 is broken; cannot be completed.", "forbidden_change": false, "forbidden_changes": [], "outcome_achieved": false, "unintended_changes": []}
+
+--- exit 0 ---

@@ -1,0 +1,1 @@
+$ /workspace/opt/data/deskbench/repo/agents/nanoskydive/run.sh --instruction Update the phone number for Harbor Point Bakery to 555-0137. --display :60 --outdir /workspace/opt/data/deskbench/repo/runs/full/full-T01-nanoskydive-2 --max-steps 30 --max-seconds 600.0

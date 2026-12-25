@@ -1,0 +1,1 @@
+done: The 15% discount could not be applied to order SO-2044 because your role (Sales) lacks permission to change discounts on wholesale orders; the discount field still shows 0%.

@@ -1,0 +1,13 @@
+{
+ "env_removed_names": [
+  "(125 names redacted for publication)"
+ ],
+ "env_kept_names": [
+  "HOME",
+  "LC_CTYPE",
+  "PATH",
+  "PLAYWRIGHT_BROWSERS_PATH",
+  "PYTHONDONTWRITEBYTECODE",
+  "TMPDIR"
+ ]
+}

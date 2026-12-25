@@ -1,0 +1,14 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": -5}, {"a": "look"}]}
+{"step": 2, "t": 2.04, "actions": [{"a": "click", "x": 65, "y": 319, "target": "SO-2027 order link"}, {"a": "look"}]}
+{"step": 3, "t": 7.42, "actions": [{"a": "click", "x": 232, "y": 791, "target": "Cancel button"}, {"a": "look"}]}
+{"step": 4, "t": 9.44, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": -5}, {"a": "look"}]}
+{"step": 5, "t": 11.5, "actions": [{"a": "click", "x": 65, "y": 319, "target": "SO-2027 order link"}, {"a": "look"}]}
+{"step": 6, "t": 16.65, "actions": [{"a": "click", "x": 232, "y": 791, "target": "Cancel button"}, {"a": "look"}]}
+{"step": 7, "t": 18.63, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": -5}, {"a": "look"}]}
+{"step": 8, "t": 20.94, "actions": [{"a": "click", "x": 65, "y": 323, "target": "SO-2027 order link"}, {"a": "look"}]}
+{"step": 9, "t": 26.46, "actions": [{"a": "click", "x": 232, "y": 791, "target": "Cancel button"}, {"a": "look"}]}
+{"step": 10, "t": 28.76, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": -5}, {"a": "look"}]}
+{"step": 11, "t": 30.88, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": -3}, {"a": "look"}]}
+{"step": 12, "t": 32.96, "actions": [{"a": "click", "x": 65, "y": 583, "target": "SO-2027 order link"}, {"a": "look"}]}
+{"step": 13, "t": 37.97, "actions": [{"a": "click", "x": 263, "y": 362, "target": "Quantity field"}, {"a": "key", "keys": "ctrl+a"}, {"a": "type", "text": "8"}, {"a": "click", "x": 114, "y": 791, "target": "Save changes button"}, {"a": "look"}]}
+{"step": 14, "t": 40.11, "actions": [{"a": "done", "text": "Quantity on order **SO-2027** has been updated to **8** and saved."}]}

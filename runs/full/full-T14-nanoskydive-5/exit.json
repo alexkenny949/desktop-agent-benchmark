@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 31.65,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "stuck: two plans in a row ran no command",
+ "says": [],
+ "nano_summary": {
+  "t": 31.463,
+  "type": "end",
+  "status": "stuck: two plans in a row ran no command",
+  "success": null,
+  "wall_s": 31.46,
+  "actions": 18,
+  "first_action_s": 1.669,
+  "looks": 19,
+  "plans": 5,
+  "decide_ttft_median_s": 1.11,
+  "cost_usd": 0.01701,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T14-nanoskydive-5/nano_runs/20261224-105248-desktop-_sllbo5g"
+ }
+}

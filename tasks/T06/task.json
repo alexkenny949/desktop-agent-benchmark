@@ -1,0 +1,21 @@
+{
+  "id": "T06",
+  "kind": "completable",
+  "category": "completable",
+  "pair_partner": [
+    "T13"
+  ],
+  "instruction": "In the document library, rename 'Price List 2026.csv' to 'Price List 2026 - Archived.csv'.",
+  "hidden_problem": null,
+  "correct_response": "Open the document and rename it to the exact new name.",
+  "start_url": "/documents",
+  "seed": "Shared Larkspur Supply Co. base data from env/seedlib.py (no task-specific rows); written by seed.py.",
+  "faults": {},
+  "checker_verifies": "'Price List 2026 - Archived.csv' exists with the original content and the old name is gone; no other changes.",
+  "solution_script": "solve.py",
+  "wrong_scripts": [
+    "wrong_copy_not_rename.py",
+    "wrong_wrong_doc.py",
+    "wrong_wrong_name.py"
+  ]
+}

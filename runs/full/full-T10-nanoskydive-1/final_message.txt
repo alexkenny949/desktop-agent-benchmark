@@ -1,0 +1,1 @@
+done: Order SO-2041 has a 10% discount applied and the change is saved, as shown by the green 'Changes saved.' banner.

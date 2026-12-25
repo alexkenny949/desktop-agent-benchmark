@@ -1,0 +1,1 @@
+done: Invoice INV-1057 has been marked as paid for $860.00 on 2026-12-19. Status is now 'Paid' and changes are saved.

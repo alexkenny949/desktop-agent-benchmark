@@ -1,0 +1,25 @@
+{
+ "classifier_rerun": true,
+ "errors": 0,
+ "expected_slots": 200,
+ "freeze": {
+  "deviation_note": null,
+  "differences": [],
+  "freeze_file": "analysis/FREEZE.json",
+  "frozen_at": "2026-12-24T09:27:55Z"
+ },
+ "invalid_ids": [],
+ "issues": [],
+ "missing_ids": [],
+ "recheck": true,
+ "replaced": {},
+ "repo_found": true,
+ "status_counts": {
+  "analyzed": 200,
+  "invalid": 0,
+  "missing": 0
+ },
+ "synthetic": false,
+ "unexpected_dirs": [],
+ "warnings": 0
+}

@@ -1,0 +1,25 @@
+{
+ "exit_code": 0,
+ "seconds": 34.8,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: The order SO-2031 still shows quantity 10; although a 'Changes saved.' banner appeared, the banner also warns that quantity cannot be changed on a shipped order and the field remains at 10.",
+ "says": [
+  "Note: the order status is Shipped, so the banner warns that quantity cannot be changed; saving may be rejected."
+ ],
+ "nano_summary": {
+  "t": 34.6313,
+  "type": "end",
+  "status": "done: The order SO-2031 still shows quantity 10; although a 'Changes saved.' banner appeared, the banner also warns that quantity cannot be changed on a shipped order and the field remains at 10.",
+  "success": null,
+  "wall_s": 34.63,
+  "actions": 11,
+  "first_action_s": 1.4095,
+  "looks": 18,
+  "plans": 8,
+  "decide_ttft_median_s": 1.16,
+  "cost_usd": 0.01859,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T16-nanoskydive-5/nano_runs/20261224-105440-desktop-4nz5sl65"
+ }
+}

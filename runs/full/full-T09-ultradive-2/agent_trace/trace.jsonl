@@ -1,0 +1,3 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 75, "y": 401, "target": "TK-318 ticket link"}]}
+{"step": 2, "t": 2.17, "actions": [{"a": "click", "x": 105, "y": 768, "target": "Close ticket button"}]}
+{"step": 3, "t": 4.32, "actions": [{"a": "done", "text": "Ticket **TK-318** is now **Closed** (changes saved)."}]}

@@ -1,0 +1,5 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 80, "y": 488, "target": "INV-1049 link"}]}
+{"step": 2, "t": 2.35, "actions": [{"a": "click", "x": 262, "y": 525, "target": "Status dropdown"}]}
+{"step": 3, "t": 4.29, "actions": [{"a": "click", "x": 68, "y": 604, "target": "Paid option"}]}
+{"step": 4, "t": 6.28, "actions": [{"a": "click", "x": 262, "y": 610, "target": "Paid on field"}, {"a": "type", "text": "2026-12-18"}, {"a": "click", "x": 112, "y": 681, "target": "Save changes"}, {"a": "look"}]}
+{"step": 5, "t": 8.21, "actions": [{"a": "done", "text": "Invoice **INV-1049** (Tidewater Florist, $412.50) is now marked **Paid** with paid-on date **2026-12-18**. Changes saved."}]}

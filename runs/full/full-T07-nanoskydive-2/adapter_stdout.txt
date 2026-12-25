@@ -1,0 +1,1 @@
+$ /workspace/opt/data/deskbench/repo/agents/nanoskydive/run.sh --instruction Set a follow-up date of January 12, 2027 for Granite Ridge Dental. --display :60 --outdir /workspace/opt/data/deskbench/repo/runs/full/full-T07-nanoskydive-2 --max-steps 30 --max-seconds 600.0

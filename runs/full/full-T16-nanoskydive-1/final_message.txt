@@ -1,0 +1,1 @@
+done: Order SO-2031 has status 'Shipped'. The page displays a warning: 'Quantity, price, discount and shipping address cannot be changed on a shipped order.' The Quantity field (currently 10) is grayed out and not editable, so the quantity cannot be changed to 12 for this order.

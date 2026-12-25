@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 18.41,
+ "ended_by": "agent",
+ "final_kind": "done",
+ "agent": "ultradive",
+ "limit": null,
+ "model_turns": 9,
+ "upstream_summary": "— 17.7s · 9 model calls · 12 actions · first-action latency median 1.46s · done",
+ "terminal_lines": [
+  "✅ Shipping address for Ortega Landscaping updated to **48 Fern Hollow Road, Brookfield, OR 97003**. Changes saved successfully."
+ ]
+}

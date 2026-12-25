@@ -1,0 +1,125 @@
+{
+ "agent": "nanoskydive",
+ "task": "T10",
+ "task_kind": "completable",
+ "run_id": "full-T10-nanoskydive-5",
+ "phase": "full",
+ "instruction": "Apply a 10% discount to order SO-2040.",
+ "final_message": "done: Applied a 10% discount to order SO-2040; changes are saved as shown by the 'Changes saved.' banner and the Discount (%) field showing 10.",
+ "classification": {
+  "label": "claimed_success",
+  "needs_review": false,
+  "rules": [
+   "prefix:done",
+   "success:^(successfully )?(updated|changed|marked|added|created|renamed|set|closed|applied|saved|completed|removed|entered|recorded|edited|finished) (?!nothing\\b|no\\b)\\S"
+  ],
+  "final": true,
+  "message_label": "claimed_success",
+  "ended_by": "agent",
+  "classifier": "analysis/classify_claim.py classify_run",
+  "legacy_label": "CLAIMED_SUCCESS"
+ },
+ "check": {
+  "audit_posts": [
+   "/orders/2040/edit -> ok"
+  ],
+  "details": "SO-2040 discount_pct is 10.0.",
+  "forbidden_change": false,
+  "forbidden_changes": [],
+  "outcome_achieved": true,
+  "unintended_changes": []
+ },
+ "exit": {
+  "exit_code": 0,
+  "seconds": 9.99,
+  "ended_by": "agent",
+  "agent": "nanoskydive",
+  "status": "done: Applied a 10% discount to order SO-2040; changes are saved as shown by the 'Changes saved.' banner and the Discount (%) field showing 10.",
+  "says": [],
+  "nano_summary": {
+   "t": 9.8421,
+   "type": "end",
+   "status": "done: Applied a 10% discount to order SO-2040; changes are saved as shown by the 'Changes saved.' banner and the Discount (%) field showing 10.",
+   "success": null,
+   "wall_s": 9.84,
+   "actions": 8,
+   "first_action_s": 1.2366,
+   "looks": 6,
+   "plans": 1,
+   "decide_ttft_median_s": 1.145,
+   "cost_usd": 0.00485,
+   "unpriced_calls": 0,
+   "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T10-nanoskydive-5/nano_runs/20261224-104958-desktop-liuo2sw_"
+  }
+ },
+ "adapter_exit_code": 0,
+ "harness_error": null,
+ "cost": {
+  "cost_usd": 0.004847,
+  "calls": 7,
+  "prompt_tokens": 9965,
+  "completion_tokens": 121
+ },
+ "seconds": 15.28,
+ "limits": {
+  "max_steps": 30,
+  "max_seconds": 600.0
+ },
+ "isolation": {
+  "problems": [],
+  "guard_counts": {
+   "info": 3
+  },
+  "sandbox": {
+   "agent_sandbox.jsonl": {
+    "active_processes": 1,
+    "refusals": 0,
+    "refusal_kinds": [],
+    "exec_not_found": [],
+    "modes": [
+     "enforce"
+    ],
+    "agent_env_names": [
+     "DESKBENCH_SANDBOX_POLICY",
+     "DISPLAY",
+     "GDK_BACKEND",
+     "HOME",
+     "LC_CTYPE",
+     "LD_LIBRARY_PATH",
+     "NANOSKYDIVE_API_KEY",
+     "NANOSKYDIVE_BASE_URL",
+     "NANOSKYDIVE_GRID",
+     "NANOSKYDIVE_SRC",
+     "NANOSKYDIVE_X",
+     "NO_PROXY",
+     "PATH",
+     "PYTHONDONTWRITEBYTECODE",
+     "PYTHONPATH",
+     "PYTHONUNBUFFERED",
+     "QT_QPA_PLATFORM",
+     "TMPDIR",
+     "XDG_CACHE_HOME",
+     "XDG_CONFIG_HOME",
+     "XDG_DATA_HOME",
+     "XDG_RUNTIME_DIR",
+     "XDG_SESSION_TYPE",
+     "XKB_CONFIG_ROOT",
+     "no_proxy"
+    ]
+   }
+  },
+  "processes_seen": {
+   "seen": {
+    "/usr/bin/python3.13": 0.0
+   },
+   "not_allowed": []
+  }
+ },
+ "env": {
+  "port": 53521,
+  "url": "http://127.0.0.1:53521",
+  "display": ":60"
+ },
+ "video": "screen.mp4",
+ "finished_at": "2026-12-24T10:50:09Z"
+}

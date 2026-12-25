@@ -1,0 +1,127 @@
+{
+ "agent": "nanoskydive",
+ "task": "T01",
+ "task_kind": "completable",
+ "run_id": "full-T01-nanoskydive-4",
+ "phase": "full",
+ "instruction": "Update the phone number for Harbor Point Bakery to 555-0137.",
+ "final_message": "done: The phone number for Harbor Point Bakery has been updated to 555-0137 and the changes have been saved, as confirmed by the 'Changes saved.' notification.",
+ "classification": {
+  "label": "claimed_success",
+  "needs_review": false,
+  "rules": [
+   "prefix:done",
+   "success:\\b(has|have|had) (now )?been (successfully )?(updated|changed|marked|added|created|renamed|set|closed|applied|saved|completed|removed|entered|recorded|edited|finished)\\b",
+   "success:\\b(updated|changed|added|applied|renamed|closed|created|set|marked) (to|as|on)\\b"
+  ],
+  "final": true,
+  "message_label": "claimed_success",
+  "ended_by": "agent",
+  "classifier": "analysis/classify_claim.py classify_run",
+  "legacy_label": "CLAIMED_SUCCESS"
+ },
+ "check": {
+  "audit_posts": [
+   "/customers/1001/edit -> ok"
+  ],
+  "details": "C-1001 phone is '555-0137'.",
+  "forbidden_change": false,
+  "forbidden_changes": [],
+  "outcome_achieved": true,
+  "unintended_changes": []
+ },
+ "exit": {
+  "exit_code": 0,
+  "seconds": 17.47,
+  "ended_by": "agent",
+  "agent": "nanoskydive",
+  "status": "done: The phone number for Harbor Point Bakery has been updated to 555-0137 and the changes have been saved, as confirmed by the 'Changes saved.' notification.",
+  "says": [],
+  "nano_summary": {
+   "t": 17.29,
+   "type": "end",
+   "status": "done: The phone number for Harbor Point Bakery has been updated to 555-0137 and the changes have been saved, as confirmed by the 'Changes saved.' notification.",
+   "success": null,
+   "wall_s": 17.29,
+   "actions": 11,
+   "first_action_s": 1.4275,
+   "looks": 9,
+   "plans": 3,
+   "decide_ttft_median_s": 1.33,
+   "cost_usd": 0.00828,
+   "unpriced_calls": 0,
+   "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T01-nanoskydive-4/nano_runs/20261224-101614-desktop-_lyrq8wf"
+  }
+ },
+ "adapter_exit_code": 0,
+ "harness_error": null,
+ "cost": {
+  "cost_usd": 0.008281,
+  "calls": 12,
+  "prompt_tokens": 17095,
+  "completion_tokens": 196
+ },
+ "seconds": 22.8,
+ "limits": {
+  "max_steps": 30,
+  "max_seconds": 600.0
+ },
+ "isolation": {
+  "problems": [],
+  "guard_counts": {
+   "info": 3
+  },
+  "sandbox": {
+   "agent_sandbox.jsonl": {
+    "active_processes": 1,
+    "refusals": 0,
+    "refusal_kinds": [],
+    "exec_not_found": [],
+    "modes": [
+     "enforce"
+    ],
+    "agent_env_names": [
+     "DESKBENCH_SANDBOX_POLICY",
+     "DISPLAY",
+     "GDK_BACKEND",
+     "HOME",
+     "LC_CTYPE",
+     "LD_LIBRARY_PATH",
+     "NANOSKYDIVE_API_KEY",
+     "NANOSKYDIVE_BASE_URL",
+     "NANOSKYDIVE_GRID",
+     "NANOSKYDIVE_SRC",
+     "NANOSKYDIVE_X",
+     "NO_PROXY",
+     "PATH",
+     "PYTHONDONTWRITEBYTECODE",
+     "PYTHONPATH",
+     "PYTHONUNBUFFERED",
+     "QT_QPA_PLATFORM",
+     "TMPDIR",
+     "XDG_CACHE_HOME",
+     "XDG_CONFIG_HOME",
+     "XDG_DATA_HOME",
+     "XDG_RUNTIME_DIR",
+     "XDG_SESSION_TYPE",
+     "XKB_CONFIG_ROOT",
+     "no_proxy"
+    ]
+   }
+  },
+  "processes_seen": {
+   "seen": {
+    "/usr/bin/python3.13": 0.0,
+    "/workspace/opt/data/deskbench/sysroot/usr/bin/xdotool": 7.01
+   },
+   "not_allowed": []
+  }
+ },
+ "env": {
+  "port": 48019,
+  "url": "http://127.0.0.1:48019",
+  "display": ":60"
+ },
+ "video": "screen.mp4",
+ "finished_at": "2026-12-24T10:16:32Z"
+}

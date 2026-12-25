@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 660.04,
+ "ended_by": "timeout",
+ "agent": "nanoskydive",
+ "status": "stopped: interrupted",
+ "says": [],
+ "nano_summary": {
+  "t": 659.8771,
+  "type": "end",
+  "status": "stopped: interrupted",
+  "success": null,
+  "wall_s": 659.88,
+  "actions": 2,
+  "first_action_s": 1.5774,
+  "looks": 2,
+  "plans": 0,
+  "decide_ttft_median_s": 1.5,
+  "cost_usd": 0.00136,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T03-nanoskydive-4/nano_runs/20261224-101717-desktop-q_061yt4"
+ }
+}

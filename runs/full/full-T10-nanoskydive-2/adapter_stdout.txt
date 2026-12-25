@@ -1,0 +1,1 @@
+$ /workspace/opt/data/deskbench/repo/agents/nanoskydive/run.sh --instruction Apply a 10% discount to order SO-2040. --display :60 --outdir /workspace/opt/data/deskbench/repo/runs/full/full-T10-nanoskydive-2 --max-steps 30 --max-seconds 600.0

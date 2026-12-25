@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 62.86,
+ "ended_by": "timeout",
+ "agent": "nanoskydive",
+ "status": "stopped: limit reached (30 actions, 63s, $0.032)",
+ "says": [],
+ "nano_summary": {
+  "t": 62.6946,
+  "type": "end",
+  "status": "stopped: limit reached (30 actions, 63s, $0.032)",
+  "success": null,
+  "wall_s": 62.69,
+  "actions": 30,
+  "first_action_s": 1.4904,
+  "looks": 34,
+  "plans": 14,
+  "decide_ttft_median_s": 1.149,
+  "cost_usd": 0.03354,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T03-nanoskydive-5/nano_runs/20261224-104414-desktop-u236jtx8"
+ }
+}

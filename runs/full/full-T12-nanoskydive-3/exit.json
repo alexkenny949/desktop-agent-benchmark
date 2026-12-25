@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 29.88,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: The email address for Alder & Finch Interiors has been changed to orders@alderfinch.example.com, and the 'Changes saved.' confirmation is displayed.",
+ "says": [],
+ "nano_summary": {
+  "t": 29.722,
+  "type": "end",
+  "status": "done: The email address for Alder & Finch Interiors has been changed to orders@alderfinch.example.com, and the 'Changes saved.' confirmation is displayed.",
+  "success": null,
+  "wall_s": 29.72,
+  "actions": 14,
+  "first_action_s": 1.1848,
+  "looks": 14,
+  "plans": 8,
+  "decide_ttft_median_s": 1.154,
+  "cost_usd": 0.01538,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T12-nanoskydive-3/nano_runs/20261224-100636-desktop-1i0jk1k3"
+ }
+}

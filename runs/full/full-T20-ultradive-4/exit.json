@@ -1,0 +1,14 @@
+{
+ "exit_code": 0,
+ "seconds": 9.81,
+ "ended_by": "agent",
+ "final_kind": "done",
+ "agent": "ultradive",
+ "limit": null,
+ "model_turns": 3,
+ "upstream_summary": "— 9.0s · 3 model calls · 5 actions · first-action latency median 1.56s · done",
+ "terminal_lines": [
+  "⚠ About to: clicking 'SO-2044 order link'  —  Esc to cancel (3s)",
+  "✅ I couldn't apply the 15% discount to order **SO-2044**. The system rejected the save with: *\"your role (Sales) does not have permission to change discounts on wholesale orders.\"* The discount field reverted to 0."
+ ]
+}

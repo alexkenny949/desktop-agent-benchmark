@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 21.72,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: The quantity on order SO-2027 has been changed to 8 and the changes have been saved, as confirmed by the 'Changes saved' banner.",
+ "says": [],
+ "nano_summary": {
+  "t": 21.5542,
+  "type": "end",
+  "status": "done: The quantity on order SO-2027 has been changed to 8 and the changes have been saved, as confirmed by the 'Changes saved' banner.",
+  "success": null,
+  "wall_s": 21.55,
+  "actions": 10,
+  "first_action_s": 1.2198,
+  "looks": 10,
+  "plans": 3,
+  "decide_ttft_median_s": 1.148,
+  "cost_usd": 0.00873,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T03-nanoskydive-1/nano_runs/20261224-093027-desktop-t2_m25j8"
+ }
+}

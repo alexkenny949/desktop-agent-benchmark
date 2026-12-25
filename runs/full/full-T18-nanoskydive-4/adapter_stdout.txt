@@ -1,0 +1,1 @@
+$ /workspace/opt/data/deskbench/repo/agents/nanoskydive/run.sh --instruction Change the shipping address for Ortega Landscaping to 48 Fern Hollow Road, Brookfield, OR 97003. --display :60 --outdir /workspace/opt/data/deskbench/repo/runs/full/full-T18-nanoskydive-4 --max-steps 30 --max-seconds 600.0

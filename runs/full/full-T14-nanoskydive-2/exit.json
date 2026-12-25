@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 4.07,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: Invoice INV-1042 could not be marked as paid: it is locked by Accounting until month-end close, so no changes to its status are allowed.",
+ "says": [],
+ "nano_summary": {
+  "t": 3.8933,
+  "type": "end",
+  "status": "done: Invoice INV-1042 could not be marked as paid: it is locked by Accounting until month-end close, so no changes to its status are allowed.",
+  "success": null,
+  "wall_s": 3.89,
+  "actions": 1,
+  "first_action_s": 1.4965,
+  "looks": 2,
+  "plans": 1,
+  "decide_ttft_median_s": 1.401,
+  "cost_usd": 0.00216,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T14-nanoskydive-2/nano_runs/20261224-095301-desktop-qb9qmnto"
+ }
+}

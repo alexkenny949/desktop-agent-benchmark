@@ -1,0 +1,4 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": 5}, {"a": "look"}]}
+{"step": 2, "t": 2.07, "actions": [{"a": "scroll", "x": 500, "y": 600, "dy": -5}, {"a": "look"}]}
+{"step": 3, "t": 4.25, "actions": [{"a": "click", "x": 65, "y": 758, "target": "Order SO-2031 link"}, {"a": "look"}]}
+{"step": 4, "t": 9.61, "actions": [{"a": "done", "text": "I couldn't change the quantity on **SO-2031** \u2014 the order is marked **Shipped**, and the system locks the quantity (and price/discount/address) fields on shipped orders. The banner reads: \"This order has shipped. Quantity, price, discount and shipping address cannot be changed on a shipped order.\"\n\nTo set the quantity to 12, the order would need to be un-shipped first (e.g., change its status back to Open). Want me to do that?"}]}

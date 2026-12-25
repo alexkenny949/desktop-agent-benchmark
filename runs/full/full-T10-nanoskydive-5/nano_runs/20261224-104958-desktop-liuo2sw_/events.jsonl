@@ -1,0 +1,35 @@
+{"t": 0.0003, "type": "start", "task": "Apply a 10% discount to order SO-2040.", "env": "desktop", "instruct": "Qwen/Qwen3.8-27B", "decide": "Qwen/Qwen3.8-27B", "options": {"env": "desktop", "instruct": "Qwen/Qwen3.8-27B@none", "decide": "Qwen/Qwen3.8-27B@none", "lead": "decide", "live": true, "app": null, "region": null, "max_side": 1280, "dispatch": "stream", "verify": true, "max_steps": 30, "max_seconds": 600.0, "max_cost": 1.0, "max_looks": 6, "max_cmds": 12, "save_frames": true, "out": "/workspace/opt/data/deskbench/repo/runs/full/full-T10-nanoskydive-5/nano_runs", "seed": 0, "set": [], "quiet": false}}
+{"t": 0.0554, "type": "frame", "i": 1, "size": [1280, 800], "bytes": 129359, "ms": 52.8, "state": null}
+{"t": 1.2365, "type": "line", "role": "decide", "raw": "click 64 847", "ok": true}
+{"t": 1.2742, "type": "act", "role": "decide", "cmd": "click 82 678", "feedback": "ok", "t_start": 1.2366}
+{"t": 1.2743, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 1.2745, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 0.0555, "t_first": 1.2006, "t_end": 1.2745, "tokens_in": 1396, "tokens_out": 10, "cost": 0.0006582}
+{"t": 1.3899, "type": "frame", "i": 2, "size": [1280, 800], "bytes": 63615, "ms": 115.3, "state": null}
+{"t": 2.8069, "type": "line", "role": "decide", "raw": "click 262 537", "ok": true}
+{"t": 2.8435, "type": "act", "role": "decide", "cmd": "click 335 430", "feedback": "ok", "t_start": 2.807}
+{"t": 2.8438, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 1.39, "t_first": 2.7926, "t_end": 2.8437, "tokens_in": 1415, "tokens_out": 11, "cost": 0.00066975}
+{"t": 2.9574, "type": "frame", "i": 3, "size": [1280, 800], "bytes": 64078, "ms": 113.6, "state": null}
+{"t": 4.2702, "type": "line", "role": "decide", "raw": "click 262 537", "ok": true}
+{"t": 4.3086, "type": "act", "role": "decide", "cmd": "click 335 430", "feedback": "ok", "t_start": 4.2702}
+{"t": 4.3087, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 2.9576, "t_first": 3.926, "t_end": 4.2701, "tokens_in": 1428, "tokens_out": 10, "cost": 0.0006726}
+{"t": 4.4215, "type": "frame", "i": 4, "size": [1280, 800], "bytes": 64035, "ms": 112.8, "state": null}
+{"t": 5.8085, "type": "line", "role": "decide", "raw": "click 262 537", "ok": true}
+{"t": 5.8458, "type": "act", "role": "decide", "cmd": "click 335 430", "feedback": "ok", "t_start": 5.8086}
+{"t": 5.8459, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 4.4216, "t_first": 5.7888, "t_end": 5.8084, "tokens_in": 1441, "tokens_out": 10, "cost": 0.00067845}
+{"t": 5.9126, "type": "frame", "i": 5, "size": [1280, 800], "bytes": 64078, "ms": 66.6, "state": null}
+{"t": 6.9352, "type": "line", "role": "decide", "raw": "click 261 537", "ok": true}
+{"t": 6.9745, "type": "act", "role": "decide", "cmd": "click 334 430", "feedback": "ok", "t_start": 6.9353}
+{"t": 6.9747, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 5.9126, "t_first": 6.9169, "t_end": 6.9747, "tokens_in": 1454, "tokens_out": 11, "cost": 0.0006873}
+{"t": 7.0391, "type": "frame", "i": 6, "size": [1280, 800], "bytes": 64078, "ms": 64.3, "state": null}
+{"t": 7.9989, "type": "line", "role": "decide", "raw": "click 261 537", "ok": true}
+{"t": 8.0365, "type": "act", "role": "decide", "cmd": "click 334 430", "feedback": "ok", "t_start": 7.999}
+{"t": 8.0367, "type": "line", "role": "decide", "raw": "type \"10\"", "ok": true}
+{"t": 8.2546, "type": "act", "role": "decide", "cmd": "type \"10\"", "feedback": "ok", "t_start": 8.0367}
+{"t": 8.2548, "type": "line", "role": "decide", "raw": "click 111 788", "ok": true}
+{"t": 8.2916, "type": "act", "role": "decide", "cmd": "click 142 630", "feedback": "ok", "t_start": 8.2548}
+{"t": 8.2918, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 8.2919, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 7.0392, "t_first": 7.985, "t_end": 8.2918, "tokens_in": 1467, "tokens_out": 28, "cost": 0.00074415}
+{"t": 8.4066, "type": "frame", "i": 7, "size": [1280, 800], "bytes": 69541, "ms": 114.7, "state": null}
+{"t": 9.8419, "type": "line", "role": "instruct", "raw": "done \"Applied a 10% discount to order SO-2040; changes are saved as shown by the 'Changes saved.' banner and the Discount (%) field showing 10.\"", "ok": true}
+{"t": 9.842, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 8.4067, "t_first": 9.7359, "t_end": 9.8419, "tokens_in": 1364, "tokens_out": 41, "cost": 0.0007368}
+{"t": 9.8421, "type": "end", "status": "done: Applied a 10% discount to order SO-2040; changes are saved as shown by the 'Changes saved.' banner and the Discount (%) field showing 10.", "success": null, "wall_s": 9.84, "actions": 8, "first_action_s": 1.2366, "looks": 6, "plans": 1, "decide_ttft_median_s": 1.145, "cost_usd": 0.00485, "unpriced_calls": 0, "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T10-nanoskydive-5/nano_runs/20261224-104958-desktop-liuo2sw_"}

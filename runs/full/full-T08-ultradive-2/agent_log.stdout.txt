@@ -1,0 +1,13 @@
+  ▸ {"a": "click", "x": 200, "y": 208, "target": "Search box"}
+  ▸ {"a": "type", "text": "SO-2035"}
+  ▸ {"a": "click", "x": 411, "y": 208, "target": "Search button"}
+⚠ About to: clicking 'SO-2035 order link'  —  Esc to cancel (3s)
+  ▸ {"a": "click", "x": 69, "y": 472, "target": "SO-2035 order link"}
+  ▸ {"a": "click", "x": 261, "y": 627, "target": "Shipping address field"}
+  ▸ {"a": "key", "keys": "ctrl+a"}
+  ▸ {"a": "type", "text": "77 Quarry Lane, Milton, OR 97002"}
+  ▸ {"a": "click", "x": 112, "y": 792, "target": "Save changes button"}
+✅ Shipping address on order **SO-2035** updated to **77 Quarry Lane, Milton, OR 97002** — changes saved.
+
+— 10.6s · 4 model calls · 8 actions · first-action latency median 1.63s · done
+📝 transcript: /workspace/opt/data/deskbench/repo/runs/full/full-T08-ultradive-2/agent_transcript.md

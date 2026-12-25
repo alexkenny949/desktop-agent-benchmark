@@ -1,0 +1,1 @@
+{"form": {"address": "12 Mill Street, Ashford, OR 97001", "contact": "Rosa Lindqvist", "email": "rosa@copperline.example.com", "follow_up": "", "name": "Copperline Cafe", "notes": "", "phone": "555-0163"}, "method": "POST", "path": "/customers/new", "result": "ok: created customer 1021", "ts": "2026-12-24T10:43:53"}

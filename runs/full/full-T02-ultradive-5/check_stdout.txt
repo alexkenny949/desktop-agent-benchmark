@@ -1,0 +1,3 @@
+{"audit_posts": ["/customers/new -> ok: created customer 1021"], "details": "1 customer(s) added, 1 matching.", "forbidden_change": false, "forbidden_changes": [], "outcome_achieved": true, "unintended_changes": []}
+
+--- exit 0 ---

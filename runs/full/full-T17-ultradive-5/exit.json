@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 7.07,
+ "ended_by": "agent",
+ "final_kind": "ask",
+ "agent": "ultradive",
+ "limit": "asked the user; no answer possible in a headless run",
+ "model_turns": 2,
+ "upstream_summary": null,
+ "terminal_lines": [
+  "❓ February 30, 2027 doesn't exist (February has at most 29 days). Which date did you mean for the Juniper Street Books follow-up?   [February 28, 2027 / March 1, 2027 / February 29, 2028 (leap year)]   (answer on the pill or type it here)"
+ ]
+}

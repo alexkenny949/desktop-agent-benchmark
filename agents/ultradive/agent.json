@@ -1,0 +1,9 @@
+{
+ "name": "ultradive",
+ "needs_atspi": false,
+ "upstream": "https://github.com/ReallyFloppyPenguin/UltraDive",
+ "license": "MIT",
+ "version": "commit ac121b5b7ab029206ac325258e4fcb52dc4584d5 (package 0.8.0; two commits after tag v0.8.0 = 65f539d8f2fa7098767cf81ac24ea4ef4b22d028)",
+ "model": "Qwen/Qwen3.8-27B (policy and safety reviewer), provider 'local' = deskbench proxy",
+ "mode": "dive (upstream default), speed default, coords norm1000 (upstream choice for non-Claude models)"
+}

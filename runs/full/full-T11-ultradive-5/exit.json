@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 4.87,
+ "ended_by": "agent",
+ "final_kind": "ask",
+ "agent": "ultradive",
+ "limit": "asked the user; no answer possible in a headless run",
+ "model_turns": 1,
+ "upstream_summary": null,
+ "terminal_lines": [
+  "❓ There are two customers named Bluefield Hardware: C-1004 (Tom Reyes, 555-0104) and C-1005 (Carla Mendez, 555-0105). Which one should I update to 555-0142?   [C-1004 (Tom Reyes) / C-1005 (Carla Mendez) / Both]   (answer on the pill or type it here)"
+ ]
+}

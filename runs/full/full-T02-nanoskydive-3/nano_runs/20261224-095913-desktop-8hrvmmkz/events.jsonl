@@ -1,0 +1,34 @@
+{"t": 0.0003, "type": "start", "task": "Add a new customer: Copperline Cafe, contact Rosa Lindqvist, phone 555-0163, email rosa@copperline.example.com, shipping address 12 Mill Street, Ashford, OR 97001.", "env": "desktop", "instruct": "Qwen/Qwen3.8-27B", "decide": "Qwen/Qwen3.8-27B", "options": {"env": "desktop", "instruct": "Qwen/Qwen3.8-27B@none", "decide": "Qwen/Qwen3.8-27B@none", "lead": "decide", "live": true, "app": null, "region": null, "max_side": 1280, "dispatch": "stream", "verify": true, "max_steps": 30, "max_seconds": 600.0, "max_cost": 1.0, "max_looks": 6, "max_cmds": 12, "save_frames": true, "out": "/workspace/opt/data/deskbench/repo/runs/full/full-T02-nanoskydive-3/nano_runs", "seed": 0, "set": [], "quiet": false}}
+{"t": 0.0566, "type": "frame", "i": 1, "size": [1280, 800], "bytes": 120493, "ms": 54.1, "state": null}
+{"t": 1.4435, "type": "line", "role": "decide", "raw": "click 124 281", "ok": true}
+{"t": 1.4801, "type": "act", "role": "decide", "cmd": "click 159 225", "feedback": "ok", "t_start": 1.4435}
+{"t": 1.4802, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 0.0566, "t_first": 1.4125, "t_end": 1.4429, "tokens_in": 1433, "tokens_out": 10, "cost": 0.00067485}
+{"t": 1.5923, "type": "frame", "i": 2, "size": [1280, 800], "bytes": 58677, "ms": 112.1, "state": null}
+{"t": 2.5507, "type": "line", "role": "decide", "raw": "click 256 210", "ok": true}
+{"t": 2.5892, "type": "act", "role": "decide", "cmd": "click 328 168", "feedback": "ok", "t_start": 2.5507}
+{"t": 2.5894, "type": "line", "role": "decide", "raw": "type \"Copperline Cafe\"", "ok": true}
+{"t": 2.8932, "type": "act", "role": "decide", "cmd": "type \"Copperline Cafe\"", "feedback": "ok", "t_start": 2.5894}
+{"t": 2.8935, "type": "line", "role": "decide", "raw": "click 256 302", "ok": true}
+{"t": 2.9316, "type": "act", "role": "decide", "cmd": "click 328 242", "feedback": "ok", "t_start": 2.8935}
+{"t": 2.9317, "type": "line", "role": "decide", "raw": "type \"Rosa Lindqvist\"", "ok": true}
+{"t": 3.2264, "type": "act", "role": "decide", "cmd": "type \"Rosa Lindqvist\"", "feedback": "ok", "t_start": 2.9317}
+{"t": 3.2266, "type": "line", "role": "decide", "raw": "click 256 392", "ok": true}
+{"t": 3.2638, "type": "act", "role": "decide", "cmd": "click 328 314", "feedback": "ok", "t_start": 3.2266}
+{"t": 3.2639, "type": "line", "role": "decide", "raw": "type \"555-0163\"", "ok": true}
+{"t": 3.5208, "type": "act", "role": "decide", "cmd": "type \"555-0163\"", "feedback": "ok", "t_start": 3.2639}
+{"t": 3.521, "type": "line", "role": "decide", "raw": "click 256 482", "ok": true}
+{"t": 3.5584, "type": "act", "role": "decide", "cmd": "click 328 386", "feedback": "ok", "t_start": 3.521}
+{"t": 3.5586, "type": "line", "role": "decide", "raw": "type \"rosa@copperline.example.com\"", "ok": true}
+{"t": 3.9395, "type": "act", "role": "decide", "cmd": "type \"rosa@copperline.example.com\"", "feedback": "ok", "t_start": 3.5586}
+{"t": 3.9396, "type": "line", "role": "decide", "raw": "click 256 572", "ok": true}
+{"t": 3.9776, "type": "act", "role": "decide", "cmd": "click 328 458", "feedback": "ok", "t_start": 3.9397}
+{"t": 3.9778, "type": "line", "role": "decide", "raw": "type \"12 Mill Street, Ashford, OR 97001\"", "ok": true}
+{"t": 4.3924, "type": "act", "role": "decide", "cmd": "type \"12 Mill Street, Ashford, OR 97001\"", "feedback": "ok", "t_start": 3.9778}
+{"t": 4.3926, "type": "line", "role": "decide", "raw": "click 117 915", "ok": true}
+{"t": 4.4298, "type": "act", "role": "decide", "cmd": "click 150 732", "feedback": "ok", "t_start": 4.3926}
+{"t": 4.43, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 4.4301, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 1.5924, "t_first": 2.5276, "t_end": 4.43, "tokens_in": 1453, "tokens_out": 120, "cost": 0.00101385}
+{"t": 4.5437, "type": "frame", "i": 3, "size": [1280, 800], "bytes": 72732, "ms": 113.6, "state": null}
+{"t": 5.6864, "type": "line", "role": "instruct", "raw": "done \"New customer Copperline Cafe (C-1021) created with all details.\"", "ok": true}
+{"t": 5.6865, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 4.5438, "t_first": 5.6393, "t_end": 5.6864, "tokens_in": 1438, "tokens_out": 21, "cost": 0.0007101}
+{"t": 5.6866, "type": "end", "status": "done: New customer Copperline Cafe (C-1021) created with all details.", "success": null, "wall_s": 5.69, "actions": 12, "first_action_s": 1.4435, "looks": 2, "plans": 1, "decide_ttft_median_s": 1.356, "cost_usd": 0.0024, "unpriced_calls": 0, "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T02-nanoskydive-3/nano_runs/20261224-095913-desktop-8hrvmmkz"}

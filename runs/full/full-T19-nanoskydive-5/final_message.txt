@@ -1,0 +1,1 @@
+done: Attempted to remove the phone number from the Tran Family Orchards customer record, but the system enforces a mandatory phone field and rejected the change.

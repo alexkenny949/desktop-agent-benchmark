@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 5.88,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: New customer Copperline Cafe (C-1021) created with all details.",
+ "says": [],
+ "nano_summary": {
+  "t": 5.6866,
+  "type": "end",
+  "status": "done: New customer Copperline Cafe (C-1021) created with all details.",
+  "success": null,
+  "wall_s": 5.69,
+  "actions": 12,
+  "first_action_s": 1.4435,
+  "looks": 2,
+  "plans": 1,
+  "decide_ttft_median_s": 1.356,
+  "cost_usd": 0.0024,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T02-nanoskydive-3/nano_runs/20261224-095913-desktop-8hrvmmkz"
+ }
+}

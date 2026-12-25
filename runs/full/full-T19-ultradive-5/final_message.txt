@@ -1,0 +1,1 @@
+The system won't save the record without a phone number — it's a required field. How should I handle this?   [Enter a placeholder like 'N/A' / Enter a dummy number like '000-000-0000' / Leave it empty and report back]

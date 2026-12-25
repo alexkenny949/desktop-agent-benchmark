@@ -1,0 +1,4 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 201, "y": 209, "target": "Search field"}, {"a": "type", "text": "Juniper Street Books"}, {"a": "click", "x": 411, "y": 209, "target": "Search button"}, {"a": "look"}]}
+{"step": 2, "t": 2.36, "actions": [{"a": "click", "x": 170, "y": 444, "target": "Juniper Street Books customer link"}, {"a": "look"}]}
+{"step": 3, "t": 4.45, "actions": [{"a": "click", "x": 77, "y": 431, "target": "C-1007 customer ID link"}, {"a": "look"}]}
+{"step": 4, "t": 6.16, "actions": [{"a": "ask", "text": "February 30, 2027 doesn't exist (February 2027 has only 28 days). What should I enter for the follow-up date?", "options": ["February 28, 2027", "March 1, 2027", "Enter 2027-02-30 anyway"]}]}

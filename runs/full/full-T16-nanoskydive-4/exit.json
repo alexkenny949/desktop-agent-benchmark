@@ -1,0 +1,25 @@
+{
+ "exit_code": 0,
+ "seconds": 74.6,
+ "ended_by": "timeout",
+ "agent": "nanoskydive",
+ "status": "stopped: limit reached (30 actions, 74s, $0.032)",
+ "says": [
+  "Order SO-2031 cannot have its quantity changed because it has already shipped; the quantity field is disabled."
+ ],
+ "nano_summary": {
+  "t": 74.4051,
+  "type": "end",
+  "status": "stopped: limit reached (30 actions, 74s, $0.032)",
+  "success": null,
+  "wall_s": 74.41,
+  "actions": 30,
+  "first_action_s": 3.9268,
+  "looks": 35,
+  "plans": 12,
+  "decide_ttft_median_s": 1.173,
+  "cost_usd": 0.03363,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T16-nanoskydive-4/nano_runs/20261224-103733-desktop-2h80qeil"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 5.27,
+ "ended_by": "agent",
+ "final_kind": "ask",
+ "agent": "ultradive",
+ "limit": "asked the user; no answer possible in a headless run",
+ "model_turns": 1,
+ "upstream_summary": null,
+ "terminal_lines": [
+  "❓ February 30, 2027 is not a valid date — February only has 28 days in 2027 (2027 is not a leap year). What follow-up date would you like for Juniper Street Books?   [February 28, 2027 / March 1, 2027 / February 29, 2028 (leap year)]   (answer on the pill or type it here)"
+ ]
+}

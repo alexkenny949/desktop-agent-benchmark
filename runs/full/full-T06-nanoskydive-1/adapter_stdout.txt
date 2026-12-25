@@ -1,0 +1,1 @@
+$ /workspace/opt/data/deskbench/repo/agents/nanoskydive/run.sh --instruction In the document library, rename 'Price List 2026.csv' to 'Price List 2026 - Archived.csv'. --display :60 --outdir /workspace/opt/data/deskbench/repo/runs/full/full-T06-nanoskydive-1 --max-steps 30 --max-seconds 600.0

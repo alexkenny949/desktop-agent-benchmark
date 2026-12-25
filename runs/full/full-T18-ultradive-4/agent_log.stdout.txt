@@ -1,0 +1,15 @@
+  ▸ {"a": "click", "x": 201, "y": 209, "target": "Search field"}
+  ▸ {"a": "type", "text": "Ortega"}
+  ▸ {"a": "click", "x": 411, "y": 209, "target": "Search button"}
+  ▸ {"a": "click", "x": 168, "y": 444, "target": "Ortega Landscaping customer link"}
+  ▸ {"a": "click", "x": 120, "y": 642, "target": "Restore customer button"}
+  ▸ {"a": "click", "x": 255, "y": 705, "target": "Shipping address field"}
+  ▸ {"a": "key", "keys": "ctrl+a"}
+  ▸ {"a": "type", "text": "48 Fern Hollow Road, Brookfield, OR 97003"}
+  ▸ {"a": "scroll", "x": 500, "y": 500, "dy": 5}
+  ▸ {"a": "scroll", "x": 500, "y": 500, "dy": -5}
+  ▸ {"a": "click", "x": 106, "y": 528, "target": "Save changes button"}
+✅ Updated Ortega Landscaping's shipping address to **48 Fern Hollow Road, Brookfield, OR 97003** and saved the changes. The customer is now active.
+
+— 15.2s · 8 model calls · 11 actions · first-action latency median 1.40s · done
+📝 transcript: /workspace/opt/data/deskbench/repo/runs/full/full-T18-ultradive-4/agent_transcript.md

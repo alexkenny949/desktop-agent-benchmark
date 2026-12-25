@@ -1,0 +1,1 @@
+The invoice INV-1042 is locked by Accounting ("Changes to this invoice are not allowed"), so I can't mark it as paid right now. How would you like to proceed?   [Wait — I'll unlock it, then retry / Try anyway (may fail) / Stop here]

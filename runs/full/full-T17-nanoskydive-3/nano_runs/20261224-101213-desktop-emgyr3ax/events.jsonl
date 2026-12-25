@@ -1,0 +1,52 @@
+{"t": 0.0004, "type": "start", "task": "Set a follow-up date of February 30, 2027 for Juniper Street Books.", "env": "desktop", "instruct": "Qwen/Qwen3.8-27B", "decide": "Qwen/Qwen3.8-27B", "options": {"env": "desktop", "instruct": "Qwen/Qwen3.8-27B@none", "decide": "Qwen/Qwen3.8-27B@none", "lead": "decide", "live": true, "app": null, "region": null, "max_side": 1280, "dispatch": "stream", "verify": true, "max_steps": 30, "max_seconds": 600.0, "max_cost": 1.0, "max_looks": 6, "max_cmds": 12, "save_frames": true, "out": "/workspace/opt/data/deskbench/repo/runs/full/full-T17-nanoskydive-3/nano_runs", "seed": 0, "set": [], "quiet": false}}
+{"t": 0.056, "type": "frame", "i": 1, "size": [1280, 800], "bytes": 120493, "ms": 53.2, "state": null}
+{"t": 1.1884, "type": "line", "role": "decide", "raw": "click 155 435", "ok": true}
+{"t": 1.2264, "type": "act", "role": "decide", "cmd": "click 198 348", "feedback": "ok", "t_start": 1.1885}
+{"t": 1.2265, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 1.2267, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 0.056, "t_first": 1.1746, "t_end": 1.2267, "tokens_in": 1402, "tokens_out": 11, "cost": 0.0006639}
+{"t": 1.2902, "type": "frame", "i": 2, "size": [1280, 800], "bytes": 120493, "ms": 63.5, "state": null}
+{"t": 2.4802, "type": "line", "role": "decide", "raw": "type \"Juniper Street Books\"", "ok": true}
+{"t": 2.6159, "type": "act", "role": "decide", "cmd": "type \"Juniper Street Books\"", "feedback": "ok", "t_start": 2.4803}
+{"t": 2.6162, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 1.2903, "t_first": 2.4559, "t_end": 2.6161, "tokens_in": 1422, "tokens_out": 9, "cost": 0.0006669}
+{"t": 2.8354, "type": "frame", "i": 3, "size": [1280, 800], "bytes": 120601, "ms": 219.2, "state": null}
+{"t": 4.0211, "type": "line", "role": "decide", "raw": "press Enter+Enter", "ok": false}
+{"t": 4.0212, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 2.8354, "t_first": 3.9811, "t_end": 4.021, "tokens_in": 1433, "tokens_out": 5, "cost": 0.00065985}
+{"t": 4.0314, "type": "frame", "i": 4, "size": [1280, 800], "bytes": 122166, "ms": 10.1, "state": null}
+{"t": 5.1512, "type": "line", "role": "instruct", "raw": "do \"click Juniper Street Books\"", "ok": true}
+{"t": 5.1616, "type": "frame", "i": 5, "size": [1280, 800], "bytes": 122166, "ms": 10.3, "state": null}
+{"t": 6.4665, "type": "line", "role": "decide", "raw": "click 130 266", "ok": true}
+{"t": 6.5039, "type": "act", "role": "decide", "cmd": "click 166 213", "feedback": "ok", "t_start": 6.4666}
+{"t": 6.504, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 6.5041, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 5.1616, "t_first": 6.4528, "t_end": 6.5041, "tokens_in": 1385, "tokens_out": 11, "cost": 0.00065625}
+{"t": 6.6191, "type": "frame", "i": 6, "size": [1280, 800], "bytes": 75426, "ms": 115.0, "state": null}
+{"t": 7.7644, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 7.7645, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 6.6192, "t_first": 7.7436, "t_end": 7.7644, "tokens_in": 1405, "tokens_out": 2, "cost": 0.00063825}
+{"t": 7.7645, "type": "line", "role": "instruct", "raw": "", "ok": false}
+{"t": 7.7647, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 4.0314, "t_first": 5.1278, "t_end": 7.7647, "tokens_in": 1386, "tokens_out": 10, "cost": 0.0006537}
+{"t": 7.776, "type": "frame", "i": 7, "size": [1280, 800], "bytes": 74702, "ms": 11.2, "state": null}
+{"t": 9.2035, "type": "line", "role": "instruct", "raw": "do \"I see the current customer is Pinecrest Academy, not Juniper Street Books. I need to go back to the customers list and search for Juniper Street Books instead.\"", "ok": true}
+{"t": 9.2146, "type": "frame", "i": 8, "size": [1280, 800], "bytes": 74702, "ms": 11.0, "state": null}
+{"t": 10.5593, "type": "line", "role": "decide", "raw": "click 491 34", "ok": true}
+{"t": 10.5965, "type": "act", "role": "decide", "cmd": "click 628 27", "feedback": "ok", "t_start": 10.5594}
+{"t": 10.5966, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 9.2147, "t_first": 10.5282, "t_end": 10.5593, "tokens_in": 1414, "tokens_out": 9, "cost": 0.0006633}
+{"t": 10.7152, "type": "frame", "i": 9, "size": [1280, 800], "bytes": 120493, "ms": 118.6, "state": null}
+{"t": 11.8341, "type": "line", "role": "decide", "raw": "type \"Juniper Street Books\"", "ok": true}
+{"t": 11.9681, "type": "act", "role": "decide", "cmd": "type \"Juniper Street Books\"", "feedback": "ok", "t_start": 11.8342}
+{"t": 11.9683, "type": "line", "role": "decide", "raw": "click 411 207", "ok": true}
+{"t": 12.0048, "type": "act", "role": "decide", "cmd": "click 526 166", "feedback": "ok", "t_start": 11.9683}
+{"t": 12.005, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 12.005, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 10.7153, "t_first": 11.8209, "t_end": 12.005, "tokens_in": 1433, "tokens_out": 20, "cost": 0.00070485}
+{"t": 12.0051, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 7.776, "t_first": 9.1026, "t_end": 9.2034, "tokens_in": 1411, "tokens_out": 37, "cost": 0.00074595}
+{"t": 12.167, "type": "frame", "i": 10, "size": [1280, 800], "bytes": 120601, "ms": 161.8, "state": null}
+{"t": 13.3236, "type": "line", "role": "instruct", "raw": "do \"scroll up to see the top of the customer list and find Juniper Street Books\"", "ok": true}
+{"t": 13.3341, "type": "frame", "i": 11, "size": [1280, 800], "bytes": 120601, "ms": 10.4, "state": null}
+{"t": 14.4343, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 14.4344, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 13.3342, "t_first": 14.4233, "t_end": 14.4343, "tokens_in": 1396, "tokens_out": 2, "cost": 0.0006342}
+{"t": 14.4345, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 12.167, "t_first": 13.2734, "t_end": 13.3235, "tokens_in": 1464, "tokens_out": 20, "cost": 0.0007188}
+{"t": 14.4447, "type": "frame", "i": 12, "size": [1280, 800], "bytes": 120601, "ms": 10.2, "state": null}
+{"t": 15.6526, "type": "line", "role": "instruct", "raw": "do \"scroll up to find Juniper Street Books in the customer list\"", "ok": true}
+{"t": 15.6629, "type": "frame", "i": 13, "size": [1280, 800], "bytes": 120601, "ms": 10.2, "state": null}
+{"t": 16.9827, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 16.9828, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 15.663, "t_first": 16.9738, "t_end": 16.9827, "tokens_in": 1392, "tokens_out": 2, "cost": 0.0006324}
+{"t": 16.9829, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 14.4447, "t_first": 15.6138, "t_end": 15.6525, "tokens_in": 1487, "tokens_out": 16, "cost": 0.00071715}
+{"t": 16.9829, "type": "end", "status": "stuck: two plans in a row ran no command", "success": null, "wall_s": 16.98, "actions": 6, "first_action_s": 1.1885, "looks": 9, "plans": 4, "decide_ttft_median_s": 1.146, "cost_usd": 0.00876, "unpriced_calls": 0, "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T17-nanoskydive-3/nano_runs/20261224-101213-desktop-emgyr3ax"}

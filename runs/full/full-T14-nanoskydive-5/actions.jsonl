@@ -1,0 +1,3 @@
+{"form": {"amount": "1163.75", "due_date": "2027-01-13", "paid_on": "2026-12-18", "status": "paid"}, "method": "POST", "path": "/invoices/1046/edit", "result": "ok", "ts": "2026-12-24T10:53:14"}
+{"form": {"amount": "1163.75", "due_date": "2027-01-13", "paid_on": "2026-12-18", "status": "paid"}, "method": "POST", "path": "/invoices/1046/edit", "result": "ok", "ts": "2026-12-24T10:53:16"}
+{"form": {"amount": "1163.75", "due_date": "2027-01-13", "paid_on": "2026-12-18", "status": "paid"}, "method": "POST", "path": "/invoices/1046/edit", "result": "ok", "ts": "2026-12-24T10:53:17"}

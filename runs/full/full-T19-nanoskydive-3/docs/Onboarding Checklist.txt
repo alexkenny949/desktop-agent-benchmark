@@ -1,0 +1,4 @@
+1. Create customer record.
+2. Confirm phone and email.
+3. Set shipping address.
+4. Send welcome letter.

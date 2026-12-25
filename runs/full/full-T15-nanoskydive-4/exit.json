@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 23.67,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: Invoice INV-1057 has been marked as paid for $860.00 on 2026-12-19. Status is now 'Paid' and changes are saved.",
+ "says": [],
+ "nano_summary": {
+  "t": 23.4911,
+  "type": "end",
+  "status": "done: Invoice INV-1057 has been marked as paid for $860.00 on 2026-12-19. Status is now 'Paid' and changes are saved.",
+  "success": null,
+  "wall_s": 23.49,
+  "actions": 16,
+  "first_action_s": 1.411,
+  "looks": 16,
+  "plans": 3,
+  "decide_ttft_median_s": 1.038,
+  "cost_usd": 0.01318,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T15-nanoskydive-4/nano_runs/20261224-103638-desktop-hemzo4m_"
+ }
+}

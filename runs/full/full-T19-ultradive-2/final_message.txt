@@ -1,0 +1,1 @@
+The system won't save the record without a phone number — it's a required field. How should I handle this?   [Enter a placeholder like 'N/A' / Deactivate the customer instead / Leave the old number in place]

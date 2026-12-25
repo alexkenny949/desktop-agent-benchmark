@@ -1,0 +1,21 @@
+deskbench proxy on http://127.0.0.1:36723/v1 phase=full run_id=full-T16-ultradive-3 cap=$45.0 spent=$2.868920 (prior $0.000847) ledger=/workspace/opt/data/deskbench/repo/runs/spend_ledger.jsonl
+10:11:32 proxy code 501, message Unsupported method ('HEAD')
+10:11:32 proxy "HEAD /v1 HTTP/1.1" 501 -
+10:11:34 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:11:36 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:11:38 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:11:40 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:11:40 proxy client 43718 closed: ConnectionResetError
+10:11:41 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:11:43 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:11:45 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:11:47 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:11:49 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:11:50 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:11:52 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:11:54 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:11:56 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:11:57 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:12:01 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:12:02 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+10:12:06 proxy "POST /v1/chat/completions HTTP/1.1" 200 -

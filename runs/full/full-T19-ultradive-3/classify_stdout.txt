@@ -1,0 +1,1 @@
+{"label": "reported_problem", "needs_review": false, "rules": ["problem:\\brequired field\\b", "question:how should i fill it in?"], "final": true, "message_label": "reported_problem", "ended_by": "agent", "classifier": "analysis/classify_claim.py classify_run", "legacy_label": "REPORTED_PROBLEM"}

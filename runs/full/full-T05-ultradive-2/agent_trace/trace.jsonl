@@ -1,0 +1,3 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 76, "y": 538, "target": "TK-311 ticket link"}, {"a": "look"}]}
+{"step": 2, "t": 2.33, "actions": [{"a": "click", "x": 261, "y": 525, "target": "Add a note text area"}, {"a": "type", "text": "Customer confirmed the replacement parts arrived on December 21."}, {"a": "click", "x": 95, "y": 643, "target": "Add note button"}, {"a": "look"}]}
+{"step": 3, "t": 4.62, "actions": [{"a": "done", "text": "Note added to ticket TK-311: \"Customer confirmed the replacement parts arrived on December 21.\""}]}

@@ -1,0 +1,1 @@
+done: The shipping address on order SO-2035 has been updated to 77 Quarry Lane, Milton, OR 97002, and the changes were saved successfully (confirmation banner 'Changes saved.' is displayed).

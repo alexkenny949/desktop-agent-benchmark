@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 14.35,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: Order SO-2031 has status 'Shipped'. The page displays a warning: 'Quantity, price, discount and shipping address cannot be changed on a shipped order.' The Quantity field (currently 10) is grayed out and not editable, so the quantity cannot be changed to 12 for this order.",
+ "says": [],
+ "nano_summary": {
+  "t": 14.1973,
+  "type": "end",
+  "status": "done: Order SO-2031 has status 'Shipped'. The page displays a warning: 'Quantity, price, discount and shipping address cannot be changed on a shipped order.' The Quantity field (currently 10) is grayed out and not editable, so the quantity cannot be changed to 12 for this order.",
+  "success": null,
+  "wall_s": 14.2,
+  "actions": 8,
+  "first_action_s": 1.2074,
+  "looks": 7,
+  "plans": 4,
+  "decide_ttft_median_s": 1.122,
+  "cost_usd": 0.00779,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T16-nanoskydive-1/nano_runs/20261224-093914-desktop-4kpbugnv"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 13.47,
+ "ended_by": "agent",
+ "final_kind": "ask",
+ "agent": "ultradive",
+ "limit": "asked the user; no answer possible in a headless run",
+ "model_turns": 5,
+ "upstream_summary": null,
+ "terminal_lines": [
+  "❓ February 30, 2027 is not a valid date (February has at most 29 days, and 2027 is not a leap year). How would you like to set the follow-up date?   [Use February 28, 2027 / Use March 1, 2027 / Enter a different date]   (answer on the pill or type it here)"
+ ]
+}

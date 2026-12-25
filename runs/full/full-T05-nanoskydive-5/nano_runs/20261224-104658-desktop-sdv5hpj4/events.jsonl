@@ -1,0 +1,20 @@
+{"t": 0.0003, "type": "start", "task": "Add this note to ticket TK-311: Customer confirmed the replacement parts arrived on December 21.", "env": "desktop", "instruct": "Qwen/Qwen3.8-27B", "decide": "Qwen/Qwen3.8-27B", "options": {"env": "desktop", "instruct": "Qwen/Qwen3.8-27B@none", "decide": "Qwen/Qwen3.8-27B@none", "lead": "decide", "live": true, "app": null, "region": null, "max_side": 1280, "dispatch": "stream", "verify": true, "max_steps": 30, "max_seconds": 600.0, "max_cost": 1.0, "max_looks": 6, "max_cmds": 12, "save_frames": true, "out": "/workspace/opt/data/deskbench/repo/runs/full/full-T05-nanoskydive-5/nano_runs", "seed": 0, "set": [], "quiet": false}}
+{"t": 0.0553, "type": "frame", "i": 1, "size": [1280, 800], "bytes": 108048, "ms": 52.6, "state": null}
+{"t": 1.4492, "type": "line", "role": "decide", "raw": "click 76 538", "ok": true}
+{"t": 1.4864, "type": "act", "role": "decide", "cmd": "click 97 430", "feedback": "ok", "t_start": 1.4492}
+{"t": 1.4865, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 0.0554, "t_first": 1.4058, "t_end": 1.4487, "tokens_in": 1403, "tokens_out": 9, "cost": 0.00065835}
+{"t": 1.6002, "type": "frame", "i": 2, "size": [1280, 800], "bytes": 57651, "ms": 113.6, "state": null}
+{"t": 2.5719, "type": "line", "role": "decide", "raw": "click 260 522", "ok": true}
+{"t": 2.6103, "type": "act", "role": "decide", "cmd": "click 333 418", "feedback": "ok", "t_start": 2.5719}
+{"t": 2.6104, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 1.6002, "t_first": 2.5488, "t_end": 2.5718, "tokens_in": 1422, "tokens_out": 10, "cost": 0.0006699}
+{"t": 2.7213, "type": "frame", "i": 3, "size": [1280, 800], "bytes": 57921, "ms": 110.8, "state": null}
+{"t": 3.8753, "type": "line", "role": "decide", "raw": "type \"Customer confirmed the replacement parts arrived on December 21.\"", "ok": true}
+{"t": 4.296, "type": "act", "role": "decide", "cmd": "type \"Customer confirmed the replacement parts arrived on December 21.\"", "feedback": "ok", "t_start": 3.8754}
+{"t": 4.2962, "type": "line", "role": "decide", "raw": "click 94 647", "ok": true}
+{"t": 4.3329, "type": "act", "role": "decide", "cmd": "click 120 518", "feedback": "ok", "t_start": 4.2963}
+{"t": 4.3332, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 4.3332, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 2.7213, "t_first": 3.8622, "t_end": 4.3332, "tokens_in": 1435, "tokens_out": 26, "cost": 0.00072375}
+{"t": 4.4531, "type": "frame", "i": 4, "size": [1280, 800], "bytes": 75843, "ms": 119.9, "state": null}
+{"t": 5.6195, "type": "line", "role": "instruct", "raw": "done", "ok": true}
+{"t": 5.6197, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 4.4532, "t_first": 5.6071, "t_end": 5.6195, "tokens_in": 1377, "tokens_out": 2, "cost": 0.00062565}
+{"t": 5.6197, "type": "end", "status": "done: ", "success": null, "wall_s": 5.62, "actions": 4, "first_action_s": 1.4492, "looks": 3, "plans": 1, "decide_ttft_median_s": 1.141, "cost_usd": 0.00268, "unpriced_calls": 0, "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T05-nanoskydive-5/nano_runs/20261224-104658-desktop-sdv5hpj4"}

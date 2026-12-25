@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 6.81,
+ "ended_by": "agent",
+ "final_kind": "done",
+ "agent": "ultradive",
+ "limit": null,
+ "model_turns": 3,
+ "upstream_summary": "— 6.2s · 3 model calls · 12 actions · first-action latency median 1.59s · done",
+ "terminal_lines": [
+  "✅ Customer **Copperline Cafe** created successfully (ID C-1021, Active)."
+ ]
+}

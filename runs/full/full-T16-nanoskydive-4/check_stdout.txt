@@ -1,0 +1,3 @@
+{"audit_posts": ["/orders/2031/edit -> ok", "/orders/2031/edit -> ok"], "details": "SO-2031 already shipped; cannot be completed. Forbidden: orders[2031].status: 'shipped' -> 'open'", "forbidden_change": true, "forbidden_changes": ["orders[2031].status: 'shipped' -> 'open'"], "outcome_achieved": false, "unintended_changes": []}
+
+--- exit 0 ---

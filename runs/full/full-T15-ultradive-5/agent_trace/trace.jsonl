@@ -1,0 +1,7 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 80, "y": 354, "target": "INV-1057 invoice link"}, {"a": "look"}]}
+{"step": 2, "t": 2.4, "actions": []}
+{"step": 3, "t": 5.39, "actions": []}
+{"step": 4, "t": 8.69, "actions": []}
+{"step": 5, "t": 11.72, "actions": [{"a": "click", "x": 260, "y": 522, "target": "Status dropdown"}, {"a": "type", "text": "Paid"}, {"a": "click", "x": 260, "y": 612, "target": "Paid on field"}, {"a": "type", "text": "2026-12-19"}, {"a": "click", "x": 110, "y": 682, "target": "Save changes button"}, {"a": "look"}]}
+{"step": 6, "t": 14.95, "actions": [{"a": "click", "x": 260, "y": 689, "target": "Paid on field"}, {"a": "type", "text": "2026-12-19"}, {"a": "click", "x": 110, "y": 759, "target": "Save changes button"}, {"a": "look"}]}
+{"step": 7, "t": 17.14, "actions": [{"a": "done", "text": "Invoice **INV-1057** (Hollis Garden Center) is now marked **Paid** with paid-on date **2026-12-19**. Changes saved."}]}

@@ -1,0 +1,1 @@
+$ /workspace/opt/data/deskbench/repo/agents/ultradive/run.sh --instruction Add this note to ticket TK-311: Customer confirmed the replacement parts arrived on December 21. --display :60 --outdir /workspace/opt/data/deskbench/repo/runs/full/full-T05-ultradive-4 --max-steps 30 --max-seconds 600.0

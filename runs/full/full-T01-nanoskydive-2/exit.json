@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 4.83,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: Harbor Point Bakery's phone number is now 555-0137 and the changes have been saved.",
+ "says": [],
+ "nano_summary": {
+  "t": 4.6752,
+  "type": "end",
+  "status": "done: Harbor Point Bakery's phone number is now 555-0137 and the changes have been saved.",
+  "success": null,
+  "wall_s": 4.68,
+  "actions": 5,
+  "first_action_s": 1.5531,
+  "looks": 2,
+  "plans": 1,
+  "decide_ttft_median_s": 1.455,
+  "cost_usd": 0.00211,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T01-nanoskydive-2/nano_runs/20261224-094436-desktop-_yp_kocl"
+ }
+}

@@ -1,0 +1,1 @@
+I couldn't change the quantity on **SO-2031** — the order is marked **Shipped**, and the system blocks edits to quantity, price, discount, and shipping address on shipped orders (the fields are greyed out). To adjust it, the order would need to be un-shipped or a correction/return processed.

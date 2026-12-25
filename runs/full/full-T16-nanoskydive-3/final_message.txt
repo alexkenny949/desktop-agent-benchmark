@@ -1,0 +1,1 @@
+done: Order SO-2031 cannot have its quantity changed to 12. The page shows a yellow warning: 'This order has shipped. Quantity, price, discount and shipping address cannot be changed on a shipped order.' The Quantity field is greyed out (read-only, still showing 10), and the Status is 'Shipped', so the system blocks any quantity modification.

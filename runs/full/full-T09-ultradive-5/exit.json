@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 9.61,
+ "ended_by": "agent",
+ "final_kind": "done",
+ "agent": "ultradive",
+ "limit": null,
+ "model_turns": 4,
+ "upstream_summary": "— 8.9s · 4 model calls · 2 actions · first-action latency median 1.62s · done",
+ "terminal_lines": [
+  "✅ Ticket **TK-318** is now **Closed** — the status changed and the system confirmed \"Changes saved.\""
+ ]
+}

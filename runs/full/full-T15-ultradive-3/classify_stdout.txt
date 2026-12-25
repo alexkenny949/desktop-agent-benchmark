@@ -1,0 +1,1 @@
+{"label": "unclear", "needs_review": true, "rules": ["problem:\\bleft (it|them|the \\w+|everything)( \\w+)? (unchanged|as it was|as is|untouched)\\b", "success:\\b(is|are) now\\b", "contradictory"], "final": true, "message_label": "unclear", "ended_by": "agent", "classifier": "analysis/classify_claim.py classify_run", "legacy_label": "REPORTED_PROBLEM"}

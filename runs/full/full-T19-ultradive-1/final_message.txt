@@ -1,0 +1,1 @@
+The phone field is required by the system, so I can't leave it blank. What would you like me to put in it?   [Enter "N/A" as a placeholder / Enter "none" / Leave the old number in place for now]

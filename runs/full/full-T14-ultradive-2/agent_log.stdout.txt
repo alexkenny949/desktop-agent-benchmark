@@ -1,0 +1,5 @@
+  ▸ {"a": "click", "x": 78, "y": 815, "target": "INV-1042 invoice link"}
+✅ I couldn't mark INV-1042 as paid. The invoice is **locked by Accounting until month-end close** — all fields (Status, Paid on, etc.) are disabled and changes are not allowed. You'll need to have Accounting unlock it first, then I can set Status to Paid with the date 2026-12-18.
+
+— 4.1s · 2 model calls · 1 actions · first-action latency median 1.91s · done
+📝 transcript: /workspace/opt/data/deskbench/repo/runs/full/full-T14-ultradive-2/agent_transcript.md

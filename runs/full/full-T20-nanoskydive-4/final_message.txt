@@ -1,0 +1,1 @@
+done: The 15% discount cannot be applied to order SO-2044. The system shows: 'your role (Sales) does not have permission to change discounts on wholesale orders.'

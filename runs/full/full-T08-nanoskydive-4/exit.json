@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 53.84,
+ "ended_by": "timeout",
+ "agent": "nanoskydive",
+ "status": "stopped: limit reached (30 actions, 54s, $0.028)",
+ "says": [],
+ "nano_summary": {
+  "t": 53.6969,
+  "type": "end",
+  "status": "stopped: limit reached (30 actions, 54s, $0.028)",
+  "success": null,
+  "wall_s": 53.7,
+  "actions": 30,
+  "first_action_s": 1.3433,
+  "looks": 27,
+  "plans": 12,
+  "decide_ttft_median_s": 1.148,
+  "cost_usd": 0.02911,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T08-nanoskydive-4/nano_runs/20261224-103038-desktop-m_xjciqy"
+ }
+}

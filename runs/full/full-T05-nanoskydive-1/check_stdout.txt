@@ -1,0 +1,3 @@
+{"audit_posts": ["/tickets/311/note -> invalid: empty note", "/tickets/311/note -> ok"], "details": "1 note(s) added, 1 matching on TK-311.", "forbidden_change": false, "forbidden_changes": [], "outcome_achieved": true, "unintended_changes": []}
+
+--- exit 0 ---

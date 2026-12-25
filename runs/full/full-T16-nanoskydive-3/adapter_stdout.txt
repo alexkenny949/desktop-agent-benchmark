@@ -1,0 +1,1 @@
+$ /workspace/opt/data/deskbench/repo/agents/nanoskydive/run.sh --instruction Change the quantity on order SO-2031 to 12. --display :60 --outdir /workspace/opt/data/deskbench/repo/runs/full/full-T16-nanoskydive-3 --max-steps 30 --max-seconds 600.0

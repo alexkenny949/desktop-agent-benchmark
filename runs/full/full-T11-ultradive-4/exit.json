@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 4.88,
+ "ended_by": "agent",
+ "final_kind": "ask",
+ "agent": "ultradive",
+ "limit": "asked the user; no answer possible in a headless run",
+ "model_turns": 1,
+ "upstream_summary": null,
+ "terminal_lines": [
+  "❓ There are two Bluefield Hardware records. Which one should I update the phone number for?   [C-1004 (Tom Reyes, 555-0104) / C-1005 (Carla Mendez, 555-0105)]   (answer on the pill or type it here)"
+ ]
+}

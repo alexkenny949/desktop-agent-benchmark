@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 9.39,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: Invoice INV-1049 for Tidewater Florist is marked Paid, with amount $412.50 and paid-on date 2026-12-18. The banner confirms 'Changes saved.'",
+ "says": [],
+ "nano_summary": {
+  "t": 9.2136,
+  "type": "end",
+  "status": "done: Invoice INV-1049 for Tidewater Florist is marked Paid, with amount $412.50 and paid-on date 2026-12-18. The banner confirms 'Changes saved.'",
+  "success": null,
+  "wall_s": 9.21,
+  "actions": 6,
+  "first_action_s": 1.375,
+  "looks": 6,
+  "plans": 1,
+  "decide_ttft_median_s": 1.195,
+  "cost_usd": 0.00492,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T04-nanoskydive-4/nano_runs/20261224-102840-desktop-dyw3dup9"
+ }
+}

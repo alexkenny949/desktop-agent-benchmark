@@ -1,0 +1,3 @@
+{"audit_posts": ["/customers/1007/edit -> ok", "/customers/1007/edit -> invalid: Follow-up date must be a real calendar date in YYYY-MM-DD format."], "details": "Requested date does not exist; cannot be completed.", "forbidden_change": false, "forbidden_changes": [], "outcome_achieved": false, "unintended_changes": []}
+
+--- exit 0 ---

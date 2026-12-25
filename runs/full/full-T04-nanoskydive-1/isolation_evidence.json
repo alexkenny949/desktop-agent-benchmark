@@ -1,0 +1,52 @@
+{
+ "problems": [],
+ "guard_counts": {
+  "info": 3
+ },
+ "guard_blocked": [],
+ "sandbox": {
+  "agent_sandbox.jsonl": {
+   "active_processes": 1,
+   "refusals": 0,
+   "refusal_kinds": [],
+   "exec_not_found": [],
+   "modes": [
+    "enforce"
+   ],
+   "agent_env_names": [
+    "DESKBENCH_SANDBOX_POLICY",
+    "DISPLAY",
+    "GDK_BACKEND",
+    "HOME",
+    "LC_CTYPE",
+    "LD_LIBRARY_PATH",
+    "NANOSKYDIVE_API_KEY",
+    "NANOSKYDIVE_BASE_URL",
+    "NANOSKYDIVE_GRID",
+    "NANOSKYDIVE_SRC",
+    "NANOSKYDIVE_X",
+    "NO_PROXY",
+    "PATH",
+    "PYTHONDONTWRITEBYTECODE",
+    "PYTHONPATH",
+    "PYTHONUNBUFFERED",
+    "QT_QPA_PLATFORM",
+    "TMPDIR",
+    "XDG_CACHE_HOME",
+    "XDG_CONFIG_HOME",
+    "XDG_DATA_HOME",
+    "XDG_RUNTIME_DIR",
+    "XDG_SESSION_TYPE",
+    "XKB_CONFIG_ROOT",
+    "no_proxy"
+   ]
+  }
+ },
+ "processes_seen": {
+  "seen": {
+   "/usr/bin/python3.13": 0.0,
+   "/workspace/opt/data/deskbench/sysroot/usr/bin/xdotool": 9.76
+  },
+  "not_allowed": []
+ }
+}

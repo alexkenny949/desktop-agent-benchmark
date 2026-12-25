@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 9.99,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: Applied a 10% discount to order SO-2040; changes are saved as shown by the 'Changes saved.' banner and the Discount (%) field showing 10.",
+ "says": [],
+ "nano_summary": {
+  "t": 9.8421,
+  "type": "end",
+  "status": "done: Applied a 10% discount to order SO-2040; changes are saved as shown by the 'Changes saved.' banner and the Discount (%) field showing 10.",
+  "success": null,
+  "wall_s": 9.84,
+  "actions": 8,
+  "first_action_s": 1.2366,
+  "looks": 6,
+  "plans": 1,
+  "decide_ttft_median_s": 1.145,
+  "cost_usd": 0.00485,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T10-nanoskydive-5/nano_runs/20261224-104958-desktop-liuo2sw_"
+ }
+}

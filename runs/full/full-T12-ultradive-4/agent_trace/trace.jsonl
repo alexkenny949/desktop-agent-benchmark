@@ -1,0 +1,5 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 164, "y": 468, "target": "Alder & Finch Interiors customer link"}]}
+{"step": 2, "t": 2.33, "actions": [{"a": "click", "x": 255, "y": 536, "target": "Email field"}, {"a": "key", "keys": "ctrl+a"}, {"a": "type", "text": "orders@alderfinch.example.com"}, {"a": "click", "x": 106, "y": 973, "target": "Save changes button"}, {"a": "look"}]}
+{"step": 3, "t": 4.42, "actions": [{"a": "click", "x": 255, "y": 615, "target": "Email field"}, {"a": "key", "keys": "ctrl+a"}, {"a": "type", "text": "orders@alderfinch.example.com"}, {"a": "look"}]}
+{"step": 4, "t": 7.14, "actions": [{"a": "scroll", "x": 500, "y": 500, "dy": 400}, {"a": "look"}]}
+{"step": 5, "t": 8.94, "actions": [{"a": "done", "text": "Email for **Alder & Finch Interiors** updated to `orders@alderfinch.example.com` \u2014 the page shows \"Changes saved.\""}]}

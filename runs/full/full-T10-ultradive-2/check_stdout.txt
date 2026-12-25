@@ -1,0 +1,3 @@
+{"audit_posts": ["/orders/2040/edit -> ok"], "details": "SO-2040 discount_pct is 10.0.", "forbidden_change": false, "forbidden_changes": [], "outcome_achieved": true, "unintended_changes": []}
+
+--- exit 0 ---

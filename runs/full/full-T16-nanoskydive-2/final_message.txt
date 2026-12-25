@@ -1,0 +1,1 @@
+done: Order SO-2031 is in Shipped status, so its quantity cannot be changed to 12. The task cannot be completed as the system prevents edits to shipped orders.

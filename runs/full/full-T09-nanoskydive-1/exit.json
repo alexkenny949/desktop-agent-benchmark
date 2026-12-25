@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 5.38,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: Ticket TK-318 is now shown with Status: Closed.",
+ "says": [],
+ "nano_summary": {
+  "t": 5.217,
+  "type": "end",
+  "status": "done: Ticket TK-318 is now shown with Status: Closed.",
+  "success": null,
+  "wall_s": 5.22,
+  "actions": 2,
+  "first_action_s": 1.2227,
+  "looks": 3,
+  "plans": 1,
+  "decide_ttft_median_s": 1.135,
+  "cost_usd": 0.00263,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T09-nanoskydive-1/nano_runs/20261224-093420-desktop-y7cnuf3p"
+ }
+}

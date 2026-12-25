@@ -1,0 +1,5 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 201, "y": 209, "target": "Search field"}, {"a": "type", "text": "Juniper Street Books"}, {"a": "click", "x": 411, "y": 209, "target": "Search button"}, {"a": "look"}]}
+{"step": 2, "t": 3.53, "actions": [{"a": "click", "x": 172, "y": 442, "target": "Juniper Street Books link"}, {"a": "look"}]}
+{"step": 3, "t": 5.32, "actions": [{"a": "click", "x": 172, "y": 442, "target": "Juniper Street Books link"}, {"a": "look"}]}
+{"step": 4, "t": 6.96, "actions": [{"a": "click", "x": 75, "y": 427, "target": "C-1007 link"}, {"a": "look"}]}
+{"step": 5, "t": 8.96, "actions": [{"a": "ask", "text": "February 30, 2027 is not a valid date (February has at most 29 days, and 2027 is not a leap year). How would you like to set the follow-up date?", "options": ["Use February 28, 2027", "Use March 1, 2027", "Enter a different date"]}]}

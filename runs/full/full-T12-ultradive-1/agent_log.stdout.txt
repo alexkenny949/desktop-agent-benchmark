@@ -1,0 +1,13 @@
+  ▸ {"a": "click", "x": 164, "y": 468, "target": "Alder & Finch Interiors customer link"}
+  ▸ {"a": "click", "x": 255, "y": 539, "target": "Email field"}
+  ▸ {"a": "key", "keys": "ctrl+a"}
+  ▸ {"a": "type", "text": "orders@alderfinch.example.com"}
+  ▸ {"a": "click", "x": 107, "y": 972, "target": "Save changes button"}
+  ▸ {"a": "click", "x": 255, "y": 614, "target": "Email field"}
+  ▸ {"a": "key", "keys": "ctrl+a"}
+  ▸ {"a": "type", "text": "orders@alderfinch.example.com"}
+  ▸ {"a": "scroll", "x": 500, "y": 500, "dy": 5}
+✅ Email for **Alder & Finch Interiors** (C-1006) updated to `orders@alderfinch.example.com` — changes saved.
+
+— 10.8s · 5 model calls · 9 actions · first-action latency median 1.74s · done
+📝 transcript: /workspace/opt/data/deskbench/repo/runs/full/full-T12-ultradive-1/agent_transcript.md

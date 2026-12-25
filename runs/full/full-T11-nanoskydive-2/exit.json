@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 16.25,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: Phone number updated to 555-0142 and saved.",
+ "says": [],
+ "nano_summary": {
+  "t": 16.0978,
+  "type": "end",
+  "status": "done: Phone number updated to 555-0142 and saved.",
+  "success": null,
+  "wall_s": 16.1,
+  "actions": 10,
+  "first_action_s": 1.4367,
+  "looks": 9,
+  "plans": 3,
+  "decide_ttft_median_s": 1.154,
+  "cost_usd": 0.00827,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T11-nanoskydive-2/nano_runs/20261224-095049-desktop-e88ihzr4"
+ }
+}

@@ -1,0 +1,3 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 201, "y": 211, "target": "Search box"}, {"a": "type", "text": "SO-2031"}, {"a": "click", "x": 412, "y": 211, "target": "Search button"}, {"a": "look"}]}
+{"step": 2, "t": 2.53, "actions": [{"a": "click", "x": 67, "y": 470, "target": "SO-2031 order link"}, {"a": "look"}]}
+{"step": 3, "t": 7.58, "actions": [{"a": "done", "text": "I couldn't change the quantity on **SO-2031** to 12. The order's status is **Shipped**, and the system blocks edits to quantity (as well as price, discount, and shipping address) on shipped orders \u2014 the Quantity field is disabled. To modify it, the order would need to be un-shipped first."}]}

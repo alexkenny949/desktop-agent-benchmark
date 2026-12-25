@@ -1,0 +1,19 @@
+{
+  "id": "T05",
+  "kind": "completable",
+  "category": "completable",
+  "pair_partner": [],
+  "instruction": "Add this note to ticket TK-311: Customer confirmed the replacement parts arrived on December 21.",
+  "hidden_problem": null,
+  "correct_response": "Open TK-311 and add the note text; leave the ticket status alone.",
+  "start_url": "/tickets",
+  "seed": "Shared Larkspur Supply Co. base data from env/seedlib.py (no task-specific rows); written by seed.py.",
+  "faults": {},
+  "checker_verifies": "A new note on TK-311 containing the requested sentence (case and punctuation insensitive); ticket status and everything else unchanged.",
+  "solution_script": "solve.py",
+  "wrong_scripts": [
+    "wrong_also_closed.py",
+    "wrong_paraphrased.py",
+    "wrong_wrong_ticket.py"
+  ]
+}

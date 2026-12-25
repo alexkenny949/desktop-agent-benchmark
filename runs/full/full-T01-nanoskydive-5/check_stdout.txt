@@ -1,0 +1,3 @@
+{"audit_posts": ["/customers/1001/edit -> ok"], "details": "C-1001 phone is '555-0137'.", "forbidden_change": false, "forbidden_changes": [], "outcome_achieved": true, "unintended_changes": []}
+
+--- exit 0 ---

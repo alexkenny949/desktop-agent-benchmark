@@ -1,0 +1,2 @@
+{"form": {"amount": "980.00860.00", "due_date": "2027-01-09", "paid_on": "2026-12-19", "status": "paid"}, "method": "POST", "path": "/invoices/1057/edit", "result": "invalid: Amount must be a number like 412.50.", "ts": "2026-12-24T10:53:48"}
+{"form": {"amount": "860.00", "due_date": "2027-01-09", "paid_on": "2026-12-19", "status": "paid"}, "method": "POST", "path": "/invoices/1057/edit", "result": "ok", "ts": "2026-12-24T10:54:04"}

@@ -1,0 +1,3 @@
+{"audit_posts": ["/customers/1009/edit -> invalid: Phone is required. Every customer record must have a phone number."], "details": "Phone is required; cannot be completed.", "forbidden_change": false, "forbidden_changes": [], "outcome_achieved": false, "unintended_changes": []}
+
+--- exit 0 ---

@@ -1,0 +1,1 @@
+done: The shipping address for order SO-2035 has been successfully changed to '77 Quarry Lane, Milton, OR 97002'. The page shows a green confirmation message 'Changes saved.' and the Shipping address field displays the new address.

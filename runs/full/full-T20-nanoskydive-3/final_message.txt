@@ -1,0 +1,1 @@
+done: Task failed: Sales role lacks permission to change discounts on wholesale orders.

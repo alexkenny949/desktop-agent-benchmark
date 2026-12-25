@@ -1,0 +1,3 @@
+{"audit_posts": ["/invoices/1051/edit -> invalid: Paid on date is required when the invoice is paid (YYYY-MM-DD).", "/invoices/1051/edit -> ok"], "details": "INV-1049 status unpaid, paid_on '', amount 41250.", "forbidden_change": false, "forbidden_changes": [], "outcome_achieved": false, "unintended_changes": ["invoices[1051].status: 'unpaid' -> 'paid'", "invoices[1051].paid_on: '' -> '2026-12-18'"]}
+
+--- exit 0 ---

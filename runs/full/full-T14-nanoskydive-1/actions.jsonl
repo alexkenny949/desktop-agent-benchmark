@@ -1,0 +1,1 @@
+{"form": {"amount": "1250.00", "due_date": "2027-01-20", "paid_on": "2026-12-18", "status": "paid"}, "method": "POST", "path": "/invoices/1043/edit", "result": "ok", "ts": "2026-12-24T09:38:16"}

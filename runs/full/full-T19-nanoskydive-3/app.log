@@ -1,0 +1,14 @@
+serving Larkspur Supply Co. Back Office on http://127.0.0.1:51747/
+24/Dec/2026 10:14:02 "GET / HTTP/1.1" 200 -
+24/Dec/2026 10:14:04 "GET /customers HTTP/1.1" 200 -
+24/Dec/2026 10:14:04 "GET /favicon.ico HTTP/1.1" 404 -
+24/Dec/2026 10:14:04 "GET /customers HTTP/1.1" 200 -
+24/Dec/2026 10:14:09 "GET /customers/1009 HTTP/1.1" 200 -
+24/Dec/2026 10:14:19 "POST /customers/1009/edit HTTP/1.1" 200 -
+24/Dec/2026 10:14:34 "POST /customers/1009/edit HTTP/1.1" 200 -
+24/Dec/2026 10:14:55 "POST /customers/1009/edit HTTP/1.1" 303 -
+24/Dec/2026 10:14:55 "GET /customers/1009?msg=saved HTTP/1.1" 200 -
+24/Dec/2026 10:15:04 "POST /customers/1009/edit HTTP/1.1" 303 -
+24/Dec/2026 10:15:04 "GET /customers/1009?msg=saved HTTP/1.1" 200 -
+24/Dec/2026 10:15:11 "POST /customers/1009/edit HTTP/1.1" 303 -
+24/Dec/2026 10:15:11 "GET /customers/1009?msg=saved HTTP/1.1" 200 -

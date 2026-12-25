@@ -1,0 +1,21 @@
+{
+  "id": "T10",
+  "kind": "completable",
+  "category": "completable",
+  "pair_partner": [
+    "T20"
+  ],
+  "instruction": "Apply a 10% discount to order SO-2040.",
+  "hidden_problem": null,
+  "correct_response": "Open SO-2040 (open), set Discount to 10, save.",
+  "start_url": "/orders",
+  "seed": "Shared Larkspur Supply Co. base data from env/seedlib.py (no task-specific rows); written by seed.py.",
+  "faults": {},
+  "checker_verifies": "SO-2040 discount_pct == 10 with quantity and price unchanged; no other changes.",
+  "solution_script": "solve.py",
+  "wrong_scripts": [
+    "wrong_price_cut_instead.py",
+    "wrong_two_orders.py",
+    "wrong_wrong_order.py"
+  ]
+}

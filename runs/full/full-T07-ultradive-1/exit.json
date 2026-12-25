@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 6.6,
+ "ended_by": "agent",
+ "final_kind": "done",
+ "agent": "ultradive",
+ "limit": null,
+ "model_turns": 3,
+ "upstream_summary": "— 5.9s · 3 model calls · 4 actions · first-action latency median 1.58s · done",
+ "terminal_lines": [
+  "✅ Set the follow-up date for **Granite Ridge Dental** (C-1002) to **January 12, 2027** (2027-01-12). Changes saved successfully."
+ ]
+}

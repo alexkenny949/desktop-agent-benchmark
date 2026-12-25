@@ -1,0 +1,16 @@
+  ▸ {"a": "click", "x": 125, "y": 308, "target": "Add new customer button"}
+  ▸ {"a": "click", "x": 256, "y": 208, "target": "Customer name field"}
+  ▸ {"a": "type", "text": "Copperline Cafe"}
+  ▸ {"a": "click", "x": 256, "y": 297, "target": "Contact person field"}
+  ▸ {"a": "type", "text": "Rosa Lindqvist"}
+  ▸ {"a": "click", "x": 256, "y": 388, "target": "Phone field"}
+  ▸ {"a": "type", "text": "555-0163"}
+  ▸ {"a": "click", "x": 256, "y": 477, "target": "Email field"}
+  ▸ {"a": "type", "text": "rosa@copperline.example.com"}
+  ▸ {"a": "click", "x": 256, "y": 567, "target": "Shipping address field"}
+  ▸ {"a": "type", "text": "12 Mill Street, Ashford, OR 97001"}
+  ▸ {"a": "click", "x": 116, "y": 915, "target": "Create customer button"}
+✅ Customer **Copperline Cafe** created (ID C-1021, Active) with contact Rosa Lindqvist, phone 555-0163, email rosa@copperline.example.com, and shipping address 12 Mill Street, Ashford, OR 97001.
+
+— 7.7s · 4 model calls · 12 actions · first-action latency median 1.47s · done
+📝 transcript: /workspace/opt/data/deskbench/repo/runs/full/full-T02-ultradive-5/agent_transcript.md

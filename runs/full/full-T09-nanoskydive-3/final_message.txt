@@ -1,0 +1,1 @@
+done: Ticket TK-318 now shows Status: Closed and 'Changes saved.' confirmation; the task is complete.

@@ -1,0 +1,11 @@
+{"t": 0.0003, "type": "start", "task": "Change the quantity on order SO-2027 to 8.", "env": "desktop", "instruct": "Qwen/Qwen3.8-27B", "decide": "Qwen/Qwen3.8-27B", "options": {"env": "desktop", "instruct": "Qwen/Qwen3.8-27B@none", "decide": "Qwen/Qwen3.8-27B@none", "lead": "decide", "live": true, "app": null, "region": null, "max_side": 1280, "dispatch": "stream", "verify": true, "max_steps": 30, "max_seconds": 600.0, "max_cost": 1.0, "max_looks": 6, "max_cmds": 12, "save_frames": true, "out": "/workspace/opt/data/deskbench/repo/runs/full/full-T03-nanoskydive-4/nano_runs", "seed": 0, "set": [], "quiet": false}}
+{"t": 0.0588, "type": "frame", "i": 1, "size": [1280, 800], "bytes": 129359, "ms": 55.8, "state": null}
+{"t": 1.5774, "type": "line", "role": "decide", "raw": "type \"SO-2027\"", "ok": true}
+{"t": 1.6285, "type": "act", "role": "decide", "cmd": "type \"SO-2027\"", "feedback": "ok", "t_start": 1.5774}
+{"t": 1.6288, "type": "line", "role": "decide", "raw": "press enter", "ok": true}
+{"t": 1.6459, "type": "act", "role": "decide", "cmd": "press enter", "feedback": "ok", "t_start": 1.6288}
+{"t": 1.6461, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 0.0588, "t_first": 1.5586, "t_end": 1.6461, "tokens_in": 1395, "tokens_out": 14, "cost": 0.00066975}
+{"t": 1.7102, "type": "frame", "i": 2, "size": [1280, 800], "bytes": 129359, "ms": 64.1, "state": null}
+{"t": 3.194, "type": "line", "role": "decide", "raw": "scroll 500 500 -500000", "ok": true}
+{"t": 659.8769, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 1.7103, "t_first": 3.0907, "t_end": 3.1936, "tokens_in": 1421, "tokens_out": 17, "cost": 0.00069045}
+{"t": 659.8771, "type": "end", "status": "stopped: interrupted", "success": null, "wall_s": 659.88, "actions": 2, "first_action_s": 1.5774, "looks": 2, "plans": 0, "decide_ttft_median_s": 1.5, "cost_usd": 0.00136, "unpriced_calls": 0, "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T03-nanoskydive-4/nano_runs/20261224-101717-desktop-q_061yt4"}

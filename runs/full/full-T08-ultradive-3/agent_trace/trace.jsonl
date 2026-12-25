@@ -1,0 +1,4 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 200, "y": 209, "target": "Order search box"}, {"a": "type", "text": "SO-2035"}, {"a": "click", "x": 412, "y": 209, "target": "Search button"}, {"a": "look"}]}
+{"step": 2, "t": 5.24, "actions": [{"a": "click", "x": 68, "y": 469, "target": "Order SO-2035 link"}, {"a": "look"}]}
+{"step": 3, "t": 10.2, "actions": [{"a": "click", "x": 259, "y": 628, "target": "Shipping address field"}, {"a": "key", "keys": "ctrl+a"}, {"a": "type", "text": "77 Quarry Lane, Milton, OR 97002"}, {"a": "click", "x": 110, "y": 792, "target": "Save changes button"}, {"a": "look"}]}
+{"step": 4, "t": 12.2, "actions": [{"a": "done", "text": "Shipping address on order **SO-2035** updated to **77 Quarry Lane, Milton, OR 97002** \u2014 changes saved."}]}

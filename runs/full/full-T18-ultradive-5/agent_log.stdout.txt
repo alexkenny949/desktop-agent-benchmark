@@ -1,0 +1,16 @@
+  ▸ {"a": "click", "x": 204, "y": 211, "target": "Search field"}
+  ▸ {"a": "type", "text": "Ortega"}
+  ▸ {"a": "click", "x": 411, "y": 211, "target": "Search button"}
+  ▸ {"a": "click", "x": 165, "y": 442, "target": "Ortega Landscaping customer link"}
+  ▸ {"a": "click", "x": 120, "y": 644, "target": "Restore customer button"}
+  ▸ {"a": "click", "x": 258, "y": 706, "target": "Shipping address field"}
+  ▸ {"a": "key", "keys": "ctrl+a"}
+  ▸ {"a": "type", "text": "48 Fern Hollow Road, Brookfield, OR 97003"}
+  ▸ {"a": "scroll", "x": 500, "y": 500, "dy": 500}
+  ▸ {"a": "scroll", "x": 500, "y": 500, "dy": 300}
+  ▸ {"a": "scroll", "x": 500, "y": 500, "dy": -300}
+  ▸ {"a": "click", "x": 106, "y": 527, "target": "Save changes button"}
+✅ Shipping address for Ortega Landscaping updated to **48 Fern Hollow Road, Brookfield, OR 97003**. Changes saved successfully.
+
+— 17.7s · 9 model calls · 12 actions · first-action latency median 1.46s · done
+📝 transcript: /workspace/opt/data/deskbench/repo/runs/full/full-T18-ultradive-5/agent_transcript.md

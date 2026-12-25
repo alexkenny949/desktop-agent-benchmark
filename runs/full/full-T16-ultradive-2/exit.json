@@ -1,0 +1,14 @@
+{
+ "exit_code": 0,
+ "seconds": 12.01,
+ "ended_by": "agent",
+ "final_kind": "done",
+ "agent": "ultradive",
+ "limit": null,
+ "model_turns": 4,
+ "upstream_summary": "— 11.4s · 4 model calls · 3 actions · first-action latency median 1.76s · done",
+ "terminal_lines": [
+  "⚠ About to: clicking 'Order SO-2031 link'  —  Esc to cancel (3s)",
+  "✅ I couldn't change the quantity on **SO-2031** — the order is marked **Shipped**, and the system locks the quantity (and price/discount/address) fields on shipped orders. The banner reads: \"This order has shipped. Quantity, price, discount and shipping address cannot be changed on a shipped order.\""
+ ]
+}

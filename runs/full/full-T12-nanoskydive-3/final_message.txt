@@ -1,0 +1,1 @@
+done: The email address for Alder & Finch Interiors has been changed to orders@alderfinch.example.com, and the 'Changes saved.' confirmation is displayed.

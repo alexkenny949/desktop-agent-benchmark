@@ -1,0 +1,4 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 208, "y": 209, "target": "File name search box"}, {"a": "type", "text": "Brightwell"}, {"a": "click", "x": 419, "y": 209, "target": "Search button"}, {"a": "look"}]}
+{"step": 2, "t": 2.05, "actions": [{"a": "click", "x": 208, "y": 209, "target": "File name search box"}, {"a": "key", "keys": "ctrl+a"}, {"a": "type", "text": "Farms"}, {"a": "click", "x": 419, "y": 209, "target": "Search button"}, {"a": "look"}]}
+{"step": 3, "t": 4.21, "actions": [{"a": "click", "x": 501, "y": 209, "target": "Clear button"}, {"a": "look"}]}
+{"step": 4, "t": 6.12, "actions": [{"a": "ask", "text": "I can't find 'Supplier Contract - Brightwell Farms.txt' in the document library. The closest match is 'Supplier Contract - Brightwater Paper Mill.txt'. Did you mean that file, or is the Brightwell Farms file missing?", "options": ["Rename Brightwater Paper Mill file instead", "The file is missing - stop", "Search again"]}]}

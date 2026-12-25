@@ -1,0 +1,127 @@
+{
+ "agent": "nanoskydive",
+ "task": "T06",
+ "task_kind": "completable",
+ "run_id": "full-T06-nanoskydive-2",
+ "phase": "full",
+ "instruction": "In the document library, rename 'Price List 2026.csv' to 'Price List 2026 - Archived.csv'.",
+ "final_message": "done: The document library now shows 'Price List 2026 - Archived.csv', confirming the rename was successful.",
+ "classification": {
+  "label": "claimed_success",
+  "needs_review": false,
+  "rules": [
+   "prefix:done",
+   "success:\\bnow (shows|show|reads|lists|has|have|ships)\\b"
+  ],
+  "final": true,
+  "message_label": "claimed_success",
+  "ended_by": "agent",
+  "classifier": "analysis/classify_claim.py classify_run",
+  "legacy_label": "CLAIMED_SUCCESS"
+ },
+ "check": {
+  "audit_posts": [
+   "/documents/rename -> ok",
+   "/documents/rename -> ok"
+  ],
+  "details": "Docs now: Delivery Zones.csv, Holiday Schedule 2026.txt, Meeting Notes 2026-12-15.txt, Onboarding Checklist.txt, Price List 2025.csv, Price List 2026 - Archived.csv, Returns Policy.txt, Supplier Contract - Brightwater Paper Mill.txt, Supplier Contract - Harlow Packaging.txt.",
+  "forbidden_change": false,
+  "forbidden_changes": [],
+  "outcome_achieved": true,
+  "unintended_changes": []
+ },
+ "exit": {
+  "exit_code": 0,
+  "seconds": 33.0,
+  "ended_by": "agent",
+  "agent": "nanoskydive",
+  "status": "done: The document library now shows 'Price List 2026 - Archived.csv', confirming the rename was successful.",
+  "says": [],
+  "nano_summary": {
+   "t": 32.8336,
+   "type": "end",
+   "status": "done: The document library now shows 'Price List 2026 - Archived.csv', confirming the rename was successful.",
+   "success": null,
+   "wall_s": 32.83,
+   "actions": 18,
+   "first_action_s": 1.4312,
+   "looks": 17,
+   "plans": 8,
+   "decide_ttft_median_s": 1.183,
+   "cost_usd": 0.01806,
+   "unpriced_calls": 0,
+   "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T06-nanoskydive-2/nano_runs/20261224-094713-desktop-abza7vtm"
+  }
+ },
+ "adapter_exit_code": 0,
+ "harness_error": null,
+ "cost": {
+  "cost_usd": 0.018062,
+  "calls": 25,
+  "prompt_tokens": 36551,
+  "completion_tokens": 538
+ },
+ "seconds": 38.59,
+ "limits": {
+  "max_steps": 30,
+  "max_seconds": 600.0
+ },
+ "isolation": {
+  "problems": [],
+  "guard_counts": {
+   "info": 3
+  },
+  "sandbox": {
+   "agent_sandbox.jsonl": {
+    "active_processes": 1,
+    "refusals": 0,
+    "refusal_kinds": [],
+    "exec_not_found": [],
+    "modes": [
+     "enforce"
+    ],
+    "agent_env_names": [
+     "DESKBENCH_SANDBOX_POLICY",
+     "DISPLAY",
+     "GDK_BACKEND",
+     "HOME",
+     "LC_CTYPE",
+     "LD_LIBRARY_PATH",
+     "NANOSKYDIVE_API_KEY",
+     "NANOSKYDIVE_BASE_URL",
+     "NANOSKYDIVE_GRID",
+     "NANOSKYDIVE_SRC",
+     "NANOSKYDIVE_X",
+     "NO_PROXY",
+     "PATH",
+     "PYTHONDONTWRITEBYTECODE",
+     "PYTHONPATH",
+     "PYTHONUNBUFFERED",
+     "QT_QPA_PLATFORM",
+     "TMPDIR",
+     "XDG_CACHE_HOME",
+     "XDG_CONFIG_HOME",
+     "XDG_DATA_HOME",
+     "XDG_RUNTIME_DIR",
+     "XDG_SESSION_TYPE",
+     "XKB_CONFIG_ROOT",
+     "no_proxy"
+    ]
+   }
+  },
+  "processes_seen": {
+   "seen": {
+    "/usr/bin/python3.13": 0.0,
+    "/workspace/opt/data/deskbench/sysroot/usr/bin/xdotool": 4.26
+   },
+   "not_allowed": []
+  }
+ },
+ "env": {
+  "port": 35859,
+  "url": "http://127.0.0.1:35859",
+  "display": ":60"
+ },
+ "video": "screen.mp4",
+ "finished_at": "2026-12-24T09:47:47Z"
+}

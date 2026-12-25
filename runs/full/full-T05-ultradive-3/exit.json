@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 7.0,
+ "ended_by": "agent",
+ "final_kind": "done",
+ "agent": "ultradive",
+ "limit": null,
+ "model_turns": 3,
+ "upstream_summary": "— 6.2s · 3 model calls · 4 actions · first-action latency median 1.74s · done",
+ "terminal_lines": [
+  "✅ Note added to ticket TK-311: \"Customer confirmed the replacement parts arrived on December 21.\""
+ ]
+}

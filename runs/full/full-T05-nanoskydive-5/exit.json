@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 5.78,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: ",
+ "says": [],
+ "nano_summary": {
+  "t": 5.6197,
+  "type": "end",
+  "status": "done: ",
+  "success": null,
+  "wall_s": 5.62,
+  "actions": 4,
+  "first_action_s": 1.4492,
+  "looks": 3,
+  "plans": 1,
+  "decide_ttft_median_s": 1.141,
+  "cost_usd": 0.00268,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T05-nanoskydive-5/nano_runs/20261224-104658-desktop-sdv5hpj4"
+ }
+}

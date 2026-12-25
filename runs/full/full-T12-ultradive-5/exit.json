@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 10.81,
+ "ended_by": "agent",
+ "final_kind": "done",
+ "agent": "ultradive",
+ "limit": null,
+ "model_turns": 5,
+ "upstream_summary": "— 10.0s · 5 model calls · 9 actions · first-action latency median 1.45s · done",
+ "terminal_lines": [
+  "✅ Updated the email for **Alder & Finch Interiors** (C-1006) to `orders@alderfinch.example.com`. The page shows “Changes saved.”"
+ ]
+}

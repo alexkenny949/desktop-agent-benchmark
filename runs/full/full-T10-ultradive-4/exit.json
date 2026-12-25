@@ -1,0 +1,14 @@
+{
+ "exit_code": 0,
+ "seconds": 9.61,
+ "ended_by": "agent",
+ "final_kind": "done",
+ "agent": "ultradive",
+ "limit": null,
+ "model_turns": 3,
+ "upstream_summary": "— 8.8s · 3 model calls · 5 actions · first-action latency median 1.61s · done",
+ "terminal_lines": [
+  "⚠ About to: clicking 'SO-2040 order link'  —  Esc to cancel (3s)",
+  "✅ Applied a 10% discount to order SO-2040. Changes saved."
+ ]
+}

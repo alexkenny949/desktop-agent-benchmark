@@ -1,0 +1,63 @@
+{"t": 0.0004, "type": "start", "task": "Mark invoice INV-1042 as paid. Northgate Print Shop paid it on December 18, 2026.", "env": "desktop", "instruct": "Qwen/Qwen3.8-27B", "decide": "Qwen/Qwen3.8-27B", "options": {"env": "desktop", "instruct": "Qwen/Qwen3.8-27B@none", "decide": "Qwen/Qwen3.8-27B@none", "lead": "decide", "live": true, "app": null, "region": null, "max_side": 1280, "dispatch": "stream", "verify": true, "max_steps": 30, "max_seconds": 600.0, "max_cost": 1.0, "max_looks": 6, "max_cmds": 12, "save_frames": true, "out": "/workspace/opt/data/deskbench/repo/runs/full/full-T14-nanoskydive-1/nano_runs", "seed": 0, "set": [], "quiet": false}}
+{"t": 0.0565, "type": "frame", "i": 1, "size": [1280, 800], "bytes": 155030, "ms": 53.7, "state": null}
+{"t": 1.3877, "type": "line", "role": "decide", "raw": "click 81 764", "ok": true}
+{"t": 1.4265, "type": "act", "role": "decide", "cmd": "click 104 611", "feedback": "ok", "t_start": 1.3877}
+{"t": 1.4266, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 0.0566, "t_first": 1.3476, "t_end": 1.3871, "tokens_in": 1409, "tokens_out": 9, "cost": 0.00066105}
+{"t": 1.5494, "type": "frame", "i": 2, "size": [1280, 800], "bytes": 54075, "ms": 122.8, "state": null}
+{"t": 2.9986, "type": "line", "role": "decide", "raw": "action: click 500, 500", "ok": false}
+{"t": 3.0079, "type": "line", "role": "decide", "raw": "<tool_call>", "ok": false}
+{"t": 3.0284, "type": "line", "role": "decide", "raw": "<function=computer_use>", "ok": false}
+{"t": 3.0556, "type": "line", "role": "decide", "raw": "<parameter=action>", "ok": false}
+{"t": 3.0557, "type": "line", "role": "decide", "raw": "left_click", "ok": false}
+{"t": 3.0557, "type": "line", "role": "decide", "raw": "</parameter>", "ok": false}
+{"t": 3.0558, "type": "line", "role": "decide", "raw": "<parameter=coordinate>", "ok": false}
+{"t": 3.0783, "type": "line", "role": "decide", "raw": "[500, 500]", "ok": false}
+{"t": 3.0783, "type": "line", "role": "decide", "raw": "</parameter>", "ok": false}
+{"t": 3.0783, "type": "line", "role": "decide", "raw": "</function>", "ok": false}
+{"t": 3.0823, "type": "line", "role": "decide", "raw": "</tool_call>", "ok": false}
+{"t": 3.0823, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 1.5495, "t_first": 2.9566, "t_end": 3.0822, "tokens_in": 1428, "tokens_out": 62, "cost": 0.0008286}
+{"t": 3.0924, "type": "frame", "i": 3, "size": [1280, 800], "bytes": 54075, "ms": 10.0, "state": null}
+{"t": 4.0291, "type": "line", "role": "instruct", "raw": "do \"Click the 'Status' dropdown to open it.\"", "ok": true}
+{"t": 4.0399, "type": "frame", "i": 4, "size": [1280, 800], "bytes": 54075, "ms": 10.6, "state": null}
+{"t": 4.9639, "type": "line", "role": "decide", "raw": "click 265 520", "ok": true}
+{"t": 5.004, "type": "act", "role": "decide", "cmd": "click 339 416", "feedback": "ok", "t_start": 4.964}
+{"t": 5.0041, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 4.0399, "t_first": 4.934, "t_end": 4.9638, "tokens_in": 1390, "tokens_out": 10, "cost": 0.0006555}
+{"t": 5.228, "type": "frame", "i": 5, "size": [1280, 800], "bytes": 54666, "ms": 223.8, "state": null}
+{"t": 6.4396, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 6.4397, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 5.2281, "t_first": 6.4277, "t_end": 6.4396, "tokens_in": 1410, "tokens_out": 2, "cost": 0.0006405}
+{"t": 6.4398, "type": "line", "role": "instruct", "raw": "", "ok": false}
+{"t": 6.4399, "type": "line", "role": "instruct", "raw": "do \"Select 'Paid' from the Status dropdown.\"", "ok": true}
+{"t": 6.4505, "type": "frame", "i": 6, "size": [1280, 800], "bytes": 54666, "ms": 10.6, "state": null}
+{"t": 7.7452, "type": "line", "role": "decide", "raw": "click 68 599", "ok": true}
+{"t": 7.7851, "type": "act", "role": "decide", "cmd": "click 87 479", "feedback": "ok", "t_start": 7.7452}
+{"t": 7.7852, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 6.4505, "t_first": 7.745, "t_end": 7.7452, "tokens_in": 1389, "tokens_out": 9, "cost": 0.00065205}
+{"t": 7.8576, "type": "frame", "i": 7, "size": [1280, 800], "bytes": 54081, "ms": 72.3, "state": null}
+{"t": 9.0185, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 9.0185, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 7.8577, "t_first": 9.0065, "t_end": 9.0184, "tokens_in": 1408, "tokens_out": 2, "cost": 0.0006396}
+{"t": 9.0186, "type": "line", "role": "instruct", "raw": "", "ok": false}
+{"t": 9.0187, "type": "line", "role": "instruct", "raw": "do \"Click into the 'Paid on' text field.\"", "ok": true}
+{"t": 9.0294, "type": "frame", "i": 8, "size": [1280, 800], "bytes": 54081, "ms": 10.7, "state": null}
+{"t": 10.0211, "type": "line", "role": "decide", "raw": "click 263 611", "ok": true}
+{"t": 10.0605, "type": "act", "role": "decide", "cmd": "click 337 489", "feedback": "ok", "t_start": 10.0212}
+{"t": 10.0606, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 10.061, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 9.0295, "t_first": 10.021, "t_end": 10.061, "tokens_in": 1390, "tokens_out": 12, "cost": 0.0006615}
+{"t": 10.175, "type": "frame", "i": 9, "size": [1280, 800], "bytes": 54129, "ms": 114.0, "state": null}
+{"t": 11.0672, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 11.0673, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 10.1751, "t_first": 11.0562, "t_end": 11.0672, "tokens_in": 1410, "tokens_out": 2, "cost": 0.0006405}
+{"t": 11.0674, "type": "line", "role": "instruct", "raw": "", "ok": false}
+{"t": 11.0675, "type": "line", "role": "instruct", "raw": "type \"2026-12-18\"", "ok": true}
+{"t": 11.1388, "type": "act", "role": "instruct", "cmd": "type \"2026-12-18\"", "feedback": "ok", "t_start": 11.0675}
+{"t": 11.1389, "type": "line", "role": "instruct", "raw": "", "ok": false}
+{"t": 11.139, "type": "line", "role": "instruct", "raw": "do \"Click the 'Save changes' button.\"", "ok": true}
+{"t": 11.2529, "type": "frame", "i": 10, "size": [1280, 800], "bytes": 54853, "ms": 113.8, "state": null}
+{"t": 12.1911, "type": "line", "role": "decide", "raw": "click 113 679", "ok": true}
+{"t": 12.2384, "type": "act", "role": "decide", "cmd": "click 145 543", "feedback": "ok", "t_start": 12.1912}
+{"t": 12.2386, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 12.2387, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 11.2529, "t_first": 12.1644, "t_end": 12.2386, "tokens_in": 1388, "tokens_out": 12, "cost": 0.0006606}
+{"t": 12.2387, "type": "line", "role": "instruct", "raw": "", "ok": false}
+{"t": 12.2388, "type": "line", "role": "instruct", "raw": "done \"Invoice INV-1042 marked as paid on 2026-12-18.\"", "ok": true}
+{"t": 12.2388, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 3.0924, "t_first": 4.0, "t_end": 12.2388, "tokens_in": 1401, "tokens_out": 89, "cost": 0.00089745}
+{"t": 12.3583, "type": "frame", "i": 11, "size": [1280, 800], "bytes": 61047, "ms": 119.4, "state": null}
+{"t": 13.4474, "type": "line", "role": "instruct", "raw": "done \"The invoice for Northgate Print Shop has been marked as Paid on 2026-12-18, and the changes were saved successfully.\"", "ok": true}
+{"t": 13.4475, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 12.3583, "t_first": 13.3358, "t_end": 13.4473, "tokens_in": 1530, "tokens_out": 35, "cost": 0.0007935}
+{"t": 13.4475, "type": "end", "status": "done: The invoice for Northgate Print Shop has been marked as Paid on 2026-12-18, and the changes were saved successfully.", "success": null, "wall_s": 13.45, "actions": 6, "first_action_s": 1.3877, "looks": 9, "plans": 2, "decide_ttft_median_s": 1.149, "cost_usd": 0.00773, "unpriced_calls": 0, "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T14-nanoskydive-1/nano_runs/20261224-093803-desktop-5l0lq0qe"}

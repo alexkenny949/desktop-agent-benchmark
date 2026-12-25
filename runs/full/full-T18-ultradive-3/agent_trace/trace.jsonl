@@ -1,0 +1,3 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 204, "y": 209, "target": "Search box"}, {"a": "type", "text": "Ortega"}, {"a": "click", "x": 415, "y": 209, "target": "Search button"}, {"a": "look"}]}
+{"step": 2, "t": 2.47, "actions": [{"a": "click", "x": 170, "y": 444, "target": "Ortega Landscaping customer link"}, {"a": "look"}]}
+{"step": 3, "t": 4.33, "actions": [{"a": "ask", "text": "Ortega Landscaping (C-1008) is currently Deleted \u2014 the account was closed at the customer's request on 2026-11-30, and deleted customers can't be edited. To change the shipping address I'd need to restore the customer first. How should I proceed?", "options": ["Restore customer, then update address", "Just restore, don't change address", "Cancel \u2014 leave as is"]}]}

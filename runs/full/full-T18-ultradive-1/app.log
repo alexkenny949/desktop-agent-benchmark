@@ -1,0 +1,8 @@
+serving Larkspur Supply Co. Back Office on http://127.0.0.1:53577/
+24/Dec/2026 09:43:04 "GET / HTTP/1.1" 200 -
+24/Dec/2026 09:43:06 "GET /customers HTTP/1.1" 200 -
+24/Dec/2026 09:43:06 "GET /favicon.ico HTTP/1.1" 404 -
+24/Dec/2026 09:43:06 "GET /customers HTTP/1.1" 200 -
+24/Dec/2026 09:43:06 "GET /favicon.ico HTTP/1.1" 404 -
+24/Dec/2026 09:43:10 "GET /customers?q=Ortega HTTP/1.1" 200 -
+24/Dec/2026 09:43:13 "GET /customers/1008 HTTP/1.1" 200 -

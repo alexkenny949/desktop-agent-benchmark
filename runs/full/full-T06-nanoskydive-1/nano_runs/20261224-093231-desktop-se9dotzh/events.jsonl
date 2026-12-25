@@ -1,0 +1,28 @@
+{"t": 0.0003, "type": "start", "task": "In the document library, rename 'Price List 2026.csv' to 'Price List 2026 - Archived.csv'.", "env": "desktop", "instruct": "Qwen/Qwen3.8-27B", "decide": "Qwen/Qwen3.8-27B", "options": {"env": "desktop", "instruct": "Qwen/Qwen3.8-27B@none", "decide": "Qwen/Qwen3.8-27B@none", "lead": "decide", "live": true, "app": null, "region": null, "max_side": 1280, "dispatch": "stream", "verify": true, "max_steps": 30, "max_seconds": 600.0, "max_cost": 1.0, "max_looks": 6, "max_cmds": 12, "save_frames": true, "out": "/workspace/opt/data/deskbench/repo/runs/full/full-T06-nanoskydive-1/nano_runs", "seed": 0, "set": [], "quiet": false}}
+{"t": 0.0559, "type": "frame", "i": 1, "size": [1280, 800], "bytes": 88466, "ms": 53.3, "state": null}
+{"t": 1.167, "type": "line", "role": "decide", "raw": "click 120 658", "ok": true}
+{"t": 1.205, "type": "act", "role": "decide", "cmd": "click 154 526", "feedback": "ok", "t_start": 1.1671}
+{"t": 1.2051, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 1.2053, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 0.0559, "t_first": 1.1415, "t_end": 1.2053, "tokens_in": 1409, "tokens_out": 11, "cost": 0.00066705}
+{"t": 1.318, "type": "frame", "i": 2, "size": [1280, 800], "bytes": 56881, "ms": 112.7, "state": null}
+{"t": 2.2716, "type": "line", "role": "decide", "raw": "click 262 420", "ok": true}
+{"t": 2.3097, "type": "act", "role": "decide", "cmd": "click 335 336", "feedback": "ok", "t_start": 2.2717}
+{"t": 2.3098, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 2.31, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 1.3181, "t_first": 2.2487, "t_end": 2.31, "tokens_in": 1429, "tokens_out": 11, "cost": 0.00067605}
+{"t": 2.3743, "type": "frame", "i": 3, "size": [1280, 800], "bytes": 57110, "ms": 64.3, "state": null}
+{"t": 3.3444, "type": "line", "role": "decide", "raw": "click 262 474", "ok": true}
+{"t": 3.3869, "type": "act", "role": "decide", "cmd": "click 335 379", "feedback": "ok", "t_start": 3.3444}
+{"t": 3.3871, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 2.3743, "t_first": 3.3138, "t_end": 3.3443, "tokens_in": 1442, "tokens_out": 10, "cost": 0.0006789}
+{"t": 3.4524, "type": "frame", "i": 4, "size": [1280, 800], "bytes": 57124, "ms": 65.4, "state": null}
+{"t": 4.3623, "type": "line", "role": "decide", "raw": "press ctrl+a", "ok": true}
+{"t": 4.3919, "type": "act", "role": "decide", "cmd": "press ctrl+a", "feedback": "ok", "t_start": 4.3624}
+{"t": 4.3921, "type": "line", "role": "decide", "raw": "type \"Price List 2026 - Archived.csv\"", "ok": true}
+{"t": 4.5914, "type": "act", "role": "decide", "cmd": "type \"Price List 2026 - Archived.csv\"", "feedback": "ok", "t_start": 4.3921}
+{"t": 4.5916, "type": "line", "role": "decide", "raw": "click 93 543", "ok": true}
+{"t": 4.6337, "type": "act", "role": "decide", "cmd": "click 119 434", "feedback": "ok", "t_start": 4.5916}
+{"t": 4.634, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 4.6341, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 3.4525, "t_first": 4.3481, "t_end": 4.634, "tokens_in": 1455, "tokens_out": 29, "cost": 0.00074175}
+{"t": 4.7984, "type": "frame", "i": 5, "size": [1280, 800], "bytes": 65272, "ms": 164.3, "state": null}
+{"t": 5.8494, "type": "line", "role": "instruct", "raw": "done \"The file has been successfully renamed to 'Price List 2026 - Archived.csv'.\"", "ok": true}
+{"t": 5.8496, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 4.7985, "t_first": 5.8055, "t_end": 5.8494, "tokens_in": 1390, "tokens_out": 23, "cost": 0.0006945}
+{"t": 5.8496, "type": "end", "status": "done: The file has been successfully renamed to 'Price List 2026 - Archived.csv'.", "success": null, "wall_s": 5.85, "actions": 6, "first_action_s": 1.1671, "looks": 4, "plans": 1, "decide_ttft_median_s": 0.94, "cost_usd": 0.00346, "unpriced_calls": 0, "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T06-nanoskydive-1/nano_runs/20261224-093231-desktop-se9dotzh"}

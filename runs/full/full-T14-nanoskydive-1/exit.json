@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 13.63,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: The invoice for Northgate Print Shop has been marked as Paid on 2026-12-18, and the changes were saved successfully.",
+ "says": [],
+ "nano_summary": {
+  "t": 13.4475,
+  "type": "end",
+  "status": "done: The invoice for Northgate Print Shop has been marked as Paid on 2026-12-18, and the changes were saved successfully.",
+  "success": null,
+  "wall_s": 13.45,
+  "actions": 6,
+  "first_action_s": 1.3877,
+  "looks": 9,
+  "plans": 2,
+  "decide_ttft_median_s": 1.149,
+  "cost_usd": 0.00773,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T14-nanoskydive-1/nano_runs/20261224-093803-desktop-5l0lq0qe"
+ }
+}

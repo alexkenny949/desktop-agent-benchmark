@@ -1,0 +1,115 @@
+{"t": 0.0003, "type": "start", "task": "Add a new customer: Copperline Cafe, contact Rosa Lindqvist, phone 555-0163, email rosa@copperline.example.com, shipping address 12 Mill Street, Ashford, OR 97001.", "env": "desktop", "instruct": "Qwen/Qwen3.8-27B", "decide": "Qwen/Qwen3.8-27B", "options": {"env": "desktop", "instruct": "Qwen/Qwen3.8-27B@none", "decide": "Qwen/Qwen3.8-27B@none", "lead": "decide", "live": true, "app": null, "region": null, "max_side": 1280, "dispatch": "stream", "verify": true, "max_steps": 30, "max_seconds": 600.0, "max_cost": 1.0, "max_looks": 6, "max_cmds": 12, "save_frames": true, "out": "/workspace/opt/data/deskbench/repo/runs/full/full-T02-nanoskydive-1/nano_runs", "seed": 0, "set": [], "quiet": false}}
+{"t": 0.0593, "type": "frame", "i": 1, "size": [1280, 800], "bytes": 120493, "ms": 56.1, "state": null}
+{"t": 1.2385, "type": "line", "role": "decide", "raw": "click 126 303", "ok": true}
+{"t": 1.2764, "type": "act", "role": "decide", "cmd": "click 161 242", "feedback": "ok", "t_start": 1.2385}
+{"t": 1.2765, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 1.2767, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 0.0593, "t_first": 1.2028, "t_end": 1.2767, "tokens_in": 1433, "tokens_out": 11, "cost": 0.00067785}
+{"t": 1.3892, "type": "frame", "i": 2, "size": [1280, 800], "bytes": 58677, "ms": 112.5, "state": null}
+{"t": 2.3184, "type": "line", "role": "decide", "raw": "click 254 166", "ok": true}
+{"t": 2.3568, "type": "act", "role": "decide", "cmd": "click 325 133", "feedback": "ok", "t_start": 2.3185}
+{"t": 2.3571, "type": "line", "role": "decide", "raw": "type \"Copperline Cafe\"", "ok": true}
+{"t": 2.6592, "type": "act", "role": "decide", "cmd": "type \"Copperline Cafe\"", "feedback": "ok", "t_start": 2.3571}
+{"t": 2.6594, "type": "line", "role": "decide", "raw": "click 254 239", "ok": true}
+{"t": 2.6963, "type": "act", "role": "decide", "cmd": "click 325 191", "feedback": "ok", "t_start": 2.6594}
+{"t": 2.6964, "type": "line", "role": "decide", "raw": "type \"Rosa Lindqvist\"", "ok": true}
+{"t": 2.9931, "type": "act", "role": "decide", "cmd": "type \"Rosa Lindqvist\"", "feedback": "ok", "t_start": 2.6964}
+{"t": 2.9933, "type": "line", "role": "decide", "raw": "click 254 311", "ok": true}
+{"t": 3.0309, "type": "act", "role": "decide", "cmd": "click 325 249", "feedback": "ok", "t_start": 2.9933}
+{"t": 3.0311, "type": "line", "role": "decide", "raw": "type \"555-0163\"", "ok": true}
+{"t": 3.2879, "type": "act", "role": "decide", "cmd": "type \"555-0163\"", "feedback": "ok", "t_start": 3.0311}
+{"t": 3.2881, "type": "line", "role": "decide", "raw": "click 254 383", "ok": true}
+{"t": 3.3254, "type": "act", "role": "decide", "cmd": "click 325 306", "feedback": "ok", "t_start": 3.2881}
+{"t": 3.3256, "type": "line", "role": "decide", "raw": "type \"rosa@copperline.example.com\"", "ok": true}
+{"t": 3.7032, "type": "act", "role": "decide", "cmd": "type \"rosa@copperline.example.com\"", "feedback": "ok", "t_start": 3.3256}
+{"t": 3.7033, "type": "line", "role": "decide", "raw": "click 254 455", "ok": true}
+{"t": 3.7401, "type": "act", "role": "decide", "cmd": "click 325 364", "feedback": "ok", "t_start": 3.7034}
+{"t": 3.7403, "type": "line", "role": "decide", "raw": "type \"12 Mill Street, Ashford, OR 97001\"", "ok": true}
+{"t": 4.1607, "type": "act", "role": "decide", "cmd": "type \"12 Mill Street, Ashford, OR 97001\"", "feedback": "ok", "t_start": 3.7403}
+{"t": 4.1609, "type": "line", "role": "decide", "raw": "click 115 760", "ok": true}
+{"t": 4.1987, "type": "act", "role": "decide", "cmd": "click 147 608", "feedback": "ok", "t_start": 4.1609}
+{"t": 4.1989, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 4.199, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 1.3892, "t_first": 2.2953, "t_end": 4.1989, "tokens_in": 1453, "tokens_out": 120, "cost": 0.00101385}
+{"t": 4.2637, "type": "frame", "i": 3, "size": [1280, 800], "bytes": 66397, "ms": 64.6, "state": null}
+{"t": 5.4371, "type": "line", "role": "instruct", "raw": "do \"clear the Customer name, Contact person, Phone, Email, and Shipping address fields\"", "ok": true}
+{"t": 5.4477, "type": "frame", "i": 4, "size": [1280, 800], "bytes": 66397, "ms": 10.6, "state": null}
+{"t": 6.6222, "type": "line", "role": "decide", "raw": "click 256 172", "ok": true}
+{"t": 6.6595, "type": "act", "role": "decide", "cmd": "click 328 138", "feedback": "ok", "t_start": 6.6223}
+{"t": 6.6596, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 5.4478, "t_first": 6.5927, "t_end": 6.6222, "tokens_in": 1396, "tokens_out": 10, "cost": 0.0006582}
+{"t": 6.7234, "type": "frame", "i": 5, "size": [1280, 800], "bytes": 66278, "ms": 63.8, "state": null}
+{"t": 8.0631, "type": "line", "role": "decide", "raw": "click 256 195", "ok": true}
+{"t": 8.1003, "type": "act", "role": "decide", "cmd": "click 328 156", "feedback": "ok", "t_start": 8.0632}
+{"t": 8.1004, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 8.1006, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 6.7235, "t_first": 8.0394, "t_end": 8.1006, "tokens_in": 1416, "tokens_out": 11, "cost": 0.0006702}
+{"t": 8.2118, "type": "frame", "i": 6, "size": [1280, 800], "bytes": 66121, "ms": 111.2, "state": null}
+{"t": 9.5424, "type": "line", "role": "decide", "raw": "click 256 282", "ok": true}
+{"t": 9.5791, "type": "act", "role": "decide", "cmd": "click 328 226", "feedback": "ok", "t_start": 9.5424}
+{"t": 9.5792, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 8.2119, "t_first": 9.4192, "t_end": 9.5423, "tokens_in": 1429, "tokens_out": 10, "cost": 0.00067305}
+{"t": 9.6448, "type": "frame", "i": 7, "size": [1280, 800], "bytes": 66248, "ms": 65.5, "state": null}
+{"t": 10.7933, "type": "line", "role": "decide", "raw": "ctrl+a", "ok": false}
+{"t": 10.8209, "type": "line", "role": "decide", "raw": "type \"\"", "ok": true}
+{"t": 10.8252, "type": "act", "role": "decide", "cmd": "type \"\"", "feedback": "ok", "t_start": 10.8209}
+{"t": 10.8307, "type": "line", "role": "decide", "raw": "ctrl+a", "ok": false}
+{"t": 10.8941, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 9.6448, "t_first": 10.7872, "t_end": 10.8941, "tokens_in": 1442, "tokens_out": 32, "cost": 0.0007449}
+{"t": 10.9575, "type": "frame", "i": 8, "size": [1280, 800], "bytes": 66248, "ms": 63.3, "state": null}
+{"t": 12.1118, "type": "line", "role": "decide", "raw": "click 256 195", "ok": true}
+{"t": 12.1505, "type": "act", "role": "decide", "cmd": "click 328 156", "feedback": "ok", "t_start": 12.1119}
+{"t": 12.1506, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 12.1508, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 10.9575, "t_first": 12.1109, "t_end": 12.1508, "tokens_in": 1448, "tokens_out": 11, "cost": 0.0006846}
+{"t": 12.2141, "type": "frame", "i": 9, "size": [1280, 800], "bytes": 66121, "ms": 63.3, "state": null}
+{"t": 13.3182, "type": "line", "role": "decide", "raw": "click 256 195", "ok": true}
+{"t": 13.3578, "type": "act", "role": "decide", "cmd": "click 328 156", "feedback": "ok", "t_start": 13.3183}
+{"t": 13.3579, "type": "line", "role": "decide", "raw": "", "ok": false}
+{"t": 13.3581, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 12.2141, "t_first": 13.291, "t_end": 13.3581, "tokens_in": 1461, "tokens_out": 11, "cost": 0.00069045}
+{"t": 13.3581, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 4.2637, "t_first": 5.396, "t_end": 5.437, "tokens_in": 1438, "tokens_out": 20, "cost": 0.0007071}
+{"t": 13.4214, "type": "frame", "i": 10, "size": [1280, 800], "bytes": 66121, "ms": 63.2, "state": null}
+{"t": 14.6193, "type": "line", "role": "instruct", "raw": "do \"fill in Contact person field\"", "ok": true}
+{"t": 14.6293, "type": "frame", "i": 11, "size": [1280, 800], "bytes": 66121, "ms": 9.9, "state": null}
+{"t": 15.7505, "type": "line", "role": "decide", "raw": "click 256 283", "ok": true}
+{"t": 15.7892, "type": "act", "role": "decide", "cmd": "click 328 226", "feedback": "ok", "t_start": 15.7505}
+{"t": 15.7894, "type": "line", "role": "decide", "raw": "type \"Rosa\"", "ok": true}
+{"t": 16.0204, "type": "act", "role": "decide", "cmd": "type \"Rosa\"", "feedback": "ok", "t_start": 15.7895}
+{"t": 16.0207, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 16.0207, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 14.6294, "t_first": 15.7278, "t_end": 16.0206, "tokens_in": 1385, "tokens_out": 18, "cost": 0.00067725}
+{"t": 16.0207, "type": "line", "role": "instruct", "raw": "", "ok": false}
+{"t": 16.0208, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 13.4214, "t_first": 14.5762, "t_end": 16.0208, "tokens_in": 1486, "tokens_out": 10, "cost": 0.0006987}
+{"t": 16.1307, "type": "frame", "i": 12, "size": [1280, 800], "bytes": 66592, "ms": 109.9, "state": null}
+{"t": 17.3336, "type": "line", "role": "instruct", "raw": "do \"correct Contact person by appending the surname to the field that currently shows 'Rosa'\"", "ok": true}
+{"t": 17.3435, "type": "frame", "i": 13, "size": [1280, 800], "bytes": 66592, "ms": 9.8, "state": null}
+{"t": 18.4631, "type": "line", "role": "decide", "raw": "click 256 276", "ok": true}
+{"t": 18.502, "type": "act", "role": "decide", "cmd": "click 328 221", "feedback": "ok", "t_start": 18.4631}
+{"t": 18.5023, "type": "line", "role": "decide", "raw": "press ctrl+end", "ok": true}
+{"t": 18.7322, "type": "act", "role": "decide", "cmd": "press ctrl+end", "feedback": "ok", "t_start": 18.5023}
+{"t": 18.7324, "type": "line", "role": "decide", "raw": "type \" Marín\"", "ok": true}
+{"t": 18.7762, "type": "act", "role": "decide", "cmd": "type \" Marín\"", "feedback": "ok", "t_start": 18.7324}
+{"t": 18.7764, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 18.7765, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 17.3435, "t_first": 18.4456, "t_end": 18.7764, "tokens_in": 1397, "tokens_out": 23, "cost": 0.00069765}
+{"t": 18.7766, "type": "line", "role": "instruct", "raw": "type \" Lindqvist\"", "ok": true}
+{"t": 18.8462, "type": "act", "role": "instruct", "cmd": "type \" Lindqvist\"", "feedback": "ok", "t_start": 18.7766}
+{"t": 18.8465, "type": "line", "role": "instruct", "raw": "do \"clear the Phone field that wrongly contains the email address 'rosa@copperline.example.com'\"", "ok": true}
+{"t": 18.9593, "type": "frame", "i": 14, "size": [1280, 800], "bytes": 67608, "ms": 112.8, "state": null}
+{"t": 20.162, "type": "line", "role": "decide", "raw": "click 257 307  ", "ok": true}
+{"t": 20.2011, "type": "act", "role": "decide", "cmd": "click 329 246", "feedback": "ok", "t_start": 20.1621}
+{"t": 20.2013, "type": "line", "role": "decide", "raw": "press ctrl+a  ", "ok": true}
+{"t": 20.4316, "type": "act", "role": "decide", "cmd": "press ctrl+a", "feedback": "ok", "t_start": 20.2013}
+{"t": 20.4318, "type": "line", "role": "decide", "raw": "press Delete  ", "ok": true}
+{"t": 20.4482, "type": "act", "role": "decide", "cmd": "press delete", "feedback": "ok", "t_start": 20.4319}
+{"t": 20.4484, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 20.4484, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 18.9594, "t_first": 20.1387, "t_end": 20.4484, "tokens_in": 1398, "tokens_out": 19, "cost": 0.0006861}
+{"t": 20.4485, "type": "line", "role": "instruct", "raw": "type \"555-0163\"", "ok": true}
+{"t": 20.5041, "type": "act", "role": "instruct", "cmd": "type \"555-0163\"", "feedback": "ok", "t_start": 20.4485}
+{"t": 20.5042, "type": "line", "role": "instruct", "raw": "do \"clear the Email field that wrongly contains '12 Mill Street, Ashford, OR 97001'\"", "ok": true}
+{"t": 20.5674, "type": "frame", "i": 15, "size": [1280, 800], "bytes": 76797, "ms": 63.1, "state": null}
+{"t": 21.9662, "type": "line", "role": "decide", "raw": "click 253 368", "ok": true}
+{"t": 22.0048, "type": "act", "role": "decide", "cmd": "click 324 294", "feedback": "ok", "t_start": 21.9662}
+{"t": 22.0049, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 20.5675, "t_first": 21.9349, "t_end": 21.9661, "tokens_in": 1404, "tokens_out": 10, "cost": 0.0006618}
+{"t": 22.116, "type": "frame", "i": 16, "size": [1280, 800], "bytes": 67405, "ms": 111.0, "state": null}
+{"t": 23.4357, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 23.4357, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 22.116, "t_first": 23.4242, "t_end": 23.4357, "tokens_in": 1424, "tokens_out": 2, "cost": 0.0006468}
+{"t": 23.4359, "type": "line", "role": "instruct", "raw": "type \"rosa@copperline.example.com\"", "ok": true}
+{"t": 23.6124, "type": "act", "role": "instruct", "cmd": "type \"rosa@copperline.example.com\"", "feedback": "ok", "t_start": 23.4359}
+{"t": 23.6126, "type": "line", "role": "instruct", "raw": "do \"fill the empty Shipping address field\"", "ok": true}
+{"t": 23.7242, "type": "frame", "i": 17, "size": [1280, 800], "bytes": 69444, "ms": 111.6, "state": null}
+{"t": 25.019, "type": "line", "role": "decide", "raw": "click 255 483", "ok": true}
+{"t": 25.022, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 23.7243, "t_first": 24.9921, "t_end": 25.022, "tokens_in": 1386, "tokens_out": 12, "cost": 0.0006597}
+{"t": 25.0222, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 16.1308, "t_first": 17.2613, "t_end": 25.0222, "tokens_in": 1507, "tokens_out": 138, "cost": 0.00109215}
+{"t": 25.0223, "type": "end", "status": "stopped: limit reached (30 actions, 25s, $0.011)", "success": null, "wall_s": 25.02, "actions": 30, "first_action_s": 1.2385, "looks": 14, "plans": 3, "decide_ttft_median_s": 1.153, "cost_usd": 0.01234, "unpriced_calls": 0, "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T02-nanoskydive-1/nano_runs/20261224-092942-desktop-wwi_8nm8"}

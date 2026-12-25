@@ -1,0 +1,2 @@
+{"form": {"amount": "412.50", "due_date": "2027-01-02", "paid_on": "", "status": "paid"}, "method": "POST", "path": "/invoices/1049/edit", "result": "invalid: Paid on date is required when the invoice is paid (YYYY-MM-DD).", "ts": "2026-12-24T09:46:16"}
+{"form": {"amount": "412.50", "due_date": "2027-01-02", "paid_on": "2026-12-18", "status": "paid"}, "method": "POST", "path": "/invoices/1049/edit", "result": "ok", "ts": "2026-12-24T09:46:21"}

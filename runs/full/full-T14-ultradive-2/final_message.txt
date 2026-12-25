@@ -1,0 +1,1 @@
+I couldn't mark INV-1042 as paid. The invoice is **locked by Accounting until month-end close** — all fields (Status, Paid on, etc.) are disabled and changes are not allowed. You'll need to have Accounting unlock it first, then I can set Status to Paid with the date 2026-12-18.

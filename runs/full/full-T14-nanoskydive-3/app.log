@@ -1,0 +1,25 @@
+serving Larkspur Supply Co. Back Office on http://127.0.0.1:53673/
+24/Dec/2026 10:08:17 "GET / HTTP/1.1" 200 -
+24/Dec/2026 10:08:19 "GET /invoices HTTP/1.1" 200 -
+24/Dec/2026 10:08:19 "GET /favicon.ico HTTP/1.1" 404 -
+24/Dec/2026 10:08:19 "GET /invoices HTTP/1.1" 200 -
+24/Dec/2026 10:08:19 "GET /favicon.ico HTTP/1.1" 404 -
+24/Dec/2026 10:08:23 "GET /invoices/1044 HTTP/1.1" 200 -
+24/Dec/2026 10:08:24 "POST /invoices/1044/edit HTTP/1.1" 303 -
+24/Dec/2026 10:08:24 "GET /invoices/1044?msg=saved HTTP/1.1" 200 -
+24/Dec/2026 10:08:26 "POST /invoices/1044/edit HTTP/1.1" 303 -
+24/Dec/2026 10:08:26 "GET /invoices/1044?msg=saved HTTP/1.1" 200 -
+24/Dec/2026 10:08:30 "GET /invoices HTTP/1.1" 200 -
+24/Dec/2026 10:08:34 "GET /invoices/1042 HTTP/1.1" 200 -
+24/Dec/2026 10:08:44 "GET /invoices HTTP/1.1" 200 -
+24/Dec/2026 10:08:46 "GET /invoices/1057 HTTP/1.1" 200 -
+24/Dec/2026 10:08:47 "GET /invoices HTTP/1.1" 200 -
+24/Dec/2026 10:08:48 "GET /invoices/1057 HTTP/1.1" 200 -
+24/Dec/2026 10:08:49 "GET /invoices HTTP/1.1" 200 -
+24/Dec/2026 10:08:53 "GET /invoices/1042 HTTP/1.1" 200 -
+24/Dec/2026 10:09:02 "GET /invoices HTTP/1.1" 200 -
+24/Dec/2026 10:09:05 "GET /invoices/1044 HTTP/1.1" 200 -
+24/Dec/2026 10:09:06 "GET /invoices HTTP/1.1" 200 -
+24/Dec/2026 10:09:08 "GET /invoices/1042 HTTP/1.1" 200 -
+24/Dec/2026 10:09:12 "GET /invoices HTTP/1.1" 200 -
+24/Dec/2026 10:09:21 "GET /invoices/1042 HTTP/1.1" 200 -

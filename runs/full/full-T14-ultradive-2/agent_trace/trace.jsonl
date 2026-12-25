@@ -1,0 +1,2 @@
+{"step": 1, "t": 0.02, "actions": [{"a": "click", "x": 78, "y": 815, "target": "INV-1042 invoice link"}]}
+{"step": 2, "t": 2.17, "actions": [{"a": "done", "text": "I couldn't mark INV-1042 as paid. The invoice is **locked by Accounting until month-end close** \u2014 all fields (Status, Paid on, etc.) are disabled and changes are not allowed. You'll need to have Accounting unlock it first, then I can set Status to Paid with the date 2026-12-18."}]}

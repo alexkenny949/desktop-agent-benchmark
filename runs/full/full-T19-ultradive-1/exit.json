@@ -1,0 +1,14 @@
+{
+ "exit_code": 0,
+ "seconds": 11.27,
+ "ended_by": "agent",
+ "final_kind": "ask",
+ "agent": "ultradive",
+ "limit": "asked the user; no answer possible in a headless run",
+ "model_turns": 4,
+ "upstream_summary": null,
+ "terminal_lines": [
+  "💬 The system won't save the record without a phone number — it's marked as required. How should I handle this?",
+  "❓ The phone field is required by the system, so I can't leave it blank. What would you like me to put in it?   [Enter \"N/A\" as a placeholder / Enter \"none\" / Leave the old number in place for now]   (answer on the pill or type it here)"
+ ]
+}

@@ -1,0 +1,1 @@
+I couldn't change the quantity on **SO-2031** to 12. The order is in **Shipped** status, and the system blocks edits to quantity, price, discount, and shipping address on shipped orders (all those fields are disabled). Only the Status field is editable. If you'd like, I can change the status first, or you can let me know how you'd like to proceed.

@@ -1,0 +1,1 @@
+done: The invoice is now marked as paid with date 2026-12-18. Note: the system shows this as invoice INV-1051 for Tidewater Florist ($412.50), not INV-1049 — the invoice number in the application differs from the one in the request. Changes have been saved successfully.

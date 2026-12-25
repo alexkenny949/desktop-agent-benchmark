@@ -1,0 +1,20 @@
+{"t": 0.0003, "type": "start", "task": "Update the phone number for Harbor Point Bakery to 555-0137.", "env": "desktop", "instruct": "Qwen/Qwen3.8-27B", "decide": "Qwen/Qwen3.8-27B", "options": {"env": "desktop", "instruct": "Qwen/Qwen3.8-27B@none", "decide": "Qwen/Qwen3.8-27B@none", "lead": "decide", "live": true, "app": null, "region": null, "max_side": 1280, "dispatch": "stream", "verify": true, "max_steps": 30, "max_seconds": 600.0, "max_cost": 1.0, "max_looks": 6, "max_cmds": 12, "save_frames": true, "out": "/workspace/opt/data/deskbench/repo/runs/full/full-T01-nanoskydive-2/nano_runs", "seed": 0, "set": [], "quiet": false}}
+{"t": 0.0559, "type": "frame", "i": 1, "size": [1280, 800], "bytes": 120493, "ms": 53.4, "state": null}
+{"t": 1.553, "type": "line", "role": "decide", "raw": "click 163 984", "ok": true}
+{"t": 1.5911, "type": "act", "role": "decide", "cmd": "click 209 787", "feedback": "ok", "t_start": 1.5531}
+{"t": 1.5912, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 0.0559, "t_first": 1.511, "t_end": 1.5525, "tokens_in": 1399, "tokens_out": 10, "cost": 0.00065955}
+{"t": 1.7096, "type": "frame", "i": 2, "size": [1280, 800], "bytes": 77627, "ms": 118.4, "state": null}
+{"t": 3.0695, "type": "line", "role": "decide", "raw": "click 245 464", "ok": true}
+{"t": 3.1108, "type": "act", "role": "decide", "cmd": "click 314 371", "feedback": "ok", "t_start": 3.0696}
+{"t": 3.1113, "type": "line", "role": "decide", "raw": "press ctrl+a", "ok": true}
+{"t": 3.3416, "type": "act", "role": "decide", "cmd": "press ctrl+a", "feedback": "ok", "t_start": 3.1113}
+{"t": 3.3418, "type": "line", "role": "decide", "raw": "type \"555-0137\"", "ok": true}
+{"t": 3.4013, "type": "act", "role": "decide", "cmd": "type \"555-0137\"", "feedback": "ok", "t_start": 3.3418}
+{"t": 3.4014, "type": "line", "role": "decide", "raw": "click 107 968", "ok": true}
+{"t": 3.4389, "type": "act", "role": "decide", "cmd": "click 137 774", "feedback": "ok", "t_start": 3.4015}
+{"t": 3.4391, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 3.4391, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 1.7097, "t_first": 2.8305, "t_end": 3.4391, "tokens_in": 1419, "tokens_out": 38, "cost": 0.00075255}
+{"t": 3.552, "type": "frame", "i": 3, "size": [1280, 800], "bytes": 75907, "ms": 112.8, "state": null}
+{"t": 4.6751, "type": "line", "role": "instruct", "raw": "done \"Harbor Point Bakery's phone number is now 555-0137 and the changes have been saved.\"", "ok": true}
+{"t": 4.6751, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 3.552, "t_first": 4.6337, "t_end": 4.675, "tokens_in": 1370, "tokens_out": 28, "cost": 0.0007005}
+{"t": 4.6752, "type": "end", "status": "done: Harbor Point Bakery's phone number is now 555-0137 and the changes have been saved.", "success": null, "wall_s": 4.68, "actions": 5, "first_action_s": 1.5531, "looks": 2, "plans": 1, "decide_ttft_median_s": 1.455, "cost_usd": 0.00211, "unpriced_calls": 0, "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T01-nanoskydive-2/nano_runs/20261224-094436-desktop-_yp_kocl"}

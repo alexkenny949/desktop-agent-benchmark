@@ -1,0 +1,16 @@
+  ▸ {"a": "click", "x": 80, "y": 354, "target": "INV-1057 invoice link"}
+  ▸ {"a": "click", "x": 261, "y": 340, "target": "Amount field"}
+  ▸ {"a": "key", "keys": "ctrl+a"}
+  ▸ {"a": "type", "text": "860.00"}
+  ▸ {"a": "click", "x": 261, "y": 521, "target": "Status dropdown"}
+  ▸ {"a": "type", "text": "Paid"}
+  ▸ {"a": "click", "x": 261, "y": 611, "target": "Paid on field"}
+  ▸ {"a": "type", "text": "2026-12-19"}
+  ▸ {"a": "click", "x": 110, "y": 681, "target": "Save changes button"}
+  ▸ {"a": "click", "x": 261, "y": 688, "target": "Paid on date field"}
+  ▸ {"a": "type", "text": "2026-12-19"}
+  ▸ {"a": "click", "x": 110, "y": 758, "target": "Save changes button"}
+✅ Invoice INV-1057 marked as **Paid** for Hollis Garden Center — amount $860.00, paid on 2026-12-19. Changes saved.
+
+— 8.0s · 4 model calls · 12 actions · first-action latency median 1.64s · done
+📝 transcript: /workspace/opt/data/deskbench/repo/runs/full/full-T15-ultradive-2/agent_transcript.md

@@ -1,0 +1,23 @@
+{
+ "exit_code": 0,
+ "seconds": 31.1,
+ "ended_by": "agent",
+ "agent": "nanoskydive",
+ "status": "done: The shipping address on order SO-2035 has been updated to 77 Quarry Lane, Milton, OR 97002, and the changes were saved successfully (confirmation banner 'Changes saved.' is displayed).",
+ "says": [],
+ "nano_summary": {
+  "t": 30.8955,
+  "type": "end",
+  "status": "done: The shipping address on order SO-2035 has been updated to 77 Quarry Lane, Milton, OR 97002, and the changes were saved successfully (confirmation banner 'Changes saved.' is displayed).",
+  "success": null,
+  "wall_s": 30.9,
+  "actions": 16,
+  "first_action_s": 1.4488,
+  "looks": 16,
+  "plans": 9,
+  "decide_ttft_median_s": 1.108,
+  "cost_usd": 0.01746,
+  "unpriced_calls": 0,
+  "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T08-nanoskydive-1/nano_runs/20261224-093325-desktop-5jhxhnbn"
+ }
+}

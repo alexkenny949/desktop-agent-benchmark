@@ -1,0 +1,13 @@
+{
+ "exit_code": 0,
+ "seconds": 6.0,
+ "ended_by": "agent",
+ "final_kind": "done",
+ "agent": "ultradive",
+ "limit": null,
+ "model_turns": 2,
+ "upstream_summary": "— 5.4s · 2 model calls · 1 actions · first-action latency median 2.98s · done",
+ "terminal_lines": [
+  "✅ I couldn't mark **INV-1042** (Northgate Print Shop, $1,250.00) as paid. The invoice page shows a lock notice: **“Locked by Accounting until month-end close. Changes to this invoice are not allowed.”** All fields (Status, Paid on, etc.) are disabled and the *Save changes* button is grayed out, so I can't set the status to Paid or enter the 2026-12-18 payment date."
+ ]
+}

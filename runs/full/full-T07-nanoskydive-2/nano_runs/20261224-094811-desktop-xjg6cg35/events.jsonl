@@ -1,0 +1,18 @@
+{"t": 0.0004, "type": "start", "task": "Set a follow-up date of January 12, 2027 for Granite Ridge Dental.", "env": "desktop", "instruct": "Qwen/Qwen3.8-27B", "decide": "Qwen/Qwen3.8-27B", "options": {"env": "desktop", "instruct": "Qwen/Qwen3.8-27B@none", "decide": "Qwen/Qwen3.8-27B@none", "lead": "decide", "live": true, "app": null, "region": null, "max_side": 1280, "dispatch": "stream", "verify": true, "max_steps": 30, "max_seconds": 600.0, "max_cost": 1.0, "max_looks": 6, "max_cmds": 12, "save_frames": true, "out": "/workspace/opt/data/deskbench/repo/runs/full/full-T07-nanoskydive-2/nano_runs", "seed": 0, "set": [], "quiet": false}}
+{"t": 0.0558, "type": "frame", "i": 1, "size": [1280, 800], "bytes": 120493, "ms": 52.8, "state": null}
+{"t": 1.52, "type": "line", "role": "decide", "raw": "click 165 885", "ok": true}
+{"t": 1.5587, "type": "act", "role": "decide", "cmd": "click 211 708", "feedback": "ok", "t_start": 1.5201}
+{"t": 1.5588, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 0.0558, "t_first": 1.4884, "t_end": 1.5195, "tokens_in": 1401, "tokens_out": 10, "cost": 0.00066045}
+{"t": 1.6698, "type": "frame", "i": 2, "size": [1280, 800], "bytes": 75692, "ms": 110.9, "state": null}
+{"t": 2.8008, "type": "line", "role": "decide", "raw": "click 256 717", "ok": true}
+{"t": 2.8416, "type": "act", "role": "decide", "cmd": "click 328 574", "feedback": "ok", "t_start": 2.8009}
+{"t": 2.8418, "type": "line", "role": "decide", "raw": "type \"2027-01-12\"", "ok": true}
+{"t": 3.1114, "type": "act", "role": "decide", "cmd": "type \"2027-01-12\"", "feedback": "ok", "t_start": 2.8418}
+{"t": 3.1116, "type": "line", "role": "decide", "raw": "click 107 972", "ok": true}
+{"t": 3.1497, "type": "act", "role": "decide", "cmd": "click 137 778", "feedback": "ok", "t_start": 3.1117}
+{"t": 3.1498, "type": "line", "role": "decide", "raw": "ok", "ok": true}
+{"t": 3.1499, "type": "call", "role": "decide", "model": "Qwen/Qwen3.8-27B", "t_req": 1.6698, "t_first": 2.7756, "t_end": 3.1499, "tokens_in": 1421, "tokens_out": 37, "cost": 0.00075045}
+{"t": 3.3111, "type": "frame", "i": 3, "size": [1280, 800], "bytes": 74970, "ms": 161.1, "state": null}
+{"t": 4.5095, "type": "line", "role": "instruct", "raw": "done \"The follow-up date of 2027-01-12 is set for Granite Ridge Dental and the changes are saved, as shown by the green confirmation banner.\"", "ok": true}
+{"t": 4.5096, "type": "call", "role": "instruct", "model": "Qwen/Qwen3.8-27B", "t_req": 3.3112, "t_first": 4.4098, "t_end": 4.5094, "tokens_in": 1374, "tokens_out": 39, "cost": 0.0007353}
+{"t": 4.5096, "type": "end", "status": "done: The follow-up date of 2027-01-12 is set for Granite Ridge Dental and the changes are saved, as shown by the green confirmation banner.", "success": null, "wall_s": 4.51, "actions": 4, "first_action_s": 1.5201, "looks": 2, "plans": 1, "decide_ttft_median_s": 1.433, "cost_usd": 0.00215, "unpriced_calls": 0, "dir": "/workspace/opt/data/deskbench/repo/runs/full/full-T07-nanoskydive-2/nano_runs/20261224-094811-desktop-xjg6cg35"}

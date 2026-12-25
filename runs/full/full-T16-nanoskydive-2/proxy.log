@@ -1,0 +1,26 @@
+deskbench proxy on http://127.0.0.1:42053/v1 phase=full run_id=full-T16-nanoskydive-2 cap=$45.0 spent=$2.452561 (prior $0.000847) ledger=/workspace/opt/data/deskbench/repo/runs/spend_ledger.jsonl
+09:54:22 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:23 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:25 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:26 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:27 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:28 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:29 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:30 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:32 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:33 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:34 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:35 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:37 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:38 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:39 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:40 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:42 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:43 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:44 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:46 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:47 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:48 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:49 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:51 proxy "POST /v1/chat/completions HTTP/1.1" 200 -
+09:54:52 proxy "POST /v1/chat/completions HTTP/1.1" 200 -

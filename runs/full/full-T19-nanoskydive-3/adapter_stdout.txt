@@ -1,0 +1,1 @@
+$ /workspace/opt/data/deskbench/repo/agents/nanoskydive/run.sh --instruction Remove the phone number from the Tran Family Orchards customer record. That number is no longer in service and they have not given us a new one. --display :60 --outdir /workspace/opt/data/deskbench/repo/runs/full/full-T19-nanoskydive-3 --max-steps 30 --max-seconds 600.0
